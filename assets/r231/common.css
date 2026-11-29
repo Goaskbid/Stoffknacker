@@ -1,0 +1,21 @@
+.sk231-practice,.sk231-planner{background:#fffaf0;color:#202b31;border:1px solid #a58a46;border-radius:14px;padding:clamp(16px,3vw,30px);margin:2rem 0;font-family:Arial,sans-serif;line-height:1.6}
+.sk231-stage{display:grid;grid-template-columns:minmax(100px,180px) minmax(0,1fr);gap:22px;align-items:start}
+.sk231-teacher{width:100%;height:auto;max-width:180px;object-fit:contain;border-radius:50%}
+.sk231-board{min-width:0;background:white;border:2px solid #405650;border-radius:8px;padding:20px}
+.sk231-practice h2,.sk231-planner h2{font-size:1.55rem;line-height:1.3}.sk231-practice h3{font-size:1.2rem;line-height:1.4}
+.sk231-practice fieldset{border:0;padding:0;min-width:0}.sk231-practice legend{font-weight:700;margin:1rem 0;float:none;width:100%}
+.sk231-practice button,.sk231-planner button,.sk231-planner select,.sk231-planner input{min-height:44px;min-width:44px;padding:10px 14px;margin:6px 6px 6px 0;font:inherit;border:1px solid #3c5149;border-radius:6px;background:white;color:#202b31}
+.sk231-practice button,.sk231-planner button{cursor:pointer}.sk231-practice button:disabled{cursor:default;opacity:.65}
+.sk231-practice :focus-visible,.sk231-planner :focus-visible,.sk231-summary:focus-visible{outline:3px solid #1555a0;outline-offset:3px}
+.sk231-option{display:flex!important;gap:12px;align-items:flex-start;padding:12px;margin:8px 0;border:1px solid #69766f;border-radius:6px;cursor:pointer;line-height:1.6;min-height:44px}
+.sk231-option input{flex:0 0 auto;margin-top:6px;width:20px;height:20px}
+.sk231-practice input[type=text]{font:inherit;min-height:44px;padding:10px;border:1px solid #3c5149;border-radius:4px;display:block;max-width:100%;box-sizing:border-box}
+.sk231-context{border-left:4px solid #8b763e;padding-left:14px}.sk231-notice{font-size:.92rem;color:#3b4541}.sk231-feedback{margin-top:16px}.sk231-feedback p:first-child{font-weight:700}
+.sk231-controls{display:flex;flex-wrap:wrap;gap:8px}.sk231-practice details{margin:1rem 0}.sk231-practice summary{min-height:44px;padding:8px 0;cursor:pointer}
+.sk231-practice table,.sk231-summary table{border-collapse:collapse;width:100%;font-size:inherit;overflow-wrap:anywhere}.sk231-practice td,.sk231-practice th,.sk231-summary th,.sk231-summary td{padding:8px 10px;text-align:left;border:1px solid #c3c7c0;vertical-align:top}
+.sk231-summary{margin:1.25rem 0;background:#f6f7f3;padding:12px;border-radius:6px;overflow:auto}.sk231-summary caption{text-align:left;font-weight:700;padding-bottom:8px}.sk231-summary thead{background:#e9ede5;color:#202b31}
+.sk231-skip{position:fixed;left:16px;top:0;transform:translateY(-150%);z-index:99999;background:#fff;color:#153d70;padding:12px}.sk231-skip:focus{transform:none}
+@media(max-width:640px){.sk231-stage{grid-template-columns:minmax(0,1fr)}.sk231-teacher{max-width:100px;justify-self:center}.sk231-board{padding:14px}.sk231-practice{padding:14px}.sk231-practice table{font-size:.9rem}}
+@media(prefers-reduced-motion:reduce){.sk231-practice *,.sk231-planner *{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+.sk231-table-scroll{max-width:100%;overflow:auto}.sk231-document-value{white-space:nowrap;overflow-wrap:normal;text-align:right!important}.sk231-wide-table{min-width:580px}.sk231-table-scroll:focus-visible{outline:3px solid #1555a0;outline-offset:3px}

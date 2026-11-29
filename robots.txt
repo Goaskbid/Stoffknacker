@@ -1,6 +1,15 @@
 User-agent: *
 Allow: /
 
+# Search and answer engines may read the site; this is not permission to train models.
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+Allow: /
+
 # Kein Text- und Data-Mining und kein Training von KI-Modellen (Vorbehalt: https://stoffknacker.com/nutzungsbedingungen/#urheberrecht)
 User-agent: GPTBot
 User-agent: ClaudeBot
