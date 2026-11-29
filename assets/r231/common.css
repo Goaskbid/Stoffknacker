@@ -19,3 +19,5 @@
 @media(prefers-reduced-motion:reduce){.sk231-practice *,.sk231-planner *{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 
 .sk231-table-scroll{max-width:100%;overflow:auto}.sk231-document-value{white-space:nowrap;overflow-wrap:normal;text-align:right!important}.sk231-wide-table{min-width:580px}.sk231-table-scroll:focus-visible{outline:3px solid #1555a0;outline-offset:3px}
+
+/*skw233*/.skw table{width:100%;table-layout:fixed}.skw caption{text-align:left;font-weight:700;padding:.4em 0}.skw th,.skw td{vertical-align:top;overflow-wrap:anywhere;hyphens:auto}.skw th[scope=row]{text-align:left;width:36%}
