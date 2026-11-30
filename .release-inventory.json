@@ -4599,6 +4599,8 @@
   "sprachen/sv/work/index.html": "7e7212eb8d463ccc14ecf441ae20ed3758fc37fa99199540ca24a5ef6595c60b",
   "sprachtrainer/index.html": "6dbfba036abfdb1b590d233f027d062d350e6e2b2f43745783621f786b77668f",
   "sw.js": "7a0297019b12fc96bf6699e85c3af794b16578804ec16f389be8d371456701b5",
+  "tools/build_sitemap.py": "cc05be331d397b7d5b999b42564f07a577c2508ed4e0b0e6150fa4738afabeea",
+  "tools/validate_sitemap.py": "8909042ed32aa776d777c75355a525695b9edbd9b7d873c7b29c4cdd3cd31c9b",
   "ueber/index.html": "875924ed74b2999ff8844ec5f6a63d2dd40627f14bccf998c5dba60253f33bab"
  },
  "release": "r234"
