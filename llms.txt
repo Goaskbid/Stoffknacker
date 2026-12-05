@@ -1,0 +1,23 @@
+# Stoffknacker
+
+> Kostenloser Lern- und Prüfungstrainer für Schweizer Abschlüsse (Passerelle, Maturität, Berufsmaturität, FMS, SMP, EBMP): Lektionen, Übungen mit Lösungsweg, Erklärfilme und Probeprüfungen. Ohne Konto, ohne Werbung, ohne Tracking. Sprache: Deutsch (Schweiz).
+
+## Wichtigste Seiten
+
+- [Alle Lernkapitel](https://stoffknacker.com/lernen/): Lektionen mit Übungen, Lösungswegen und Erklärfilmen
+- [Passerelle](https://stoffknacker.com/passerelle/): Ergänzungsprüfung Passerelle
+- [Gymnasiale Maturität](https://stoffknacker.com/gymnasiale-maturitaet/): Maturität
+- [Berufsmaturität](https://stoffknacker.com/berufsmaturitaet/): BM
+- [FMS](https://stoffknacker.com/fms/): Fachmittelschule und Fachmaturität
+- [SMP](https://stoffknacker.com/smp/): Schweizerische Maturitätsprüfung
+- [EBMP](https://stoffknacker.com/ebmp/): Eidgenössische Berufsmaturitätsprüfung
+- [Erklärfilme](https://stoffknacker.com/filme/): Alle Erklärfilme
+- [Schule fürs Leben](https://stoffknacker.com/schule-fuers-leben/): Lohn, Steuern, Miete, Versicherungen
+- [Funktionen](https://stoffknacker.com/funktionen/): Was Stoffknacker kann
+- [Lernqualität und Audit](https://stoffknacker.com/lernqualitaet/): Wie Inhalte geprüft werden
+
+## Hinweise
+
+- Betreiber: Torsten Sauter, Meilen (siehe https://stoffknacker.com/impressum/)
+- Zitieren und Verlinken ist willkommen. Texte, Aufgaben und Filme sind urheberrechtlich geschützt; Text- und Data-Mining und KI-Training sind nicht erlaubt (https://stoffknacker.com/nutzungsbedingungen/#urheberrecht).
+- Ausführlicher: https://stoffknacker.com/llms-full.txt

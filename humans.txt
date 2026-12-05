@@ -1,0 +1,9 @@
+/* TEAM */
+Gründer und Betreiber: Torsten Sauter
+Ort: Meilen, Schweiz
+Kontakt: torsten.sauter@icloud.com
+
+/* SITE */
+Sprache: Deutsch (Schweiz)
+Technik: statische Seiten, Vanilla JavaScript, Service Worker; ohne Konto, ohne Tracking, ohne Werbung
+Weitere Projekte: https://tixterex.com/, https://nestlyzer.com/, https://curvescout.com/, https://dipmapper.com/

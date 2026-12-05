@@ -1,0 +1,91 @@
+# Stoffknacker – ausführliche Übersicht
+
+> Stoffknacker ist ein kostenloser Lern- und Prüfungstrainer für Schweizer Abschlüsse: Passerelle, gymnasiale Maturität, Berufsmaturität, FMS und Fachmaturität, SMP und EBMP. Jedes Kapitel erklärt zuerst und prüft danach, mit Übungen, Lösungswegen, Erklärfilmen und Probeprüfungen. Ohne Konto, ohne Werbung, ohne Tracking; der Lernstand bleibt auf deinem Gerät.
+
+## Kennzahlen
+
+- Lernkapitel: 640
+- Übungsaufgaben mit Lösung: 20 379
+- durchgerechnete Beispiele: 1 634
+- Erklärfilme: 883
+- Abschlüsse und Prüfungswege: 6
+- Kapitel mit Inhalts-Audit: 330
+
+## Lernen
+
+Lektionen nach dem Prinzip «erst erklären, dann prüfen», nach Fächern geordnet.
+
+- **Lernkapitel mit Lektion und Übungen**: Jedes Kapitel führt durch Erklärung, Beispiele und Übungen mit Lösungsweg und Rückmeldung zu jeder Antwort. (https://stoffknacker.com/lernen/)
+- **Durchgerechnete Beispiele**: Musterlösungen Schritt für Schritt, damit du den Lösungsweg nachvollziehen kannst, bevor du selbst rechnest. (https://stoffknacker.com/lernen/)
+- **Verschiedene Aufgabenformate**: Auswahl-, Richtig-Falsch-, Zuordnungs-, Reihenfolge-, Lücken- und Schätzaufgaben sowie Fehlersuche. (https://stoffknacker.com/lernen/)
+
+## Erklärfilme
+
+Kurze Filme, in denen zwei Lehrpersonen den Stoff im Gespräch erklären.
+
+- **Erklärfilme mit zwei Lehrpersonen**: Kurze Filme von rund einer Minute mit Tafelbild, Untertiteln, wählbarem Tempo und Filmtext zum Nachlesen. (https://stoffknacker.com/filme/)
+- **Fremdsprachige Beispiele in der richtigen Aussprache**: Englische, französische und italienische Beispielsätze werden in den Filmen in der jeweiligen Sprache gesprochen. (https://stoffknacker.com/filme/)
+
+## Prüfungen
+
+Vorbereitung auf die Schweizer Abschlussprüfungen mit Probeprüfungen und Prüfungsübersichten.
+
+- **Prüfungsübersichten für sechs Abschlüsse**: Für Passerelle, gymnasiale Maturität, Berufsmaturität, FMS und Fachmaturität, SMP und EBMP: Fächer, Prüfungsform und passende Kapitel. (https://stoffknacker.com/passerelle/)
+- **Passerelle-Richtlinien Kapitel für Kapitel**: Zeigt, in welchem Kapitel du welches Lernziel der Passerelle-Richtlinien übst. (https://stoffknacker.com/passerelle/lehrplan/)
+- **Probeprüfungen mit Schweizer Note**: Kapiteltests werden nach der Schweizer Notenskala von 1 bis 6 in halben Noten bewertet. (https://stoffknacker.com/lernen/)
+
+## Wiederholen und planen
+
+Werkzeuge, die dir zeigen, was als Nächstes dran ist.
+
+- **Fällige Wiederholungen**: Aufgaben, die du falsch gelöst hast, kommen in sinnvollen Abständen wieder. (https://stoffknacker.com/#repeat)
+- **Tagesplan bis zur Prüfung**: Mit deinem Prüfungsdatum verteilt der Plan den Stoff auf die verbleibenden Tage. (https://stoffknacker.com/lernen/)
+- **Markierungen und Notizen**: Textstellen markieren und eigene Notizen festhalten; beides bleibt nach dem Neuladen erhalten. (https://stoffknacker.com/lernen/)
+- **Lernstand exportieren**: Deinen Lernstand als Datei sichern und auf einem anderen Gerät wieder laden.
+
+## Alltag und Sprachen
+
+Wissen für das Leben nach der Schule und Fremdsprachen.
+
+- **Schule fürs Leben**: Lohnabrechnung, Steuern, Miete, Krankenkasse und Verträge verständlich erklärt, mit Übungen. (https://stoffknacker.com/schule-fuers-leben/)
+- **Sprachtrainer**: Vier Fremdsprachen mit klarem Lernweg von den Grundlagen bis zum Prüfungsniveau. (https://stoffknacker.com/sprachtrainer/)
+
+## Qualität und Vertrauen
+
+Wie Inhalte geprüft werden und wie du Fehler meldest.
+
+- **Inhalts-Audit mit Bericht pro Kapitel**: Jedes geprüfte Kapitel trägt «✓ Audited» und verlinkt auf einen Bericht: was geprüft, korrigiert und entfernt wurde, mit Begründung. (https://stoffknacker.com/lernqualitaet/audit/)
+- **Fehler melden**: Jeder Fehlerhinweis wird geprüft und in einer nächsten Version korrigiert. (https://stoffknacker.com/lernqualitaet/)
+
+## Finden und mitnehmen
+
+Suchen, offline nutzen und auf dem Startbildschirm ablegen.
+
+- **Suche über alle Inhalte**: Kapitel, Filme, Prüfungs- und Alltagsseiten finden; die Suche läuft im Browser und funktioniert auch über die Adresszeile. (https://stoffknacker.com/suche/)
+- **Als App installieren und offline lernen**: Stoffknacker lässt sich auf dem Startbildschirm ablegen; bereits geöffnete Inhalte funktionieren auch ohne Internet.
+- **Ohne Konto, ohne Werbung, ohne Tracking**: Keine Anmeldung, keine Werbe- oder Tracking-Cookies; der Lernstand bleibt auf deinem Gerät.
+
+## Seiten
+
+- [Alle Lernkapitel](https://stoffknacker.com/lernen/): Lektionen mit Übungen, Lösungswegen und Erklärfilmen
+- [Passerelle](https://stoffknacker.com/passerelle/): Ergänzungsprüfung Passerelle
+- [Gymnasiale Maturität](https://stoffknacker.com/gymnasiale-maturitaet/): Maturität
+- [Berufsmaturität](https://stoffknacker.com/berufsmaturitaet/): BM
+- [FMS](https://stoffknacker.com/fms/): Fachmittelschule und Fachmaturität
+- [SMP](https://stoffknacker.com/smp/): Schweizerische Maturitätsprüfung
+- [EBMP](https://stoffknacker.com/ebmp/): Eidgenössische Berufsmaturitätsprüfung
+- [Erklärfilme](https://stoffknacker.com/filme/): Alle Erklärfilme
+- [Schule fürs Leben](https://stoffknacker.com/schule-fuers-leben/): Lohn, Steuern, Miete, Versicherungen
+- [Funktionen](https://stoffknacker.com/funktionen/): Was Stoffknacker kann
+- [Lernqualität und Audit](https://stoffknacker.com/lernqualitaet/): Wie Inhalte geprüft werden
+
+## Lizenz und Nutzung
+
+Texte, Aufgaben und Filme: alle Rechte vorbehalten. Zitieren mit Quellenangabe und Verlinken ist erlaubt. Text- und Data-Mining sowie KI-Training sind nicht erlaubt (Vorbehalt nach Urheberrecht, siehe https://stoffknacker.com/nutzungsbedingungen/#urheberrecht). Piktogramme teils von OpenMoji (CC BY-SA 4.0).
+
+## Weitere Projekte des Betreibers
+
+- TixTerex (https://tixterex.com/): Was läuft in deiner Nähe: Konzerte, Theater, Sport, Festivals
+- Nestlyzer (https://nestlyzer.com/): Wo wohnen oder ein Geschäft eröffnen
+- CurveScout (https://curvescout.com/): Motorrad- und Panoramarouten weltweit
+- DipMapper (https://dipmapper.com/): Baden und Erlebnisse am Wasser
