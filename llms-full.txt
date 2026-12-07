@@ -54,7 +54,7 @@ Wissen für das Leben nach der Schule und Fremdsprachen.
 
 Wie Inhalte geprüft werden und wie du Fehler meldest.
 
-- **Inhalts-Audit mit Bericht pro Kapitel**: Jedes geprüfte Kapitel trägt «✓ Audited» und verlinkt auf einen Bericht: was geprüft, korrigiert und entfernt wurde, mit Begründung. (https://stoffknacker.com/lernqualitaet/audit/)
+- **Inhalts-Audit mit Bericht pro Kapitel**: Jedes geprüfte Kapitel trägt «✓ Geprüft» und verlinkt auf einen Bericht: was geprüft, korrigiert und entfernt wurde, mit Begründung. (https://stoffknacker.com/lernqualitaet/audit/)
 - **Fehler melden**: Jeder Fehlerhinweis wird geprüft und in einer nächsten Version korrigiert. (https://stoffknacker.com/lernqualitaet/)
 
 ## Finden und mitnehmen

@@ -187,7 +187,7 @@
    "name": "Inhalts-Audit mit Bericht pro Kapitel",
    "kategorie": "Qualität und Vertrauen",
    "status": "verfügbar",
-   "beschreibung": "Jedes geprüfte Kapitel trägt «✓ Audited» und verlinkt auf einen Bericht: was geprüft, korrigiert und entfernt wurde, mit Begründung.",
+   "beschreibung": "Jedes geprüfte Kapitel trägt «✓ Geprüft» und verlinkt auf einen Bericht: was geprüft, korrigiert und entfernt wurde, mit Begründung.",
    "umfang": "330 Kapitel",
    "datum": "2026-11-30",
    "link": "/lernqualitaet/audit/"
