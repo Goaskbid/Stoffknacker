@@ -8,7 +8,7 @@
 "lastmod": "2026-12-07"
 },
 "https://stoffknacker.com/berufsmaturitaet/": {
-"h": "891b9119df11d8ca3a5f5b9cb777eb144afd780854a724fc3a3ed0f2dc4ccd29",
+"h": "f9764e5ef11e76d105d38a0bd6bd0efe2bbc8d840c39232e9d05d6e2f67b8923",
 "lastmod": "2026-12-07"
 },
 "https://stoffknacker.com/datenschutz/": {
@@ -16,23 +16,27 @@
 "lastmod": "2026-11-16"
 },
 "https://stoffknacker.com/ebmp/": {
-"h": "fd67d3d2f8d702a951a3ccf67cc696aa7e2bc8d7e8fb697b6d1ded06cb3265ff",
+"h": "b7ed211438b72b8d142d6b5697ee2f49e08ec80a7bfa58c7232c610fab2486a5",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/fakten/": {
+"h": "9b1c175f3f33a8f8e4c3a513f4c147a881f335844a018435990934e33c0a5e30",
 "lastmod": "2026-12-07"
 },
 "https://stoffknacker.com/filme/": {
-"h": "27e85726cec9fd1a517a12b7ffda3151195a0f3f657d35b6fe1a435a214fb90f",
-"lastmod": "2026-11-23"
+"h": "9228998e57c182ca1cbe3af95e54580d06eaf2ae278645ed70a3ea1f6c512e49",
+"lastmod": "2026-12-07"
 },
 "https://stoffknacker.com/fms/": {
-"h": "cec83364a4da5e0f269e09899024e003312876ddaf52c0052e60dd030f177e7c",
+"h": "30cfa3ede5324086ed43bc703b211f20bc883bc6c25d2f2b7680a34734866835",
 "lastmod": "2026-12-07"
 },
 "https://stoffknacker.com/funktionen/": {
-"h": "1aa0aee0854ac9f973b3749364d9f6412507f4c552a59c39e8945ffec824c609",
+"h": "1ebebdb12dbd5aa9613ae806059596fa7de072a476ef0a83d5efd33b08fc6ea8",
 "lastmod": "2026-12-07"
 },
 "https://stoffknacker.com/gymnasiale-maturitaet/": {
-"h": "47d479cb854017d12719899ebfc6924aae755f695608dca0d0c0ef3f3ad3570a",
+"h": "53174e0fa36f73ec75c97e02fa60c01e1811f61c460d1725bb9eff7db684c428",
 "lastmod": "2026-12-07"
 },
 "https://stoffknacker.com/impressum/": {
@@ -48,8 +52,8 @@
 "lastmod": "2026-11-17"
 },
 "https://stoffknacker.com/lernen/": {
-"h": "c0aefd3f391f3a32c903f9cb21165a6e5132a18735d6f849e839544efe202177",
-"lastmod": "2026-11-23"
+"h": "db5ee2274b19bc145d5c26fcfd2eb8f14d294719b3a82adebcf65380d7f44f8d",
+"lastmod": "2026-12-07"
 },
 "https://stoffknacker.com/lernen/biologie/": {
 "h": "f4b98f120f457460e7f061d326fc174d36857f31d2f3dc423e303ebff2734564",
@@ -123,113 +127,137 @@
 "h": "7a90fe3a2496afdee7231fa673be9d91bc572021908fd2b182193a896f96e7ab",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/biologie/v76-bm-focus-biology-01-zellbiologie/": {
-"h": "5ccd683720e9b17ec63eee36e89138a2897705acea9b4f2cf034e4de307ff586",
+"https://stoffknacker.com/lernen/biologie/bm-schwerpunkt-biologie-und-gesundheit/": {
+"h": "353a7d8ab863b34f2e6b6898ca3f0426b5b5c378ef2bf22fb6bfb08e74ba727e",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/biologie/v76-bm-focus-biology-02-genetik-und-physiologie/": {
-"h": "fdbe0706a6d4033f746a03a35ec83a60434340e4d4d6faea9cf2152067f72174",
+"https://stoffknacker.com/lernen/biologie/bm-schwerpunkt-genetik-und-physiologie/": {
+"h": "771bbf96230fe4c768a7242dd0624482f15988a9ceb3101f9109f1a177392662",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/biologie/v76-bm-focus-biology-03-okologie-genetik-und-physiologie/": {
-"h": "f7687abb631775a0e2e5afca9ff09347c0b25c6e53facbaec1e7e85f78e628f8",
+"https://stoffknacker.com/lernen/biologie/bm-schwerpunkt-oekologie-genetik-und-physiologie/": {
+"h": "ebed3207dbb9bea882e3eab2655b46ea1cd399faeb503e9e33863d5f2d54bad3",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/biologie/v76-bm-focus-biology-04-biologie-und-gesundheit/": {
-"h": "bef43a25095133c4b8df2c9d2652ffc4ced943e447681f35083b9a93724084c1",
+"https://stoffknacker.com/lernen/biologie/bm-schwerpunkt-zellbiologie/": {
+"h": "60a23bbc5dbfc4df10f9a0abafcabf3d29e2c7c7a125f3a3a8a22c83cbc48f58",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/biologie/v76-ebmp-bio-01-zellen-und-genetik/": {
-"h": "b017a8c521890ab28e1379c9a8858fe4333dc821a9cb0af313ad4074b1bf6beb",
+"https://stoffknacker.com/lernen/biologie/ebmp-oekologie-und-berufsanwendungen/": {
+"h": "8f5030a9e6c55f509b0f4a5fad09d3f759d4c2591b2039d29eaf52d393c584ca",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/biologie/v76-ebmp-bio-02-physiologie/": {
-"h": "6eaf99667634ba030681e3fe09b059680220c9b4063b17eae9835262505cf384",
+"https://stoffknacker.com/lernen/biologie/ebmp-physiologie/": {
+"h": "6c302dda784593116f92a42f99bd799284806a5a0044037a56778f32d427ca77",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/biologie/v76-ebmp-bio-03-okologie-und-berufsanwendungen/": {
-"h": "672e3fe79334206336066fd6c17faa82703fde15dab2c166ee2d6a982e24d348",
+"https://stoffknacker.com/lernen/biologie/ebmp-zellen-und-genetik/": {
+"h": "ca762af5e337a8f2327582136f7490f1bfb5eaf1782982a07a88766d8de432c9",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/biologie/v76-fms-biology-01-zellen-und-organismen/": {
-"h": "59156ae334cf70e9820ed0df2850527a924cf288db9cad0edded95c9f2304326",
+"https://stoffknacker.com/lernen/biologie/fms-humanbiologie/": {
+"h": "93f5fdafbb0ebc293daa1f8cebed46ad5fb1c0c7e2dd7bf6b270f0f5ae8e02d0",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/biologie/v76-fms-biology-02-humanbiologie/": {
-"h": "9646cd22d075c85a9b5b5d4b48c917477b26d5cecaa90925ce2077cbde2130d4",
+"https://stoffknacker.com/lernen/biologie/fms-oekologie-und-gesundheit/": {
+"h": "015add742cd68d44303871a3559820804951c9bd995081dcf56ac77f1d059888",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/biologie/v76-fms-biology-03-okologie-und-gesundheit/": {
-"h": "d6270b4fc57d11dce6fb01bfec3bd73b93e8eb85716bb9e4ed447feb0929621d",
+"https://stoffknacker.com/lernen/biologie/fms-zellen-und-organismen/": {
+"h": "e3c72e05f0cc4807d274c0ffdc66fccd6da5e8fb1b0cd4d139490febe54ec07f",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/biologie/v76-gym-biology-01-zellen-und-genetik/": {
-"h": "689c20cbd64027efdcd4762fc4af158fc02ec439d5fe5cce9b9bb73072ddea5f",
+"https://stoffknacker.com/lernen/biologie/gymnasium-oekologie-und-evolution/": {
+"h": "714f851fa695a5111524dc1da57a3769c012e2bc9434a25e62db49b27fd819da",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/biologie/v76-gym-biology-02-organismen-und-physiologie/": {
-"h": "5964ea4aeb46ae12436a48b566b94e0ec53818ca569ea46736b699fa3d81b202",
+"https://stoffknacker.com/lernen/biologie/gymnasium-organismen-und-physiologie/": {
+"h": "b370e82fae093700664e93837c7b2c4a6fdaa8d0ac8dcfa0c30da8aca1c161b8",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/biologie/v76-gym-biology-03-okologie-und-evolution/": {
-"h": "24e4268806ec3e422dd15434fec7f140208811be3569ac605adb5dd345e43c4c",
+"https://stoffknacker.com/lernen/biologie/gymnasium-wissenschaftliche-arbeitsweise/": {
+"h": "1f4a676ed0ef6a02583f8ca528c7ff973aaa01ae05c48b42f67bbc678ceb0d66",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/biologie/v76-gym-biology-04-wissenschaftliche-arbeitsweise/": {
-"h": "0f7310a8d3791b5237dcaee0ad32ebcaa6278fce750aaed6c24c6bfee7c4195c",
+"https://stoffknacker.com/lernen/biologie/gymnasium-zellen-und-genetik/": {
+"h": "1ff7aea46228b8fe9b187322d43cbe1ec2ebd8e7c4cf28638df110388fa05f12",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/biologie/v76-pass-bio-01-biomolekule-zellen-und-membrantransport/": {
-"h": "3aa85e802736bce78e01e1a68382180e90f04d456e40e6e6ec141f2016b240f9",
+"https://stoffknacker.com/lernen/biologie/passerelle-biomolekuele-zellen-und-membrantransport/": {
+"h": "f91ab68d18e7e15886306028ca83bac6a68acfb6c9797c043f43a8ff5184fe68",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/biologie/v76-pass-bio-02-energie-enzyme-und-stoffwechsel/": {
-"h": "b08a64b1dc7588bdae5cc4fa89a1e4f497065aab57f6c5214c937704ee323a10",
+"https://stoffknacker.com/lernen/biologie/passerelle-enzyme-photosynthese-und-zellatmung/": {
+"h": "1bd1f116e39944ad2950bcdac89143d67a23e09630b78833ad02e89d7e27d4f5",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/biologie/v76-pass-bio-03-mitose-meiose-und-klassische-genetik/": {
-"h": "6578f58be2ab91c2e59ff956c98e4a19f51be1a6caf585c31e840f9926632752",
+"https://stoffknacker.com/lernen/biologie/passerelle-humanbiologie/": {
+"h": "5e0227958e1ab17facdc4394c398f9a639c611a79f80ec4ea53b502fd1afd330",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/biologie/v76-pass-bio-04-molekulargenetik/": {
-"h": "3b4df0051a36a0fb256df529ce4fa7a01678331a9783ad317b0ef6593b0384dc",
+"https://stoffknacker.com/lernen/biologie/passerelle-mitose-meiose-und-klassische-genetik/": {
+"h": "406418c68cb0666cad4eff7be2884e30e426dda881c6915d07d16e7f9ad3aea7",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/biologie/v76-pass-bio-05-humanbiologie/": {
-"h": "bf60e80deb050ca0061a4119910d372b1e57f86d34e0fbcda5a2c528ec0617b0",
+"https://stoffknacker.com/lernen/biologie/passerelle-molekulargenetik-dna-replikation-und-proteinsynthese/": {
+"h": "a877ff0087b2d43df41e8be80aa63a000491dbdcf5ad15a06d5777063ee3fd6d",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/biologie/v76-pass-bio-06-okologie-und-evolution/": {
-"h": "6884af558710b9575997bfb356284f5ea92393d971e67dabbab299dbc1633412",
+"https://stoffknacker.com/lernen/biologie/passerelle-oekologie-und-evolution/": {
+"h": "595456f1210ea06f9b8fbf1bc70bf72066c366d814d6028dd8279b38a93ad6b1",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/biologie/v76-smp-biology-01-zellbiologie-und-genetik/": {
-"h": "b7c27ff4126cfdbc4ec86a8e2261026393619311699eb38ad6c8ddb43be442d6",
+"https://stoffknacker.com/lernen/biologie/smp-ergaenzungsfach-ergaenzungsfach-biologie/": {
+"h": "d34997ccc8d6b990c5737a67ae56c79000eca2774c6840cd89ec71e20f0fae1d",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/biologie/v76-smp-biology-02-humanbiologie/": {
-"h": "0eac10fe430afa59bb8b5481c2a0ea592d05af216e116e16df29c17572e58a6f",
+"https://stoffknacker.com/lernen/biologie/smp-humanbiologie/": {
+"h": "fc3497fba5befbb14297d1cb9d5ac988bab1b8436ccd6c96a45d33d28ec232c6",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/biologie/v76-smp-biology-03-okologie-und-evolution/": {
-"h": "e4c7d459f9b7787c7783719317bb11a72419fd70ca15e92a98134882b3dd9023",
+"https://stoffknacker.com/lernen/biologie/smp-oekologie-und-evolution/": {
+"h": "e40b94d52438d81845c0967373521440465603d7c2416fcb7b1fe429535aecad",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/biologie/v76-smp-biology-04-wissenschaftliche-arbeitsweise/": {
-"h": "0c313cc515c94d4f69b1c61bdc29bfb52bb678f93fd616e78bf4c8dd840ee5a6",
+"https://stoffknacker.com/lernen/biologie/smp-schwerpunktfach-schwerpunktfach-biologie-und-chemie/": {
+"h": "b054552f97b752229575d44f876dfe01d07400c83bd4515d0b289c965034a22b",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/biologie/v76-smp-elective-biology/": {
-"h": "1e207c4ee0a11b7590913bc91b71aa0eb3eea60553fdf186e67d96d193c50ce1",
+"https://stoffknacker.com/lernen/biologie/smp-wissenschaftliche-arbeitsweise/": {
+"h": "1a81d0dac391947d9426b4138d67c373aceaeefabb4c72cc5a7b18e76073f231",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/biologie/v76-smp-focus-bio-chem/": {
-"h": "3ac59d553dffccd191dc00645136bf02806aef04c7d9f20f8ff5d6efdb392bd2",
+"https://stoffknacker.com/lernen/biologie/smp-zellbiologie-und-genetik/": {
+"h": "4bcba28a5a581749c0af9daff6a80eba3149db7387fc62c6ee393b2e4551e9bd",
 "lastmod": "2026-12-07"
 },
 "https://stoffknacker.com/lernen/chemie/": {
 "h": "72a83b71276b76516ab17ec44d228f1bec79055e4c98bab664075491f6ffc5a3",
 "lastmod": "2026-11-23"
+},
+"https://stoffknacker.com/lernen/chemie/bm-schwerpunkt-chemie-und-gesundheit/": {
+"h": "658f4beec38984edadc12d5d0d894570f72b608ae7dc9347832964138c5a8c91",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/chemie/bm-schwerpunkt-organik/": {
+"h": "ea8b5f736a0bc542ec3537203ea04b93ae5b78d4cd8f4cf684f9263825e07fa1",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/chemie/bm-schwerpunkt-stoffe-reaktionen-und-gleichgewichte/": {
+"h": "48c70387a94e091ff53d69e4405c71044bb7fa13560a231f59d8b1d486c7fb05",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/chemie/bm-schwerpunkt-stoffe-und-reaktionen/": {
+"h": "2fcbe5e150c5adb1d9ee73f29aa3f2425e57587f821a717587d5bd3d4b45bd82",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/chemie/bm-schwerpunkt-stoffkreislaeufe-und-analytik/": {
+"h": "a3a1163b2e70f4fa9cea25e8d9477e42eb1d32c4f9b623d94d19e9f7fa277e5f",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/chemie/bm-schwerpunkt-werkstoffe-und-reaktionen/": {
+"h": "2c82532597ed3c9e619616eba532f04efe541148adaefaf8af78ad0734e26d11",
+"lastmod": "2026-12-07"
 },
 "https://stoffknacker.com/lernen/chemie/chem-acid-base/": {
 "h": "98fc2af2c960a60e5c6a069a3e27174b5ff5b4ff528bb4825f1fa8cc7079f342",
@@ -283,121 +311,113 @@
 "h": "a4172bbc5738c0b62f0d9b129a2f96738e69040075e3c0517469390e52721d12",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/chemie/v76-bm-focus-chemistry-01-stoffe-und-reaktionen/": {
-"h": "382170adc2ea4add859ed800014312287c04a9722d9e94eea11693767768d80d",
+"https://stoffknacker.com/lernen/chemie/ebmp-stoechiometrie-und-gleichgewicht/": {
+"h": "d0762a47fa024d846488c425c6b1488d479c2eeec18a40bee94f1ca84a2f8f34",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/chemie/v76-bm-focus-chemistry-02-werkstoffe-und-reaktionen/": {
-"h": "d64505eb4edfbc48a7f198a1c3d988b8739ea81d56a15461e770d218bda4a537",
+"https://stoffknacker.com/lernen/chemie/ebmp-stoffe-und-reaktionen/": {
+"h": "f3c4e6ae188296fd3f6f49e118c5784b569fa05d3ce25402974139f41f6b2323",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/chemie/v76-bm-focus-chemistry-03-stoffe-reaktionen-und-gleichgewichte/": {
-"h": "14a51aa75087882af56236b1ea4fc210c5967dd73d5edc2558dd07c225952978",
+"https://stoffknacker.com/lernen/chemie/ebmp-umwelt-und-berufsanwendungen/": {
+"h": "7b4127493d71f5c642204c7bfe7bedb0408ba5eed4c4fab98cb9493eeb860d75",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/chemie/v76-bm-focus-chemistry-04-organik/": {
-"h": "7e7aef1b60afe14b8e5044a99e258c36e11264875e3fc404d604e532ddc0f848",
+"https://stoffknacker.com/lernen/chemie/fms-chemie-im-alltag-und-berufsfeld/": {
+"h": "158c04bfa0776c816a9594f1c6a2be0b7c8c0ec9974d8eb357403f7ebbdaf43e",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/chemie/v76-bm-focus-chemistry-05-stoffkreislaufe-und-analytik/": {
-"h": "c3d256924931f72f18422f373ce1fc7f2403fde132bef241b119a4e77f059f57",
+"https://stoffknacker.com/lernen/chemie/fms-stoffe-und-reaktionen/": {
+"h": "f8b8e252916f5ae2588fdd2dbb7402369eb0355926f69aa2224ad531e69468f8",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/chemie/v76-bm-focus-chemistry-06-chemie-und-gesundheit/": {
-"h": "7783d098ec2fa19e2622a5dd9dcc51cdc3f1a52238b3348506564a1ea4b526b7",
+"https://stoffknacker.com/lernen/chemie/gymnasium-gleichgewichte-und-saeure-base/": {
+"h": "66028715de073327f68e5177823590b8642cc5b56e5d6d7d2d31ed869003b411",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/chemie/v76-ebmp-chem-01-stoffe-und-reaktionen/": {
-"h": "2ecd629bc00f18642b7f4b897bba08f7ecfe5ef301d887fa68525e2d4a48907a",
+"https://stoffknacker.com/lernen/chemie/gymnasium-organische-chemie/": {
+"h": "083ba36bb7efbcfb2273dfe4a1d98a49331444dfd9cb472e387364616570f617",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/chemie/v76-ebmp-chem-02-stochiometrie-und-gleichgewicht/": {
-"h": "275f5f60b5d9d1464fbf108d94445cd5c94de5a1d03a8f1c812fa846f2dfc0e2",
+"https://stoffknacker.com/lernen/chemie/gymnasium-reaktionen-und-energie/": {
+"h": "aa360dd07dfa74550c311e504245931e13f09a0a91115ed0b624547f88aab796",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/chemie/v76-ebmp-chem-03-umwelt-und-berufsanwendungen/": {
-"h": "4deccffe2fb7bf3402c79270344216b9871ddd7e146ed3fb0939898a8ead6b8c",
+"https://stoffknacker.com/lernen/chemie/gymnasium-stoffe-und-teilchen/": {
+"h": "422d371fed2dedba5fdfa4fc285c6fb3756d2c6b2d6ad15e83f7a7ab5717948a",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/chemie/v76-fms-chemistry-01-stoffe-und-reaktionen/": {
-"h": "b7d78b4ba54906342ededcefbcdf3325fefdf490f4d549f2ffe9449add965b16",
+"https://stoffknacker.com/lernen/chemie/passerelle-atombau-isotope-und-periodensystem/": {
+"h": "926d160edfcb52c74ab966e947655fda8d1243d4564f3c54ac17b3126790afba",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/chemie/v76-fms-chemistry-02-chemie-im-alltag-und-berufsfeld/": {
-"h": "33d47d593906430ae1d9abf944a744723fdafcdaec1ab0be44728c9619c9dba5",
+"https://stoffknacker.com/lernen/chemie/passerelle-chemische-bindungen-und-zwischenmolekulare-kraefte/": {
+"h": "16b7a1f84d531236a27f49ed84f8aa990f6ad756c96d48529073dc9a4e48e3f9",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/chemie/v76-gym-chemistry-01-stoffe-und-teilchen/": {
-"h": "6c684151701836874f228e23cfb5c600a1847195291cc1476c0bfa3ac4aaab2d",
+"https://stoffknacker.com/lernen/chemie/passerelle-exothermie-endothermie-und-katalyse/": {
+"h": "df92a62f5946fe665a72c7f963861610a14adfad30d3440ede77b4bc2da9a972",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/chemie/v76-gym-chemistry-02-reaktionen-und-energie/": {
-"h": "ed68a487a9d60bdd2e2d23f76321759529f1310a82187b71e5cdf0dc59e57ec0",
+"https://stoffknacker.com/lernen/chemie/passerelle-organische-chemie/": {
+"h": "ef5234cef3e3c0f94e10bc5958976723bef80480030f550d2d89988119a9e6d6",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/chemie/v76-gym-chemistry-03-gleichgewichte-und-saure-base/": {
-"h": "d600440ccc58036303c47c5336b82b6c0a894cc9cccf844570bacf8d7da1b850",
+"https://stoffknacker.com/lernen/chemie/passerelle-reaktionsgleichungen-stoffmenge-und-loesungen/": {
+"h": "2060b34a6077a70982d3c6c450d7a4b6196716f2a5db6db3ae016e6999a77837",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/chemie/v76-gym-chemistry-04-organische-chemie/": {
-"h": "72417498d7e90a22a420082f9ae826860d6b41d6713dc1361770f0e75eebfaba",
+"https://stoffknacker.com/lernen/chemie/passerelle-saeure-base-und-redox/": {
+"h": "abb3fff25fc82e2db4ae83cf81fd755857de45e69688b9e374c98933a0e9dafe",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/chemie/v76-pass-chem-01-stoffe-gemische-und-teilchenmodell/": {
-"h": "ede1071cf5b01341049d9ca22127974af33c78157675e5198eb3ee7c4424c310",
+"https://stoffknacker.com/lernen/chemie/passerelle-stoffe-gemische-und-trennverfahren/": {
+"h": "0c9e5a5a97e9bc8bcddf8db40ea7b8b2a4f27cc31578c357337db1a31141423b",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/chemie/v76-pass-chem-02-atombau-und-periodensystem/": {
-"h": "e7e67d9b8b3ebb833457245d6e087984715f5f840a7a09b7b4d614c061f6af0e",
+"https://stoffknacker.com/lernen/chemie/smp-atome-und-bindungen/": {
+"h": "8f290d0f3aa6e6af421cf0dfde964875057f4140bffd9990f454bc4c51f505ec",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/chemie/v76-pass-chem-03-chemische-bindungen-und-zwischenmolekulare-krafte/": {
-"h": "34870955ce3d21d4da97600f268977e22dd8314f6d5de969ab68ba89f1ac6187",
+"https://stoffknacker.com/lernen/chemie/smp-energetik-und-gleichgewicht/": {
+"h": "e15d81f27df0e592444c8a3e0e42559b56a3273cb183f07b495196d15a0069b4",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/chemie/v76-pass-chem-04-stochiometrie-und-losungen/": {
-"h": "f84b8dd812c82a15bc469a83a23214889f27ba1f6dd7c52cff6b25e34c300204",
+"https://stoffknacker.com/lernen/chemie/smp-ergaenzungsfach-ergaenzungsfach-chemie/": {
+"h": "c926d0ba2ba9fbfcf0630da4d69ce023007ca3a12eb11027a9c32b1cbf296d91",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/chemie/v76-pass-chem-05-energetik-und-gleichgewicht/": {
-"h": "3bbc1d8b808bdae0b3b3880b9c25390caeebb48017761c68b33907659e8be4f8",
+"https://stoffknacker.com/lernen/chemie/smp-organik/": {
+"h": "30603eec52bd4ffc550f3eb210ce93dd5114c357f8cb7555e1b60a949882ca05",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/chemie/v76-pass-chem-06-saure-base-und-redox/": {
-"h": "392f23d7f777b9a2e446615b7f78fa4c1d6a00f4b5b4d43150a4c4a5a0c3fe36",
+"https://stoffknacker.com/lernen/chemie/smp-saeure-base-und-redox/": {
+"h": "5957dff4bacb87d3389febf32183f5fb1906b4fec9582cbefba1cc931253c88f",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/chemie/v76-pass-chem-07-organische-chemie/": {
-"h": "17e450c722dd45949aac0078f11057470243007a745b8a6e7109675e41d1b71d",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/chemie/v76-smp-chemistry-01-atome-und-bindungen/": {
-"h": "72b6b140e7b39be8fd4282c74ff02b1db06d5a69acd9d10141bb480b602baa96",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/chemie/v76-smp-chemistry-02-stochiometrie/": {
-"h": "46f03545dfe82afa9ed806b606605cf20ee523388dec03f71b0cd44114bc1d38",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/chemie/v76-smp-chemistry-03-energetik-und-gleichgewicht/": {
-"h": "b3f156f22a843e2c6a06890afb798cd1f6b86645d493bd4d1c9075f088ce73fc",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/chemie/v76-smp-chemistry-04-saure-base-und-redox/": {
-"h": "03c5a74d5ef4dced436cf1a6ad1cdf7a6ce206b2c6cc59242740699b30e5767c",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/chemie/v76-smp-chemistry-05-organik/": {
-"h": "bd4b294f39713ae930787f49d27d5bb89ca3437973511c3eb36f571b62627be1",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/chemie/v76-smp-elective-chemistry/": {
-"h": "7aed20e5850adf3b84eec311c5f60adb6a10d916ff545c8fe4e1875a3e13fec0",
+"https://stoffknacker.com/lernen/chemie/smp-stoechiometrie/": {
+"h": "c8039ce28fedb45ab6f0f9ac573cf0d4bfce9d759c1b5ef534dda1006b32fd17",
 "lastmod": "2026-12-07"
 },
 "https://stoffknacker.com/lernen/deutsch/": {
 "h": "64cc049eb8823f43736fd47ebb7696e357d28087e88f7f05c148f075f08cb631",
 "lastmod": "2026-11-23"
+},
+"https://stoffknacker.com/lernen/deutsch/bm-muendliche-kommunikation/": {
+"h": "ee1a2a6f15a9e8cfcd88ff3931636c80959ce2d8b65e166b397b0ca6339b9c32",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/deutsch/bm-rezeption-und-textanalyse/": {
+"h": "e1d79edad415ab9ec7b934c9665e8752d918b99bbeb28379552addedd3bc32ff",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/deutsch/bm-schriftliche-produktion/": {
+"h": "8e6ead587b8eef1acb645e7068ea5a6c575451b5f5ab8405bf58a13809e8970f",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/deutsch/bm-sprachreflexion-und-kultur/": {
+"h": "6cc682c3fd6207c97193f7f63bac171f0e08b85bbe8270c5d2b55198106ad729",
+"lastmod": "2026-12-07"
 },
 "https://stoffknacker.com/lernen/deutsch/de-argumentation/": {
 "h": "c3f346cd4c4ae10baf582feb6117b92cdc07b59b644584c8571db890370074f1",
@@ -435,8 +455,100 @@
 "h": "95715ce87d0bdb63591fb0e070a1ab688943dbcbdff519757044d88fed17103a",
 "lastmod": "2026-12-07"
 },
+"https://stoffknacker.com/lernen/deutsch/ebmp-muendliche-literaturpruefung/": {
+"h": "2287f784536b344119cdfdb1ef989384b5f8e31568d4c3cc05e13ede2d241539",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/deutsch/ebmp-schriftliche-textproduktion-und-analyse/": {
+"h": "5a6b62dd5d97b018cb9e681c5cf2c0a8efeba9976cde9e8cafae9693fb6cdb16",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/deutsch/ebmp-sechs-werke-nach-auswahlregeln/": {
+"h": "9fba4b397c6d280b11ff79e6186bf5ba12fda51dd60c8ea3b710d96fec9f547f",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/deutsch/fms-literatur-und-kultur/": {
+"h": "5653e7484b300d1725008078e4bdd9f69ec4eafe5b315c62a2b47277d0d82e15",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/deutsch/fms-schriftliche-produktion/": {
+"h": "39af7c00331a03a027c556c83deffe839f46b4c233b06976432806ea7afb6391",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/deutsch/fms-textverstehen-und-kommunikation/": {
+"h": "0c5c01c7b98a6af4af8c425b54913431599f61196bf1c00ce19be2769eb6b0f5",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/deutsch/gymnasium-argumentieren-und-schreiben/": {
+"h": "78bc3955c3e4ed79a6351d4204fcf4dbd389bd15263b51a86bede0fa513354dd",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/deutsch/gymnasium-sprachreflexion-und-praesentation/": {
+"h": "6554517f998aabda7579956dd406bafc5edd6e77e2125e3284849aeaafce9692",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/deutsch/gymnasium-textanalyse-und-interpretation/": {
+"h": "1283acaceee24f4908ca6b71778f6bd7c79ce278bc44fd84a80f13b1668ab610",
+"lastmod": "2026-12-07"
+},
 "https://stoffknacker.com/lernen/deutsch/new-smp-literature-selection/": {
 "h": "23f0df98b6506041a74a3a08eb4a4bf8554a361ab8642f01361238453388858b",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/deutsch/passerelle-argumentieren-und-pruefungsrelevante-textsorten/": {
+"h": "d48f641be747353003fa8095463cc6663f1a14f934853c65b94bc48f59b36f4f",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/deutsch/passerelle-bertolt-brecht-leben-des-galilei/": {
+"h": "d4a9529c639be113406dc9ba836dc62733f0c092b6e645d706f0f5de3adebced",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/deutsch/passerelle-daniel-kehlmann-lichtspiel/": {
+"h": "753b56bee9a7ba89e57845d99fe7e5dfef386ffa5e9417f0830342f3f6531da8",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/deutsch/passerelle-der-besuch-der-alten-dame-und-der-schimmelreiter/": {
+"h": "6be9f5657dc0a3a14962516a92cd4788b961e526a859d048001ccfdd74fee5ef",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/deutsch/passerelle-erika-burkart-verbindliche-gedichtauswahl/": {
+"h": "88826fcfb573c20d7323f2a0e52fe7284c96098805823423c29ff96ff8f92ba4",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/deutsch/passerelle-heinrich-heine-zehn-gedichte-der-pflichtauswahl/": {
+"h": "dfdd26b65f5761c7b11b9596f0dd0317cfbd72b21932872302081100283ba7bb",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/deutsch/passerelle-literaturanalyse-und-interpretation/": {
+"h": "5c8ea08b6fae057d29244752b78d7c1b83e086f0685bfa86bcad0beeb76da2a5",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/deutsch/passerelle-mariann-buehler-verschiebung-im-gestein/": {
+"h": "2754aebc376aa7e4d2b1acc74ae9d3ef11e9c14c40df27e3b17edc5d0a6ea86b",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/deutsch/passerelle-marie-luise-kaschnitz-gedichtauswahl/": {
+"h": "d8bcf2d78bd24445820b36c58b902f666008514c31aac42c45272236b5dac519",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/deutsch/passerelle-marie-von-ebner-eschenbach-das-gemeindekind/": {
+"h": "a5f352165495cb0e80de8d76e549e4f60ecb2b35f763fd84a2e9087ac3b5814f",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/deutsch/passerelle-meral-kureyshi-im-meer-waren-wir-nie/": {
+"h": "aeb71695c681a1e009c439c86d992731ef8f0c516c35d8573589cc4f14260db5",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/deutsch/passerelle-ralph-tharayil-nimm-die-alpen-weg/": {
+"h": "c1d29f12b2ad49c9e9fbcd78356b19dc4991a039f715e20f96a525129e1c1174",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/deutsch/passerelle-sprachrichtigkeit-stil-und-ueberarbeitung/": {
+"h": "43c1dd6eb293fe2381edce4bfa779fb568d9018b298e1599280d8c6e878ec34b",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/deutsch/passerelle-wolfgang-borchert-draussen-vor-der-tuer/": {
+"h": "dc3e805fd7f5dfc382ca88d6329df4b85bcb49d19aa42915d937b85b47c7fc10",
 "lastmod": "2026-12-07"
 },
 "https://stoffknacker.com/lernen/deutsch/smp-lit-comparison/": {
@@ -455,137 +567,61 @@
 "h": "f3bc06701760b0dc7892749b11675abe48c9bbd17af7252c17f43de980ad0f20",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/deutsch/v76-bm-german-01-rezeption-und-textanalyse/": {
-"h": "f64e43d40dfc1e2ee903b4e540bc891c0f1f61128d1df059711e03df1b54b098",
+"https://stoffknacker.com/lernen/deutsch/smp-literaturanalyse/": {
+"h": "0e3b0ac5f56bc6a076929b71dc9575824e0e98983fd51de62b9d72e51165bc0b",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/deutsch/v76-bm-german-02-schriftliche-produktion/": {
-"h": "60cd6ef84549f2aa32a52d0dfad0736cba68b5d0658e34372f54d1f08b378dd8",
+"https://stoffknacker.com/lernen/deutsch/smp-muendliche-textauszuganalyse/": {
+"h": "2a1b684c32f590268e5eca663e0bd214268bf3b4f4b4c4d6253b6181611f4530",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/deutsch/v76-bm-german-03-mundliche-kommunikation/": {
-"h": "09142f48256101fe6871e967fda785d11c88be5fbb31a2b66c050c0948bae813",
+"https://stoffknacker.com/lernen/deutsch/smp-schriftlicher-ausdruck-und-textsorten/": {
+"h": "3d8601136653ffb3a5bb9a394a343758310198f703377ccc4afaef7b1ea53081",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/deutsch/v76-bm-german-04-sprachreflexion-und-kultur/": {
-"h": "9c43835ebebef16b754f7697c414430a2fcd89020a3d1a575cbaa316e7119de6",
+"https://stoffknacker.com/lernen/deutsch/smp-sechs-ausgewaehlte-werke/": {
+"h": "70197014bbbe269d1ff18fa12ceef4284ffb5988c12743212b3607800fccc98e",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/deutsch/v76-ebmp-de-01-schriftliche-textproduktion-und-analyse/": {
-"h": "ee821be0befdb81c3a260c182578558caaac535841086439e0d13bddd9859634",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/deutsch/v76-ebmp-de-02-mundliche-literaturprufung/": {
-"h": "ac04f294ff89000a466f8c90483d1212ee9c468c597435a72d7a5800265eba56",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/deutsch/v76-ebmp-de-03-sechs-werke-nach-auswahlregeln/": {
-"h": "e1be76adaaf0f4f021cd859452b0b66e101fecdfef77ace79112d7408c91fd01",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/deutsch/v76-fms-german-01-textverstehen-und-kommunikation/": {
-"h": "c1914d8ceaa95e5089a5e87710c30a88b2c48c3a34798053118e803f4dbe3fd6",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/deutsch/v76-fms-german-02-schriftliche-produktion/": {
-"h": "f03574980c1973847e387ae26c3c3d153275809342828af3ba0cfac43247f218",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/deutsch/v76-fms-german-03-literatur-und-kultur/": {
-"h": "038381512aef43ac110833d67b298d281094244cb34bccd15a75d90b188f1d5d",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/deutsch/v76-gym-german-01-textanalyse-und-interpretation/": {
-"h": "cca4fb986a151f0ee5dae73528a642e2bb12c9b062a74f115e4ede2ac22dfa2b",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/deutsch/v76-gym-german-02-argumentieren-und-schreiben/": {
-"h": "40787e1d15e925fee74b7ba6d6e9d4e819681d98df7f5204f985f4845d8d59f4",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/deutsch/v76-gym-german-03-sprachreflexion-und-prasentation/": {
-"h": "a70544f6a01c5ee907aada23a0d23519eaba0bf8af4eab804f0f8ef4f53a4bf3",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/deutsch/v76-pass-de-01-argumentieren-und-textsorten/": {
-"h": "5c3bc727216ce5b69f36f8df7c443cbd5c88520d56c09d7c0bb08c0c328d2ff9",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/deutsch/v76-pass-de-02-sprachrichtigkeit-und-stil/": {
-"h": "2ae784001e17adf42474f061dc67b9b49bcb6d6147fe979b6c7d326d37863701",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/deutsch/v76-pass-de-03-literaturanalyse-und-interpretation/": {
-"h": "9bd8e8256244b53336c99ad01c5199fbeed337177e216c14b7831f4841476cc6",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/deutsch/v76-pass-de-04-verschiebung-im-gestein/": {
-"h": "c24e48a24c31c5d268bba97b2ee0f726ff498d38d65d97b10d333f83d4a65aec",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/deutsch/v76-pass-de-05-der-besuch-der-alten-dame-und-der-schimmelreiter/": {
-"h": "d077d52b011b0bc0ca6e7b578dd17dcf8b70409a4d0255fd35cb255c7af05e89",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/deutsch/v76-pass-de-06-erika-burkart-gedichtauswahl/": {
-"h": "411f2c00ca78df05cb8d98856be9a00e8f427e13b46bc94392ab7975afc86731",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/deutsch/v76-pass-de-07-kureyshi-im-meer-waren-wir-nie/": {
-"h": "d742359d4357117294c6a5735f6f4d86f92f4644d8a30a70073feb8bfda64df4",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/deutsch/v76-pass-de-08-kehlmann-lichtspiel/": {
-"h": "a6c2056fc37d0085e3d43ae37119cc7cd31cadd6dd0a937d1c78481dd63afb0a",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/deutsch/v76-pass-de-09-borchert-draussen-vor-der-tuer/": {
-"h": "def5cb8cbb67ea416b6cba03adce74bc6944c83fe177be6f2ddaec71a814c7b6",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/deutsch/v76-pass-de-10-heine-gedichtauswahl/": {
-"h": "cb0aff7518275616d0f1a6cf2c800339b46ff7bfc9e9f92f53ca6e803a661ebf",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/deutsch/v76-pass-de-11-ebner-eschenbach-das-gemeindekind/": {
-"h": "add54db94873a24d9a57763e28baf84f4aadc2285af7318406be70d3e8a06db6",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/deutsch/v76-pass-de-12-brecht-leben-des-galilei/": {
-"h": "f9697a77657bc9e9bf3bd69c8dda2fec14cc65420cc3c4491fa9bdbb344a7788",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/deutsch/v76-pass-de-13-tharayil-nimm-die-alpen-weg/": {
-"h": "54bd7df456917267b9a7ea1c4771cfa3c8650e5d2a76d5f55a30e371da0dc8cb",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/deutsch/v76-pass-de-14-kaschnitz-gedichtauswahl/": {
-"h": "500a297e9f49b9b68ed2ff9ff4141371f1b5572075863cc403b37c28fdf15293",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/deutsch/v76-smp-german-01-schriftlicher-ausdruck-und-textsorten/": {
-"h": "3febd7b0bec2e0af992ff70e0cab4fadd38f542828b2e2402b6c8521c9693e9b",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/deutsch/v76-smp-german-02-sprachrichtigkeit/": {
-"h": "3e0e2843fe4c3def7eab151566333243e37c3f21a8d8a5c466dd9279110dc487",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/deutsch/v76-smp-german-03-literaturanalyse/": {
-"h": "28da5811cd37852cd72e6aff721410c9e0d9739e9103178ddccbe0fc44bf5aff",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/deutsch/v76-smp-german-04-sechs-ausgewahlte-werke/": {
-"h": "bcab4b4c7dc462b0ca05a1959b2aae37e229f36e1a4f5bd4a351c46b46774a7c",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/deutsch/v76-smp-german-05-mundliche-textauszuganalyse/": {
-"h": "8aa1b97124bcebcde854b69a0a4b9c362873e5552d62112fdd43168bfdf6a9e3",
+"https://stoffknacker.com/lernen/deutsch/smp-sprachrichtigkeit/": {
+"h": "48d71382e9ba6fa5713b7325089f1bd299851922ab90a52109e6d9615a00372a",
 "lastmod": "2026-12-07"
 },
 "https://stoffknacker.com/lernen/englisch/": {
 "h": "38473cb8b58ee4b975fe5362cbc050e837754c14df365439167ae03d4b65bf6f",
 "lastmod": "2026-11-23"
+},
+"https://stoffknacker.com/lernen/englisch/bm-arbeits-und-studienkontexte/": {
+"h": "ee2893f15c5e67e227898e3d9a126ef312809008ce14f15de859d08c86351b9c",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/englisch/bm-muendliche-interaktion/": {
+"h": "5bc949ef9c2fbde2fd46da870c6a9e523cd29c7a450641096c131e5d1f9b5a6c",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/englisch/bm-rezeption/": {
+"h": "ba21bba3b7f3f77bf9799b40a982d1e07b285ed8be464389ea4ad5cae0d7efbc",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/englisch/bm-schriftliche-produktion-2/": {
+"h": "e67d2173aa5b29fcf1a8c4569a31dc694ad11a13094256cc27f238dca9c88d69",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/englisch/ebmp-hoer-oder-seh-hoerverstehen/": {
+"h": "8e33a4813ad4e0ec6b00316f2f1d5ce684e312d36175abd458fa25e85e6d6734",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/englisch/ebmp-muendliche-interaktion/": {
+"h": "5b1cef95dbb593f870eaca61d81f44a9d4596dae28c4366d01344f4d74d519cc",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/englisch/ebmp-textproduktion/": {
+"h": "7f9af2d95d82177cffe34905757d493058830c241100e5a15955fb2087f47262",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/englisch/ebmp-textverstaendnis/": {
+"h": "e0fb360de4f72e9552463f04e917b198330178fefcba149b9f035b2f50c00788",
+"lastmod": "2026-12-07"
 },
 "https://stoffknacker.com/lernen/englisch/en-analysis/": {
 "h": "f432d86152967bb54c6608ae8bafafb8bd2779a7367f1d6b38c810bd82ab25cf",
@@ -615,193 +651,205 @@
 "h": "817e4826652d3d0097b4a21aa106066b48c83b996b8e0e4c8c55f9df96f09fbf",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/englisch/v76-bm-english-01-rezeption/": {
-"h": "94297d917c7caa0cdfa9b28de50ac59aa19264ca5b967f3d432f139da3b6b98f",
+"https://stoffknacker.com/lernen/englisch/fms-interaktion/": {
+"h": "b3cf1672ad0a8619be6f5e7efbdaa3f62f9850133e74539f28cff490cf579e55",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/englisch/v76-bm-english-02-mundliche-interaktion/": {
-"h": "6ea77bbf369da623aa15f03a77a9b68f3f5ecc30dc11c54bfde85751c75624d3",
+"https://stoffknacker.com/lernen/englisch/fms-produktion-und-kultur/": {
+"h": "ffaacf66dc49550f0683903ff92c0bca1fa10bc2558ce2fe9aeae2e700c923d7",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/englisch/v76-bm-english-03-schriftliche-produktion/": {
-"h": "5f6a563da2e8c297ce36ac3b473a630996438815cd19095adb0ef44ced42c48e",
+"https://stoffknacker.com/lernen/englisch/fms-rezeption/": {
+"h": "a6daebf28d092a1a51908333111b97b6165bd7a3bac7a7a647ec007ea6a38a40",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/englisch/v76-bm-english-04-arbeits-und-studienkontexte/": {
-"h": "b8406b82849bf1772fe771e38e0e7e473307f740789e03bb7bba0e0318bf0015",
+"https://stoffknacker.com/lernen/englisch/passerelle-core-grammar-and-vocabulary-in-context/": {
+"h": "906e0e29d4fee63985610fa5cfa50fc30090a9ff73f720f349b7a3247ebfa5a6",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/englisch/v76-ebmp-en-01-hor-oder-seh-horverstehen/": {
-"h": "28de78968f372fe9142f45a9333db461e707a99e5671f73d61bd459cc1f77758",
+"https://stoffknacker.com/lernen/englisch/passerelle-free-writing-200-to-300-words/": {
+"h": "779881fe04ffa314803abe2b43d95f15b08659b6136a5680703ac1c62cbe690c",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/englisch/v76-ebmp-en-02-textverstandnis/": {
-"h": "64bfe80a421c093db31de88c62343934f283986b64f0cb158cfcdee7bde0661f",
+"https://stoffknacker.com/lernen/englisch/passerelle-literature-and-oral-extract/": {
+"h": "5af04f5d55f493a4cefc833c97c8d0b15c79fc6f62110e81e288726e5d5185a4",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/englisch/v76-ebmp-en-03-textproduktion/": {
-"h": "af5f4b26b38024ed754c47e9d9ceaddde9f0ae9c713164c986132f245d0e08e2",
+"https://stoffknacker.com/lernen/englisch/passerelle-reading-a-600-to-800-word-source-text/": {
+"h": "93295b9bcc14772cdd111b66968e6e88109db62a3736d4945b9b6518dcd77874",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/englisch/v76-ebmp-en-04-mundliche-interaktion/": {
-"h": "f53c5c30d3b8f42750cb94c5dd9afcc5a43a6c3b0909b0c0579c7524be991fd6",
+"https://stoffknacker.com/lernen/englisch/passerelle-text-interpretation/": {
+"h": "31d58612d797988dff1ec7d56286e8448e929a7d5af6f4d0a1ef7a8a3b35bef0",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/englisch/v76-fms-english-01-rezeption/": {
-"h": "4889b196ed69e53be1c7fb00aa2a3c5b5645c23759c7053308f7dde0e8756b99",
+"https://stoffknacker.com/lernen/englisch/passerelle-timed-exam-strategy/": {
+"h": "0e3a13ee284b274f85df27f3e50ea6c1c8e2f7ad8f3d56dbb992e0b9a97a4cb4",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/englisch/v76-fms-english-02-interaktion/": {
-"h": "cb2a2a3ebac84432576733f24fc3f0b6917b7bf4b0fd6cb07af87c1a590cac5d",
+"https://stoffknacker.com/lernen/englisch/smp-freier-ausdruck/": {
+"h": "93935cec916b6ec080b9c10932ef59f70d400985ee9699d8c6dcce7bce263303",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/englisch/v76-fms-english-03-produktion-und-kultur/": {
-"h": "c7ed2cbfe191d52a5eb97a7340e88a304dfd162a4ff55879401d1761b2b28b79",
+"https://stoffknacker.com/lernen/englisch/smp-leseverstehen/": {
+"h": "d8fccda8b78cca54a7586a598ff34992692b0d4fa1b6dad68757fe9f239a9d58",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/englisch/v76-pass-en-01-core-grammar-in-context/": {
-"h": "67b9db0f55233534d1bdc3f529261404d52ee89110fce59f388ab654b38ef80b",
+"https://stoffknacker.com/lernen/englisch/smp-literatur-und-muendliche-pruefung/": {
+"h": "f5aa1a7274f18f103f965aa0f89fa43e63a62e56779e8efeccf156a1b26d1703",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/englisch/v76-pass-en-02-reading-600-to-800-words/": {
-"h": "833443b4a7b9788e6ca236756a9259c368a1b7bef8714c75ae1fbf4a372f3689",
+"https://stoffknacker.com/lernen/englisch/smp-sprachsystem/": {
+"h": "a7dfee8d94a777c68a1cec7a93f1ae1361c5aa57955cc4aa48c0dfabf77b3085",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/englisch/v76-pass-en-03-text-interpretation/": {
-"h": "85b1ff510d03622d28005390298ac0ae5bcc2b198fb00de1ec0d92efb98eece2",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/englisch/v76-pass-en-04-free-writing-200-to-300-words/": {
-"h": "f277407e7d21e73e124d9396d8c895c34c0bee5ae7a303d05e1809ccad1e93a0",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/englisch/v76-pass-en-05-literature-and-oral-extract/": {
-"h": "7fdd1eaba47736cdd0ce42958ad7a8e6b7df4432629555cfdcbb13c7adf0ad67",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/englisch/v76-pass-en-06-timed-exam-strategy/": {
-"h": "49de64adad4643667728e0043155b8c8254f23a8c034fe9450b22dde71a2512c",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/englisch/v76-smp-english-01-leseverstehen/": {
-"h": "320d9daf947caf0325373faa97577c913d416f91516519aa81130a47809c7e91",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/englisch/v76-smp-english-02-sprachsystem/": {
-"h": "5373afc682a77931a9462a799648b1e3686a92a7bac2420b7887610a12084c83",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/englisch/v76-smp-english-03-textinterpretation/": {
-"h": "349208e48ecf0ba7522fd9282acfd8c23e08da31710c5b24e1167255aa5c6295",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/englisch/v76-smp-english-04-freier-ausdruck/": {
-"h": "9f8ecbaa9d997719cf603f675978c0ead0ef9c5fa0187697db947c0f163b10b0",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/englisch/v76-smp-english-05-literatur-und-mundliche-prufung/": {
-"h": "1adf4a350075cffb5f47680830908d51d79dd797b36dd8b36638fd8c15740d7c",
+"https://stoffknacker.com/lernen/englisch/smp-textinterpretation/": {
+"h": "2b26bcc7398ec3ed7a029f1e82772f8bf1a07e258dbcd06a05089f1b494d8883",
 "lastmod": "2026-12-07"
 },
 "https://stoffknacker.com/lernen/fms-gestaltung/": {
 "h": "a1460e14e93f85212826875e8b91c27ee737efab9c056cbd1caaa3489de08566",
 "lastmod": "2026-11-22"
 },
-"https://stoffknacker.com/lernen/fms-gestaltung/v76-fms-field-fms-design-01-wahrnehmung-und-analyse/": {
-"h": "60a91d9070f81142d969b4526dc13a5c8dce6f5e332181dd8211a373f0dfbcc6",
+"https://stoffknacker.com/lernen/fms-gestaltung/fms-gestaltungsprozess/": {
+"h": "d1385be14a35484a6829a7caf4db9bd7a05d5d0ee5fdb67ec4490c3f4a281530",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/fms-gestaltung/v76-fms-field-fms-design-02-gestaltungsprozess/": {
-"h": "c480fe02174a621e532985b99d6a5b47fc44188eb04565a7b6108a5529fc5b35",
+"https://stoffknacker.com/lernen/fms-gestaltung/fms-portfolio-und-praesentation/": {
+"h": "9473c37cb08c0af0e1fbb86ba271e5720a4ad30215477a88da3e25f3d4d27ab8",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/fms-gestaltung/v76-fms-field-fms-design-03-portfolio-und-prasentation/": {
-"h": "c7835442f2057f3aec0c3d32c1fed0c7e1c6241a915c457f70d1de43ce71f4c7",
+"https://stoffknacker.com/lernen/fms-gestaltung/fms-wahrnehmung-und-analyse/": {
+"h": "f92d967f46479cc796e98a17f4d2a341752b9f6d8fd570617b647148a5ebcfb5",
 "lastmod": "2026-12-07"
 },
 "https://stoffknacker.com/lernen/fms-gesundheit/": {
 "h": "3906cc6e329293a7e5135968e78e8b49714f73d766768e2df99b195a3e394eee",
 "lastmod": "2026-11-22"
 },
-"https://stoffknacker.com/lernen/fms-gesundheit/v76-fms-field-fms-health-01-anatomie-und-physiologie/": {
-"h": "5af7d72b1d17e9793be8ae7af9838f268bbdf1b3c08edb5f4c865f0e15157c3f",
+"https://stoffknacker.com/lernen/fms-gesundheit/fms-anatomie-und-physiologie/": {
+"h": "503853c80fc5ce0d8418fa94eed5023b139bfd22cf06e3d082d8cb9ee48a3c91",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/fms-gesundheit/v76-fms-field-fms-health-02-gesundheitssystem-und-pravention/": {
-"h": "a9b556470d33851fdcd8b7d2f5b970274be0ec502914527b9ec92a422aa6ace2",
+"https://stoffknacker.com/lernen/fms-gesundheit/fms-ethik-und-kommunikation-im-gesundheitsfeld/": {
+"h": "557a894715739d32ca036a963d43f9a628d50d15cc167d7edd61b3d555afd1fa",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/fms-gesundheit/v76-fms-field-fms-health-03-ethik-und-kommunikation-im-gesundheitsfeld/": {
-"h": "664afce4771acb8e5410e8417ce0c493bd3bdc38f67ccb8f4c76917e1d28138f",
+"https://stoffknacker.com/lernen/fms-gesundheit/fms-gesundheitssystem-und-praevention/": {
+"h": "f3159b691f8fd5c43682cd4947a036ce45da89dc9402605d955cf233e096a23d",
 "lastmod": "2026-12-07"
 },
 "https://stoffknacker.com/lernen/fms-kommunikation/": {
 "h": "81fbfd836041829254abb5f965230882ce2d44130834acb01ef62cdeef6edf29",
 "lastmod": "2026-11-22"
 },
-"https://stoffknacker.com/lernen/fms-kommunikation/v76-fms-field-fms-communication-01-medienanalyse/": {
-"h": "004c5d698f532784fae46d002dfae80fbba45e5cba70a5136d47f020d99058ec",
+"https://stoffknacker.com/lernen/fms-kommunikation/fms-digitale-produktion-und-praesentation/": {
+"h": "fcb110123ffabf3ea95de75ad8d9ff89c1e1c306e6a4d5e7d2898760b9014352",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/fms-kommunikation/v76-fms-field-fms-communication-02-recherche-und-quellen/": {
-"h": "a56c60d818ce88aa7e7b636a66713c563709fb13444dcdefa7cc09d2e3a7819d",
+"https://stoffknacker.com/lernen/fms-kommunikation/fms-medienanalyse/": {
+"h": "fdd2d30940567cc90004267485320a23cd78b966ed3f58d800c7697808015965",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/fms-kommunikation/v76-fms-field-fms-communication-03-digitale-produktion-und-prasentation/": {
-"h": "50c7f6fe384191a6688465555ccc36d099afe2a9c534d0c4a9bb8551926cca4b",
+"https://stoffknacker.com/lernen/fms-kommunikation/fms-recherche-und-quellen/": {
+"h": "d3b4d5a058825020689db1e8e5e03b905c5dc9f1a5a38465346cea9d8bbe6e4b",
 "lastmod": "2026-12-07"
 },
 "https://stoffknacker.com/lernen/fms-musik-und-theater/": {
 "h": "b9318e237fd82ab988cdd2c874434f59d2aaac495f565df437ae09478cf61501",
 "lastmod": "2026-11-22"
 },
-"https://stoffknacker.com/lernen/fms-musik-und-theater/v76-fms-field-fms-music-theatre-01-analyse-und-interpretation/": {
-"h": "3a77bcc7540c11846dff888588124b31ea3cdb87d9400f456ead697bcadb7846",
+"https://stoffknacker.com/lernen/fms-musik-und-theater/fms-analyse-und-interpretation/": {
+"h": "83bf92373c56974d46cc0d3c5fdc4f7c63549c7996b8a9eaf07e6a48a50d33c6",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/fms-musik-und-theater/v76-fms-field-fms-music-theatre-02-auffuhrung-und-produktion/": {
-"h": "f779788bd2cca0ddd1b9d33f91eb79684feead84ac39b91431a3dd8d2eb81f56",
+"https://stoffknacker.com/lernen/fms-musik-und-theater/fms-auffuehrung-und-produktion/": {
+"h": "9591fea341e85a87c7c169be51337d09230cf3f1c09d3cc9dcfcb1b2bef2fb1b",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/fms-musik-und-theater/v76-fms-field-fms-music-theatre-03-dokumentation-und-reflexion/": {
-"h": "65ccda9750f4587e942d0b45413b371d152c576c195115936487ef6f2256a116",
+"https://stoffknacker.com/lernen/fms-musik-und-theater/fms-dokumentation-und-reflexion/": {
+"h": "22c612041ecb6200517561cbc1854d9c8c12b713396d36a8bb897013a1936541",
 "lastmod": "2026-12-07"
 },
 "https://stoffknacker.com/lernen/fms-paedagogik/": {
 "h": "6c8c24dc48e73c6533bfd32d0dd740dab08b7e5c52b8d667a03f0b620b161322",
 "lastmod": "2026-11-22"
 },
-"https://stoffknacker.com/lernen/fms-paedagogik/v76-fms-field-fms-pedagogy-01-entwicklung-und-lernen/": {
-"h": "a780ef7b02d057f35cb9dd8ed0f148d804e48d3947d67f299155fe13dab87243",
+"https://stoffknacker.com/lernen/fms-paedagogik/fms-beobachtung-kommunikation-und-reflexion/": {
+"h": "086801750009e2f3d0d09525fb535ef755813540e391554384437a64a9931706",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/fms-paedagogik/v76-fms-field-fms-pedagogy-02-erziehung-und-bildung/": {
-"h": "3d6f276e4fa95fd985296002598e3aa5177b7efe2fab396db3d3dc8f18ca4285",
+"https://stoffknacker.com/lernen/fms-paedagogik/fms-entwicklung-und-lernen/": {
+"h": "1d78be7cc811623c8aeb512c036772de6279b2c1703014bc66cdbab2717cd6c7",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/fms-paedagogik/v76-fms-field-fms-pedagogy-03-beobachtung-kommunikation-und-reflexion/": {
-"h": "a29c167af018c3931cd620fcaafa2a43066dc6ec5c203e7d40d5417b63edfe15",
+"https://stoffknacker.com/lernen/fms-paedagogik/fms-erziehung-und-bildung/": {
+"h": "4fe6f4b9bbb70a8475b7f615118ec00c6334ccafb223255fc1553e572fea9bef",
 "lastmod": "2026-12-07"
 },
 "https://stoffknacker.com/lernen/fms-soziale-arbeit/": {
 "h": "1c84eacf88016520544ac6f1aa64ce7c5ec65955ecfb2cf9c88117fa550a502d",
 "lastmod": "2026-11-22"
 },
-"https://stoffknacker.com/lernen/fms-soziale-arbeit/v76-fms-field-fms-social-work-01-soziologie-und-gesellschaft/": {
-"h": "1621bb9940bc1d23da9c10224f06fe8b637ec73ba4019ea1d2d7875ccdbf711a",
+"https://stoffknacker.com/lernen/fms-soziale-arbeit/fms-psychologie-und-entwicklung/": {
+"h": "c9794483d5679f2eb16a82e1ddeee7f104928d46ba742c47ac98f4387dcec6b7",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/fms-soziale-arbeit/v76-fms-field-fms-social-work-02-psychologie-und-entwicklung/": {
-"h": "73adb6aee874b589fd84e4bccdbd2369dcb3072a53def5746c4b34a811c991fe",
+"https://stoffknacker.com/lernen/fms-soziale-arbeit/fms-soziale-institutionen-und-fallreflexion/": {
+"h": "0d4f2df58d98c3911b9cb927ddccff859467a11b40dbf985581a7f4db9439397",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/fms-soziale-arbeit/v76-fms-field-fms-social-work-03-soziale-institutionen-und-fallreflexion/": {
-"h": "50e0124718f641a4d83555d6e288a2c62692caa85c010220be7186d89568bdf7",
+"https://stoffknacker.com/lernen/fms-soziale-arbeit/fms-soziologie-und-gesellschaft/": {
+"h": "c6fb471b5e149c016a491c811ca8d65f068356237f65a8a680e09d4988d8ae91",
 "lastmod": "2026-12-07"
 },
 "https://stoffknacker.com/lernen/franzoesisch/": {
 "h": "4c3c4996a4e7dc1c55014472156a8746b5c3746a208a41275c067046dd697f95",
 "lastmod": "2026-11-23"
+},
+"https://stoffknacker.com/lernen/franzoesisch/bm-interkulturelle-kompetenz/": {
+"h": "11c73e2ce2592a923126ea46317cf9216ddcb2d3f2dfc485334d9079b518818b",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/franzoesisch/bm-muendliche-interaktion-2/": {
+"h": "d63c13941704a65e2ee3c02989e0219504245c8964ef25d9753333af78b4074c",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/franzoesisch/bm-rezeption-2/": {
+"h": "536bca7af6cd4bf3fc469c4c953102b2651159ffa55a77a5cdf955c25aa1e123",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/franzoesisch/bm-schriftliche-produktion-3/": {
+"h": "baee40858982ea042cad789934f65573cb32a2ac0c4dc4fa085f606975d1c437",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/franzoesisch/ebmp-hoer-oder-seh-hoerverstehen-2/": {
+"h": "a8c533ba218d25e0325d53f42517f5a781c619be19f8e90f9bd79ebf7dc1bcc1",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/franzoesisch/ebmp-muendliche-interaktion-2/": {
+"h": "e030ee1df95ed14b95d37413c550c0d14ce4bd2a5b450538e80669b7986e1395",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/franzoesisch/ebmp-textproduktion-2/": {
+"h": "233f40179271edec617038749e14adb7301e148e3ade9ebb21934792e6a56e63",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/franzoesisch/ebmp-textverstaendnis-2/": {
+"h": "4984697b2fb4bfccb6a6ae88b5b97d8a0b8837fdb5133f324127ce56130bcfb3",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/franzoesisch/fms-muendliche-interaktion/": {
+"h": "22d7f4d3765223ec4ac4c9cf74de0650f512051d06ced591990693338ae35615",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/franzoesisch/fms-rezeption-2/": {
+"h": "60f29430049967e0ddeabd5d446740849f728c11da5a0499548964440596473d",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/franzoesisch/fms-schriftliche-produktion-2/": {
+"h": "6a5b7d044d4f5881483b2475108935f374cd7517addbd6a66c338da082a205ab",
+"lastmod": "2026-12-07"
 },
 "https://stoffknacker.com/lernen/franzoesisch/fr-adjektiv-05-angleichung-und-stellung/": {
 "h": "800e4409d073ff7b092875f5c6c622a98a7a3e8e630e6e2810905b0b1af06a71",
@@ -855,89 +903,57 @@
 "h": "30fc5397cb89b98b8d0485205b1ee00f773549953afd1166038f792d93921f80",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/franzoesisch/v76-bm-french-01-rezeption/": {
-"h": "2385bf805fc767473d460d07a111d6f8d2622db665355fd7498da648a4423791",
+"https://stoffknacker.com/lernen/franzoesisch/gymnasium-kultur-und-literatur/": {
+"h": "a52ee966a62e6464b66b79e8efbf9a9629b0f315f0947882b18c6fa430bec816",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/franzoesisch/v76-bm-french-02-mundliche-interaktion/": {
-"h": "9ef64f5bab5746c535ae546c48dcfcaa1d803bef06ee4118df77cc3d816b5da2",
+"https://stoffknacker.com/lernen/franzoesisch/gymnasium-muendliche-interaktion/": {
+"h": "ac5be4d1c37921f57d6d91118e147c6142d10cfa7735b2aa29aeb0308fd2a482",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/franzoesisch/v76-bm-french-03-schriftliche-produktion/": {
-"h": "d9e7f65d6f1ce911a7e69e7244aa088c82930bdc6b22278b514bb530555fdfe0",
+"https://stoffknacker.com/lernen/franzoesisch/gymnasium-rezeption/": {
+"h": "aefc8d63dfca489ce17d03680e35f04e544626d888205389af0ae4ad4c4a5974",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/franzoesisch/v76-bm-french-04-interkulturelle-kompetenz/": {
-"h": "030c40d4c28256747b3f8dbe33ae493ad7ae894b3f193d2fdc2cf747ba8fea9a",
+"https://stoffknacker.com/lernen/franzoesisch/gymnasium-schriftliche-produktion/": {
+"h": "682df3685f280c9e88ad38c6baa84d81079a11c5321b8a3a36ff8e5716b9e5a9",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/franzoesisch/v76-ebmp-fr-01-hor-oder-seh-horverstehen/": {
-"h": "493d585cb48e7b96854f4474df9922d59d4932084c3d81941b50eb11d7ab0e78",
+"https://stoffknacker.com/lernen/franzoesisch/smp-leseverstehen-2/": {
+"h": "c57b29652990850283f5cdd1473761db74b32d81fb4858c220d595b849f4409c",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/franzoesisch/v76-ebmp-fr-02-textverstandnis/": {
-"h": "a07d08741ba141f8f66f4d079cd4952a331a62fb7f2c0974131b47d0ad18ff7c",
+"https://stoffknacker.com/lernen/franzoesisch/smp-literatur/": {
+"h": "b15ba7321943f935cbaf912c7251302a702f0bfbb5e9aef02f202670f8a96caa",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/franzoesisch/v76-ebmp-fr-03-textproduktion/": {
-"h": "33e83ec449e75b025f7326e0c82ee1d95e8bd2ba6f0ad9ff206fda0393bb7905",
+"https://stoffknacker.com/lernen/franzoesisch/smp-morphosyntax-und-wortschatz/": {
+"h": "cb3967ed4cb37e48a27269d247cd3a6ee14ff389ec19a91526f736276e6a4340",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/franzoesisch/v76-ebmp-fr-04-mundliche-interaktion/": {
-"h": "a59c54ce5d3012d1bcbdbbd5d1fc842f520cf102c9d600a860dcd11491dd0135",
+"https://stoffknacker.com/lernen/franzoesisch/smp-muendliche-pruefung/": {
+"h": "913de9d66c3f43d080992df4ccd339f4660b0650191d1d99082dd4ac90b1f2cc",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/franzoesisch/v76-fms-french-01-rezeption/": {
-"h": "cf6b35b83995b1f49e80221fbabbd218428a219c909ae896e50ec4638b1af46a",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/franzoesisch/v76-fms-french-02-mundliche-interaktion/": {
-"h": "554803101b372c7cd998f477fd8a3cdcbdbc50253656aea480345aa7b2823e85",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/franzoesisch/v76-fms-french-03-schriftliche-produktion/": {
-"h": "de0e850ff0969275b6840fecc517be7f191eeead1e98c79892197cd759b94f3f",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/franzoesisch/v76-gym-french-01-rezeption/": {
-"h": "05ba09f837be3f94b4b92197348e606e0260b8c3107cede6aeb8140b211de88e",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/franzoesisch/v76-gym-french-02-mundliche-interaktion/": {
-"h": "d3e4ed08b0699ebe3595fc47f46cc5820c447673900ca66ce186ae928247e642",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/franzoesisch/v76-gym-french-03-schriftliche-produktion/": {
-"h": "421b2ab25492abd358ba00b7c49a985b46a6a03ef9801ade9541d5ea61604aba",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/franzoesisch/v76-gym-french-04-kultur-und-literatur/": {
-"h": "0bbd39799e170ec0ac75fc035960c1fb76b58ef00f7f9d7e8fa8aa04752ce42e",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/franzoesisch/v76-smp-french-01-leseverstehen/": {
-"h": "e9bed6067c2d29721d6fac86629bbe0873bcd1bd59f83f21fb62c38f5216344b",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/franzoesisch/v76-smp-french-02-morphosyntax-und-wortschatz/": {
-"h": "a6fabc769e0b8247d16531d0be5954d40e3dbefb2409a7f1a2a212f4298066c9",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/franzoesisch/v76-smp-french-03-schriftlicher-ausdruck/": {
-"h": "07e757e3717481a33646a1b0c8ce1eaa21681af1574eb3626839f9e325ba76ee",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/franzoesisch/v76-smp-french-04-literatur/": {
-"h": "7054c6780cdfe62e26a14e446b723498ef81bed739bbeebe45c871cd1ad40edf",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/franzoesisch/v76-smp-french-05-mundliche-prufung/": {
-"h": "9f56de8a7219a2432a9ebf1a72b298475b8159edd84161874fb75256e3a63c46",
+"https://stoffknacker.com/lernen/franzoesisch/smp-schriftlicher-ausdruck/": {
+"h": "e636cf0338bdd55e32662c1c5307e56fa17f368f3fdc028c83a0d12a1aba3ab9",
 "lastmod": "2026-12-07"
 },
 "https://stoffknacker.com/lernen/geografie/": {
 "h": "5b11f65f944e553f6c38b7ad5465e678a589d51b067e5ab7e5dbebfa95cbae88",
 "lastmod": "2026-11-23"
+},
+"https://stoffknacker.com/lernen/geografie/fms-bevoelkerung-und-wirtschaft/": {
+"h": "dbfd4a8fe67c839dd6c68e4e589df3897c8aae4288c966d02149b3591d73e9bb",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/geografie/fms-nachhaltigkeit/": {
+"h": "385c94c03b559446b7bc36b45ca2a66d32e3dc6b37bf83b176fa58c93e065f6d",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/geografie/fms-raum-und-umwelt/": {
+"h": "312675b80f75b1b2454baed6f72b77529b0949b151b9db5d8fec99b93519312d",
+"lastmod": "2026-12-07"
 },
 "https://stoffknacker.com/lernen/geografie/geo-climate-change/": {
 "h": "159b4b3b8d09b5e8f6cfac609e080141b6960a1cd5d024bc96d381cd07cf1d95",
@@ -1007,101 +1023,141 @@
 "h": "a725cb2f7d1e9798e879c368c10adb58fec3dad0229178368465591f84134f85",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/geografie/v76-fms-geography-01-raum-und-umwelt/": {
-"h": "b9373b22dc54c138c7d697da23735508cf238b0d481053d7a55c56b1f2f62e2b",
+"https://stoffknacker.com/lernen/geografie/gymnasium-bevoelkerung-und-raeume/": {
+"h": "c509b648fe619fe7bc8a8889239c46fb15599bb41a678472e1693f760deb7a63",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/geografie/v76-fms-geography-02-bevolkerung-und-wirtschaft/": {
-"h": "ae0d992c414597205f526253aad64214071fbca2b975a572e9d069f6a7b61261",
+"https://stoffknacker.com/lernen/geografie/gymnasium-geosysteme/": {
+"h": "bff96f85929bad1a027b04ed93b833f1aaf41e041030cbcea3453dfc6afc5a8e",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/geografie/v76-fms-geography-03-nachhaltigkeit/": {
-"h": "6fde28cef2da3365b07e3bd4317cdb2f3a9dd7773e8ab552f51fc20f88f4baf6",
+"https://stoffknacker.com/lernen/geografie/gymnasium-nachhaltigkeit-und-raumplanung/": {
+"h": "b2a894f24764836eb1d37a3d7b4bc194f91dafcc11994025902b6a3e6cf3314f",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/geografie/v76-gym-geography-01-geosysteme/": {
-"h": "ea181be5ceba00265b5b41aed7452cf7a32f396cd7cad80add8fbf3e2bf91eda",
+"https://stoffknacker.com/lernen/geografie/gymnasium-wirtschaft-und-globalisierung/": {
+"h": "10b1a1e07d147cb1cd0192cb9007e09e46dae3270b67b750fae53700aa6e0f39",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/geografie/v76-gym-geography-02-bevolkerung-und-raume/": {
-"h": "3a6cdd4c96486461387c8022605c2a9b595c1e80673cd01130f48647f9b0c4d6",
+"https://stoffknacker.com/lernen/geografie/passerelle-allgemeine-geologie-und-geologie-der-schweiz/": {
+"h": "4783d400a6b7d3fc312f2c3c13a506d6561422014adc39a9b0305e597b683031",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/geografie/v76-gym-geography-03-wirtschaft-und-globalisierung/": {
-"h": "8ed047f090f9bbd9447a5580cf3376b3cd5c0b9c5261e3b7b8d6aa5d46f56c33",
+"https://stoffknacker.com/lernen/geografie/passerelle-demographie-migration-und-entwicklung/": {
+"h": "e42ad77b80f8ca126f83989b6171c06e38d4211ab108a106d5d7e03af166d309",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/geografie/v76-gym-geography-04-nachhaltigkeit-und-raumplanung/": {
-"h": "6d568ced6fb39ed122e902ddbd4b3dfd8951cb4385b664a0f362dd5f36df7d84",
+"https://stoffknacker.com/lernen/geografie/passerelle-energie-verkehr-und-raum/": {
+"h": "9739f3fe4d4afe79e367b1b0e682ba93a41195ad3721d78206a4b283f73133e0",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/geografie/v76-pass-geo-01-wetter-klima-und-klimawandel/": {
-"h": "9dd43e6cc431fabdd5bb9ed7f9b296ed55a9dd9d78a096d988a651b10e494a1c",
+"https://stoffknacker.com/lernen/geografie/passerelle-regionalgeografie-china-pruefungsregion-sommer-2027/": {
+"h": "50eadc9e2ff8409882d96073eb3f08b93ca2e4d208d2c03246ab179729eccda2",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/geografie/v76-pass-geo-02-geologie-plattentektonik-und-relief/": {
-"h": "920a87a26b2ea1702f2916173ad8ca60dc9caf7c3d768a4331e0f3e326d39c19",
+"https://stoffknacker.com/lernen/geografie/passerelle-regionalgeografie-europa-und-eu/": {
+"h": "720da70913e90a4edb64908340c68acc6108601c0a4047403be3f6d02693b517",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/geografie/v76-pass-geo-03-bevolkerung-migration-und-entwicklung/": {
-"h": "a6bf95bde262d71eaf81cb95af8b8ece8b5482afbe195612b6bd8185a609fa0e",
+"https://stoffknacker.com/lernen/geografie/passerelle-regionalgeografie-japan-pruefungsregion-winter-2028/": {
+"h": "6a868cbebdece1aaf551c59ab7026cc5837b9e4541b5a997bc930aab6eaa4955",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/geografie/v76-pass-geo-04-siedlung-stadt-und-raumplanung/": {
-"h": "8d6ab3c129475ee6b3f90360f4c6ba3cd68b693f94c64f3aa9cbcfe09484b59d",
+"https://stoffknacker.com/lernen/geografie/passerelle-regionalgeografie-usa-pruefungsregion-winter-2027-mit/": {
+"h": "8f2a1cc425a0667832531e9eb4982f7e81666a25a7edb21cfb79156b0aa34d10",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/geografie/v76-pass-geo-05-wirtschaft-landwirtschaft-und-globalisierung/": {
-"h": "aec08b8cebfbf3398964b8b2026a7aafda145300c2ab4f37da997aaadafe78c5",
+"https://stoffknacker.com/lernen/geografie/passerelle-stadtgeographie-und-raumplanung/": {
+"h": "d9e42619f0d77631bc2c8be209221447afe1da72dcc6881a93bef34f9410624f",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/geografie/v76-pass-geo-06-energie-und-verkehr/": {
-"h": "c08a900d1072bd5a119193db8615d50e3436363fdcc9ccf2c7ba1eaff3bfe3e8",
+"https://stoffknacker.com/lernen/geografie/passerelle-wetter-klima-und-klimawandel/": {
+"h": "19b96c3b5b6bf36c16e9dba989adefc2c3692149dbc08ea9bcd33eb0bbdbcef4",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/geografie/v76-pass-geo-07-regionalgeografie-japan-winter-2027/": {
-"h": "13d0e19740a2bc70dd9506cdf4130587a2aa0a4a709baaabecd8d86ecaa57ce0",
+"https://stoffknacker.com/lernen/geografie/passerelle-wirtschaftsgeographie-landwirtschaft-und-globalisierung/": {
+"h": "328a89fcb00eceeca75e1a387487f84a8a0223b44e103517139a54ff5bd9d543",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/geografie/v76-pass-geo-08-regionalgeografie-china-sommer-2027/": {
-"h": "a2452ea28918e5b581b2ac4aead6756a5cc918872fbab648430bab37a8b6cf43",
+"https://stoffknacker.com/lernen/geografie/smp-bevoelkerung-und-migration/": {
+"h": "d428ee864231cd674ed57a9f103fe1cf77cd5bc32f4eba50f509b76f8f9be186",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/geografie/v76-pass-geo-09-regionalgeografie-japan-winter-2028/": {
-"h": "92f3501395f41d95dd4830a05550af79ab32f5eaf3cdf3c54180478e2990776f",
+"https://stoffknacker.com/lernen/geografie/smp-entwicklung-und-nachhaltigkeit/": {
+"h": "377dad7f043c9e103ef598b99e6e2033462bcc5ddc18ad8f0ead71994b87909e",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/geografie/v76-pass-geo-10-regionalgeografie-europa-und-eu/": {
-"h": "ac76dfeb3ac2b0ca5a6def01ec319cab80445e0040e5560d7376df5d8215ade6",
+"https://stoffknacker.com/lernen/geografie/smp-ergaenzungsfach-ergaenzungsfach-geografie/": {
+"h": "be952d80aeeb1d0894d2a43f10b0c4e5129130f276d8935fa37bd331474c1fa2",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/geografie/v76-smp-elective-geography/": {
-"h": "9460e96fdf6a62834a72e294f2e1a5c1362b6d3c8d6c6e49c3ce08330b44ac29",
+"https://stoffknacker.com/lernen/geografie/smp-geologie-und-klima/": {
+"h": "120dca77f5dbf7a2f5d6124a4260f6f3e428d91c059d8d6746b5a0a96274916d",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/geografie/v76-smp-geography-01-geologie-und-klima/": {
-"h": "6fdc0b34a55f9e85bcb01dea9ca0a6ef3132f9b479f60b5d81abc2e34fca1f6a",
+"https://stoffknacker.com/lernen/geografie/smp-siedlung-und-raumplanung/": {
+"h": "6758b9f6e73b64926fde3f6a21dd85d20bb046e7fe01815af0821eb26999c404",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/geografie/v76-smp-geography-02-bevolkerung-und-migration/": {
-"h": "9ac990858890507b26ee473f6e1da4910310cf2229de22fcc2d43f0b302be7f4",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/geografie/v76-smp-geography-03-siedlung-und-raumplanung/": {
-"h": "16a05c0d89f03becdb06ec838c86c42a8787059a9e0715a652a45650ebf274e1",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/geografie/v76-smp-geography-04-wirtschaft-und-globalisierung/": {
-"h": "dfb6d5f42ac5d31d99fd5c82599ee6260c22567cccd40c029737b99e18e897c2",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/geografie/v76-smp-geography-05-entwicklung-und-nachhaltigkeit/": {
-"h": "3e19b01510781416445e8cf5bfcfcb86a98fe1a8533f31a30b81b4d279a88a1c",
+"https://stoffknacker.com/lernen/geografie/smp-wirtschaft-und-globalisierung/": {
+"h": "0423e4a68bfe9630c5780864c24b3deaaa3f2aa5bfb47fd136d16a7be0bbd070",
 "lastmod": "2026-12-07"
 },
 "https://stoffknacker.com/lernen/geschichte/": {
 "h": "5ac591f827ace7b87b9e62375e28c8d34e21b455dcf7d760aa47429e543d26e3",
 "lastmod": "2026-11-23"
+},
+"https://stoffknacker.com/lernen/geschichte/bm-politische-und-soziale-entwicklungen/": {
+"h": "4a99c51cbfe0e28b5d3ae12bf6409c59252a6456c16817758110e4cedccb70d9",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/geschichte/bm-quellenarbeit-und-urteil/": {
+"h": "82253e6ee1babb8743aced6fc26052abc3e9122b1c8325435be5aa7cc52aef3c",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/geschichte/bm-schweiz-und-internationale-beziehungen/": {
+"h": "d90cd79affa72c9dfdc36b8fe5c7fac7d8310446f8df0838675d45cd5174283d",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/geschichte/bm-schwerpunkt-geschichte-und-politik/": {
+"h": "3cba7a7bc0441aa0191b81feecdc142a78e794e126cd6d3fbead3d34d06bf7b5",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/geschichte/ebmp-politische-und-soziale-entwicklungen/": {
+"h": "cad2a9765d73772296b8e48e8b6d3c394eb37d1aae6dfa4cd905618aa724250d",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/geschichte/ebmp-quelle-und-urteil/": {
+"h": "8bd9466bbb90ac5fea38992b0fff6368fb99505129020fbaf8e6e36c0e561779",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/geschichte/ebmp-schweiz-und-internationale-beziehungen/": {
+"h": "96ebd53b5fb8998d46e837519f3c7e6882eb1a60e823808e1583aeac0988c356",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/geschichte/fms-politische-und-soziale-entwicklungen/": {
+"h": "56e86f625b4be7903152327e7ad19906a806c25d4c8496903b3b2a29212b75d4",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/geschichte/fms-quellen-und-urteil/": {
+"h": "177bbe165d4d9369486215aba835e692d03a1b0d2b044b0a267fe843a4692b36",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/geschichte/gymnasium-politische-und-soziale-transformation/": {
+"h": "6979c8d2b9ab5cfefaad3dfc491352e8c49379003ec306866a36062ba1935484",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/geschichte/gymnasium-quellenarbeit/": {
+"h": "a25a7bf1747db0915cee2cb60b845a29478c6fa21a496395c9a3ea10ee543b71",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/geschichte/gymnasium-schweiz-und-welt/": {
+"h": "3f2771f363a89d1eeb8c529ec5ce4fa91b1d9e2002740b35b92d9ce650d78a37",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/geschichte/gymnasium-urteilsbildung/": {
+"h": "18f3b528eba37dc1f4113fb5ac70e789ab5aafec66985294b3d6a7ca877f0f27",
+"lastmod": "2026-12-07"
 },
 "https://stoffknacker.com/lernen/geschichte/hist-bandung-decolonisation/": {
 "h": "c2947229ebb35852af09778caee2405d10d99dedfbb3f7cd31e172037ce48398",
@@ -1167,117 +1223,89 @@
 "h": "9e71efae49bc773e851da5158bbce587fee02cabb9e4f8a77ad82df960edb294",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/geschichte/v76-bm-focus-history-01-geschichte-und-politik/": {
-"h": "d7128014cf42e76dc2346c5eb5dde05f5a1787f42eed6cf8787f758f6c4516d4",
+"https://stoffknacker.com/lernen/geschichte/passerelle-imperialismus-und-erster-weltkrieg-mit-schweizbezug/": {
+"h": "45693a41d76045ce9f286d2cec5cc631a550eb2095fa83d6634364264e7dfbcb",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/geschichte/v76-bm-history-01-politische-und-soziale-entwicklungen/": {
-"h": "6b0c4292dbf6146c35cd1a366c01a49ee7dbe2c91339b881e1eaccda011bf857",
+"https://stoffknacker.com/lernen/geschichte/passerelle-industrialisierung-und-soziale-frage-als-kontextmodul/": {
+"h": "defaa84fe0ee183b7847129c758541a6c320716d8d290533e28235eede174808",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/geschichte/v76-bm-history-02-schweiz-und-internationale-beziehungen/": {
-"h": "cd1b2b1ff2fa4b1b72d3de5a50839c1c06e2c7fc53f667496f529a60e1666ef8",
+"https://stoffknacker.com/lernen/geschichte/passerelle-kalter-krieg-dekolonisation-europa-und-gegenwart/": {
+"h": "8e755225eb21e2deb071fbbb7b4d270cbb4b701ad77002fe420e79abfc0d2b59",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/geschichte/v76-bm-history-03-quellenarbeit-und-urteil/": {
-"h": "d9fef6877dc8106074083d65e028339a9bc2d914d0cedfd75789e5e5d9068359",
+"https://stoffknacker.com/lernen/geschichte/passerelle-nachkriegsordnung-weltwirtschaftskrise-und-totalitaere/": {
+"h": "611089f9c9f9ed72443373b7c6de5b64a424186ab1528389f4cd0c736a25cb50",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/geschichte/v76-ebmp-hist-01-politische-und-soziale-entwicklungen/": {
-"h": "b8ccb05378f5fd00f6b03294a4193b98516ea34ecfdac29a1a1a66bd0ecc6138",
+"https://stoffknacker.com/lernen/geschichte/passerelle-schweizer-bundesstaat-und-grundideen-des-19-jahrhunderts/": {
+"h": "f52296e7ed5ea3c60d43756b22afd10d078a8a54df54a60d1ed28aaac3de1866",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/geschichte/v76-ebmp-hist-02-schweiz-und-internationale-beziehungen/": {
-"h": "861a7e6bbc680807beb5623e11db2e0e1b2188353de01d43b9ec30d3d1f08b95",
+"https://stoffknacker.com/lernen/geschichte/passerelle-zweiter-weltkrieg-holocaust-und-nachkriegsordnung/": {
+"h": "78dbd4946889ae1494c23c899af1010d18229274dcfaf159afb9e68d63770669",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/geschichte/v76-ebmp-hist-03-quelle-und-urteil/": {
-"h": "6723bab33c9880c2014fa2dd0076ce6280ef98e424b7bfdd7c53d6018aaff8b0",
+"https://stoffknacker.com/lernen/geschichte/smp-ergaenzungsfach-ergaenzungsfach-geschichte/": {
+"h": "2e3c4f37b8dd55e88142cc6edc44aec02f96a5f8dd58599c5b3daff6676b2a49",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/geschichte/v76-fms-history-01-politische-und-soziale-entwicklungen/": {
-"h": "63a1fc108b6e353207852222284989081dfa5642517c7cea7a2902eb9bb91a8c",
+"https://stoffknacker.com/lernen/geschichte/smp-kalter-krieg-und-dekolonisation/": {
+"h": "71f04dbec89da969794d159bfbbdb40305d6e11c0b5cb45fda37cbc64df15f6c",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/geschichte/v76-fms-history-02-quellen-und-urteil/": {
-"h": "67bab30bff42f01f2203ccc1bffde65656b7c91de99a5bac1ac12c1bd5ee3b9b",
+"https://stoffknacker.com/lernen/geschichte/smp-nationalismus-und-imperialismus/": {
+"h": "0e245f8dc3ce74b2bff96b60a4afcb2f0d84e80c3cd14c11c47c7f1f1201cdb0",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/geschichte/v76-gym-history-01-quellenarbeit/": {
-"h": "c7bb36a43a23ff84ecb34a7018482f358c78f04b6cc70eed3873afda1a6d1e0d",
+"https://stoffknacker.com/lernen/geschichte/smp-revolutionen-und-industrialisierung/": {
+"h": "278f92b7ace7354542ba285f284fc22cd1f388fdc64af3cdc5744fe6a4c03132",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/geschichte/v76-gym-history-02-politische-und-soziale-transformation/": {
-"h": "8ea2249f8954f4e8516343acd0a5be72fa7390628a66aed3834500272eb95358",
+"https://stoffknacker.com/lernen/geschichte/smp-schweiz-und-politische-bildung/": {
+"h": "28302f776d10a1c172b88b155d9bef89bdf3871a5354de804088e3edf6eda25e",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/geschichte/v76-gym-history-03-schweiz-und-welt/": {
-"h": "87988226f13a4faa9f4e493751cd5f0e4ff23ea19ad4f6fc013e2809817eba56",
+"https://stoffknacker.com/lernen/geschichte/smp-weltkriege-und-totalitarismus/": {
+"h": "a402fc3f183458ccc8efbc8a8855096f88014e3ba15730adc417f573a419913c",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/geschichte/v76-gym-history-04-urteilsbildung/": {
-"h": "c985623c6582f31bea5d1b7051f7cf770bd0c85fcf0898c2f7c47737d1d8df2c",
+"https://stoffknacker.com/lernen/griechisch/smp-griechisch-literatur-und-muendliche-pruefung/": {
+"h": "f1f8c55e882f78ef4b048fcc3874800ac61d2a5d029ace309ea5d2bfa545500b",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/geschichte/v76-pass-history-01-revolutionen-liberalismus-und-nationalstaat/": {
-"h": "29ec296a3c9dbf8969609749cf64a15472f79ab1967c2ca134181e627fc92535",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/geschichte/v76-pass-history-02-industrialisierung-und-soziale-frage/": {
-"h": "7250d8d4c271e2d725fd18c89302884b819a3df739a2951eb89af2615df138a2",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/geschichte/v76-pass-history-03-nationalismus-imperialismus-und-erster-weltkrieg/": {
-"h": "882ee1800133671a19dfc27f481f75db53faf63397b7ba03e6570263ba49ffe6",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/geschichte/v76-pass-history-04-revolutionen-krisen-und-totalitarismus/": {
-"h": "10458c23e168b0b3039b06526ddfe5bce84f06b78eb4d0eab1285bc0b25c31a3",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/geschichte/v76-pass-history-05-zweiter-weltkrieg-und-holocaust/": {
-"h": "94bc93c6fb88c68fb8488c3eb01f96f134223dd7f78064755812851ba875923c",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/geschichte/v76-pass-history-06-kalter-krieg-dekolonisation-und-gegenwart/": {
-"h": "ce3841572e04b99f51764be64b8fd1623277c50b1ab99bf743a18fe2a9778b14",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/geschichte/v76-smp-elective-history/": {
-"h": "ccfed892af4689b06cdb9d89585e302a9277e9274ae2c4c1cc1514a5c2ba4911",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/geschichte/v76-smp-history-01-revolutionen-und-industrialisierung/": {
-"h": "618fa4db4ae048d3b0da8c3d9abf48442b53697335b6075e8a9a5414721c0c2d",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/geschichte/v76-smp-history-02-nationalismus-und-imperialismus/": {
-"h": "a8ee7e5b71177a8872d3279b4e2a94991cd881867fa6d8f0f3c4aa2d8df3fefd",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/geschichte/v76-smp-history-03-weltkriege-und-totalitarismus/": {
-"h": "1e7fb7680b31174e1e9ec19b01da1e55f23183f405a6be0afb94730cb20d7f2b",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/geschichte/v76-smp-history-04-kalter-krieg-und-dekolonisation/": {
-"h": "8726368a4dd4e5f36a5eadd63864355ea57ed485bb2b7b90b6123847bb9995fa",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/geschichte/v76-smp-history-05-schweiz-und-politische-bildung/": {
-"h": "9019ae83a9330e8e4cd8b7208ab41d3b86ccf7099e21a301a8699654fe4ce449",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/griechisch/v76-smp-greek-01-language-competence/": {
-"h": "a9b5edab6374877d4b3f9b7d1e7232e48c72266d5191a9d056eefb26dda56859",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/griechisch/v76-smp-greek-02-literature/": {
-"h": "332dd07418ad1c3e10a1cf00be6f0434a853551bdc45f456c1bd0092961c5b13",
+"https://stoffknacker.com/lernen/griechisch/smp-griechisch-sprachkompetenz-und-textarbeit/": {
+"h": "dcf1e84622c5b12dead63e40ed687fb92105d6ef37a943fbbb3d7baccfc1ea65",
 "lastmod": "2026-12-07"
 },
 "https://stoffknacker.com/lernen/informatik/": {
 "h": "b7e1bc95c3ae315d50020f7ec66b70159888d21f3568cefa743199406d0c3dd3",
 "lastmod": "2026-11-23"
+},
+"https://stoffknacker.com/lernen/informatik/fms-daten-und-algorithmen/": {
+"h": "0a778d2fee5fc6ba4fed93d47dcc8437b638cf06bbc105090613fa990adb1694",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/informatik/fms-digitale-werkzeuge-und-verantwortung/": {
+"h": "655bf7be49e675e1adff86c2f211396b9513b3d8933c22f2487ed586a5a759f6",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/informatik/gymnasium-algorithmen-und-programmierung/": {
+"h": "27a97829a36219c489e94f3309423059bd1fb0b49fb2965a1c28ae3d37ec0858",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/informatik/gymnasium-daten-und-repraesentation/": {
+"h": "4c2d6234f1f6ba60856bdae696db0f305d29216b95b7152ac45aed834c564bb3",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/informatik/gymnasium-digitale-verantwortung/": {
+"h": "4901b3d25cb5fcd1730ca6383ae46021e39be862ac220d7d3e8b56d05b5cc4b3",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/informatik/gymnasium-systeme-und-netze/": {
+"h": "f68a44dd925390cd176fa80cb8f4b559031708a7c95558414e2bd523a9f93a63",
+"lastmod": "2026-12-07"
 },
 "https://stoffknacker.com/lernen/informatik/inf-algorithms/": {
 "h": "c5a61a8add224d07db04fef7841075e1b2b6b401e730c2bd90264558d5ae5baa",
@@ -1311,33 +1339,25 @@
 "h": "ebfa0fa5d38cb87019b8bf72a56245c1450332b8db60696225fdca0b6cb175bb",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/informatik/v76-fms-informatics-01-daten-und-algorithmen/": {
-"h": "9c72c56350b386309639dcaa0b9f87e1bd9d7263c41a06300f03276257925fba",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/informatik/v76-fms-informatics-02-digitale-werkzeuge-und-verantwortung/": {
-"h": "9973aa4622d8fa439e59b321899c94024d672110a28f304fd2dbbbfae3db70b6",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/informatik/v76-gym-informatics-01-daten-und-reprasentation/": {
-"h": "4f0b9a4c38a92d1dde5432d36a7dfd6812c93436fefc4366544518a309431891",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/informatik/v76-gym-informatics-02-algorithmen-und-programmierung/": {
-"h": "d0d99d32a07438a133d1c0d3de2191f53fc1b21f9e23df7177d64f1039ac1cd3",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/informatik/v76-gym-informatics-03-systeme-und-netze/": {
-"h": "d1325eb471e62074789bffc9339bcd59aef524ebbe9021939b80f31a1d62a09c",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/informatik/v76-gym-informatics-04-digitale-verantwortung/": {
-"h": "5ed9854e6199677f37dcd18626ea43881ac7519579c3bcaf7a531d17222b19c1",
-"lastmod": "2026-12-07"
-},
 "https://stoffknacker.com/lernen/information-und-kommunikation/": {
 "h": "ae75bf2b18b11f2584c42328924455bd110997f9038ee017520e7dc5bb5f25c4",
 "lastmod": "2026-11-23"
+},
+"https://stoffknacker.com/lernen/information-und-kommunikation/bm-schwerpunkt-information-und-kommunikation/": {
+"h": "cfeda0418777e8d99172be79bf59bdf53fd3d8002cac4f88ae877cb8e4c6a7a4",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/information-und-kommunikation/ebmp-digitale-produktion/": {
+"h": "faa920803a651916c8d5e6a93fca33a5f9bf926a92f9a90e24f32e4058417383",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/information-und-kommunikation/ebmp-gestaltung-und-praktische-pruefung/": {
+"h": "c6440915a6403b60c3003a8c28ce986cfdcaa69cc38c459ec9be11ba55296e3c",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/information-und-kommunikation/ebmp-recherche-und-quellen/": {
+"h": "263712a0bc44221cd8b08e494a1d7b285d154ebd83fb3112c53a55b97741af5e",
+"lastmod": "2026-12-07"
 },
 "https://stoffknacker.com/lernen/information-und-kommunikation/ic-communication-models/": {
 "h": "1ad8045e97a4d7af7e1ea1f0e9c5b8e8bde6f112647668491eb2a9c9c90eea73",
@@ -1365,22 +1385,6 @@
 },
 "https://stoffknacker.com/lernen/information-und-kommunikation/new-information-communication/": {
 "h": "37087667c8ae95bd4293a573f338234f06c085ba1d2315b585ec4c84d0720e02",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/information-und-kommunikation/v76-bm-focus-communication-01-information-und-kommunikation/": {
-"h": "8879d441be9337c16ba54760ab8f294af06bd768015469b1e0dc40ddf2592c39",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/information-und-kommunikation/v76-ebmp-ic-01-recherche-und-quellen/": {
-"h": "515ed5dc5e305292b01bfbcfee08903142ac02eb08a206c2a4ab723c5ad77631",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/information-und-kommunikation/v76-ebmp-ic-02-digitale-produktion/": {
-"h": "853417ad5f96711d0678a34893fa77605fcd8bed6e2b77939c890ebeb401dda2",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/information-und-kommunikation/v76-ebmp-ic-03-gestaltung-und-praktische-prufung/": {
-"h": "2a2a9a908a94e20b969968a5f42d58183c54a7865af77aa6a4ee5d9b0de5c41e",
 "lastmod": "2026-12-07"
 },
 "https://stoffknacker.com/lernen/italienisch/": {
@@ -1411,12 +1415,12 @@
 "h": "b3003d8652b5128a5fb54171fdf65336ce117600cf566e588ff444705f525a75",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/italienisch/v76-smp-italian-01-language-competence/": {
-"h": "61823cc8a4d85ede073d93fdcce655d68f95774bb5ffc8de120c1a670f30fc79",
+"https://stoffknacker.com/lernen/italienisch/smp-italienisch-literatur-und-muendliche-pruefung/": {
+"h": "ba8414079a75de2f0dbc801b0d08dbf326dd654c356ac3c7d6befa7af575229f",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/italienisch/v76-smp-italian-02-literature/": {
-"h": "9baba301d8e723fe6791d0864e02a5dc71424448176a6a8da704277870dcfcc5",
+"https://stoffknacker.com/lernen/italienisch/smp-italienisch-sprachkompetenz-und-textarbeit/": {
+"h": "ea6943284c2f096f116b1983a99f5ea58cc57712b59314adf0e89a174f61aeeb",
 "lastmod": "2026-12-07"
 },
 "https://stoffknacker.com/lernen/kunst-und-musik/": {
@@ -1451,6 +1455,34 @@
 "h": "3d33132e7a7cac9d75cffd92a9a01898964ba813e40ce3c2675fdb31d21a5a84",
 "lastmod": "2026-12-07"
 },
+"https://stoffknacker.com/lernen/kunst-und-musik/bm-schwerpunkt-gestaltung-kunst-und-kultur/": {
+"h": "4fe742ad3657df5f7435aabdebe62cd868d3fbd699a4419e5c1f2a62308a3724",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/kunst-und-musik/ebmp-praesentation-und-reflexion/": {
+"h": "7215920850aa6a389d04407303314bb574ca013a9804b337a6c26f8eb4c871d4",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/kunst-und-musik/ebmp-praktische-arbeit/": {
+"h": "814c0eac3b87f9de24b86f14a8488a2a58d7506c3dece44353bece749824cc82",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/kunst-und-musik/ebmp-projektentwicklung/": {
+"h": "2411be483b7f34437f28ff2b8ee3e639085f09cb1d685a33038bbc5dcba7c539",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/kunst-und-musik/gymnasium-gestaltung-und-auffuehrung/": {
+"h": "0e22bdf6d807e7d9bc6c74b654e0ba9c5a1bd7dc17f0b7628a05c9a54af091bc",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/kunst-und-musik/gymnasium-kontext-und-reflexion/": {
+"h": "7ebd49466e913b3524705551d38022693cda0ea6f73cd2e9e4b9b18b5282c8b3",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/kunst-und-musik/gymnasium-wahrnehmung-und-analyse/": {
+"h": "e627e18c374d545c0713abbeb1d98d67d756a639757322d73513fbddb0005556",
+"lastmod": "2026-12-07"
+},
 "https://stoffknacker.com/lernen/kunst-und-musik/music-harmony-form/": {
 "h": "2617672fd6d169836fdb72d936d76a02237eca9e789e3c712c99e8f535af6cb0",
 "lastmod": "2026-12-07"
@@ -1475,68 +1507,40 @@
 "h": "68814eaa830bce5ab9342cf30ad619ed569039554e163ef3eb8ee45385635877",
 "lastmod": "2026-12-07"
 },
+"https://stoffknacker.com/lernen/kunst-und-musik/smp-ergaenzungsfach-ergaenzungsfach-bildnerisches-gestalten/": {
+"h": "9a359793e7dded482732c51599cfcdb0d93a8684b86fe2d9c227499e285ea8b7",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/kunst-und-musik/smp-ergaenzungsfach-ergaenzungsfach-musik/": {
+"h": "b1aa99e8161a6022feda4964fdb536bec2aec9e804335d232442596c1670ab44",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/kunst-und-musik/smp-fachspezifische-analyse/": {
+"h": "e018fe72cf70c5f203f2c0040ae8ca44f92b0ea7440d44418a7eeeee030e4e76",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/kunst-und-musik/smp-praesentation-und-reflexion/": {
+"h": "ba15486edc301cebba766a70217b436061d1b2083d1c00ec7cb51d4c0351046b",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/kunst-und-musik/smp-praktische-oder-gestalterische-leistung/": {
+"h": "be486cb4fe965fbea5a913518466a5119e41deb306367c07d41ee78b3e5f8160",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/kunst-und-musik/smp-schwerpunktfach-schwerpunktfach-bildnerisches-gestalten/": {
+"h": "7ea2156edd60b70009a031b36e113e2d719483e9ce580df24f71828e0c02afe8",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/kunst-und-musik/smp-schwerpunktfach-schwerpunktfach-musik/": {
+"h": "fb066f7e9ec5bf98469c2967ff7f74a093eb7fd1cb1cab7596979242c7fe3f94",
+"lastmod": "2026-12-07"
+},
 "https://stoffknacker.com/lernen/kunst-und-musik/theatre-production/": {
 "h": "2ea2dc76167af34c687a037bb770ccea468795333637fa81b33a790344d4a2b5",
 "lastmod": "2026-12-07"
 },
 "https://stoffknacker.com/lernen/kunst-und-musik/theatre-text-dramaturgy/": {
 "h": "59bb4b67ce079065030081332445f96556c713e3c1f79fc04a5b2f5042a2a719",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/kunst-und-musik/v76-bm-focus-arts-01-gestaltung-kunst-und-kultur/": {
-"h": "ca0842c6d042b137564ed03a58496a7901a8f1fa5c12f833985c0dcb10d2b592",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/kunst-und-musik/v76-ebmp-arts-01-projektentwicklung/": {
-"h": "1da6ac0acd77a3a7b402989a91d788728dc2c16ae5ecb9e3ce2c49230b1c6cd9",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/kunst-und-musik/v76-ebmp-arts-02-praktische-arbeit/": {
-"h": "f86b2bdb83060fb18012b61a78c79d3d48d154cbbc2156c7b1aed4b535eb218a",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/kunst-und-musik/v76-ebmp-arts-03-prasentation-und-reflexion/": {
-"h": "1ee8cdafa91baeb35577698053b4815afeeeb3d170bb576080a433c56b0067a6",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/kunst-und-musik/v76-gym-arts-01-wahrnehmung-und-analyse/": {
-"h": "4f590fd5258718cda58d2f391b30a66bee83fbed5f230381a2dfb026bab59ae7",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/kunst-und-musik/v76-gym-arts-02-gestaltung-und-auffuhrung/": {
-"h": "825ce9bcd8f946448aa91df62867555084ae97113ad9ca847783458533043f98",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/kunst-und-musik/v76-gym-arts-03-kontext-und-reflexion/": {
-"h": "6ef9cf284ec4637f392cb127533e42dba1000a484f098da309f14b49f6255014",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/kunst-und-musik/v76-smp-arts-01-fachspezifische-analyse/": {
-"h": "b0bb6068b4844760402838217e521a075346c29d200fb76d49f34ed3fe65bdfd",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/kunst-und-musik/v76-smp-arts-02-praktische-oder-gestalterische-leistung/": {
-"h": "3146a2104db5c0ab5e3c297a2d5926f652c5d931852afec6cbe14838845f70c0",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/kunst-und-musik/v76-smp-arts-03-prasentation-und-reflexion/": {
-"h": "d7c7f205adcf0bcf2dc8357515def677159270bfbe980768fe1967f710a1ecdb",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/kunst-und-musik/v76-smp-elective-music/": {
-"h": "5b61a3646a45c6294cd5540e1cd7dc5cca4ea7a27f7592ff1b94137ae5e1fe6c",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/kunst-und-musik/v76-smp-elective-visual-arts/": {
-"h": "af535732000622ed7beb0758c86d3164d59a3e7b30e98d43a65bb1c9c1ab7962",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/kunst-und-musik/v76-smp-focus-music/": {
-"h": "db593096d04e2a525c12d66d37d20a3623f84802fc80a970501101e0cc5ba834",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/kunst-und-musik/v76-smp-focus-visual-arts/": {
-"h": "d3e980d95ed64fc3cef6f76fcd32a551d5969d560becccde12c9980ac0481251",
 "lastmod": "2026-12-07"
 },
 "https://stoffknacker.com/lernen/latein/": {
@@ -1559,17 +1563,81 @@
 "h": "14d880ec51b35600a8aff148c27f602830f37e34f0721896469b3f0c257d0b14",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/latein/v76-smp-latin-01-language-competence/": {
-"h": "228afdc3081d341c4077794823a78fed84e33cb9e9d2676b8b559753552ed84a",
+"https://stoffknacker.com/lernen/latein/smp-latein-literatur-und-muendliche-pruefung/": {
+"h": "f381065dbc1365feb005a7e8ce5b6248ad574adebaf056faf77996cbed7e713d",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/latein/v76-smp-latin-02-literature/": {
-"h": "f3c7709803995d66c7b41f1b68d5c9ccf07c9992263139aa945557518e91152a",
+"https://stoffknacker.com/lernen/latein/smp-latein-sprachkompetenz-und-textarbeit/": {
+"h": "55389305d389ec4faad0329985bd18a09164222ac09f56b597ac559635d5945f",
 "lastmod": "2026-12-07"
 },
 "https://stoffknacker.com/lernen/mathematik/": {
 "h": "4397f6d0d24485c6836ad03dabbf224dd705308a57b022b2076302b5cb227f6e",
 "lastmod": "2026-11-23"
+},
+"https://stoffknacker.com/lernen/mathematik/bm-arithmetik-und-algebra/": {
+"h": "081ce767f2169d8faf79796f2843473d546b91c69af882ef7240dfdbefa814d4",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/mathematik/bm-datenanalyse-und-wahrscheinlichkeit/": {
+"h": "363885b8fa493655dbae694cdcd89239db4d48f132c0a91b5d2fcd1b94e0ba0f",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/mathematik/bm-geometrie-und-modellierung/": {
+"h": "488548e8f8ebd1605693c8b1a16528a5665e0f48bc0ba1735381d7fe70736c82",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/mathematik/bm-gleichungen-und-funktionen/": {
+"h": "09f383071975a72c2476b532a42067137b287c6c249b390e1c0500c706514542",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/mathematik/bm-schwerpunkt-geometrie-und-modellierung/": {
+"h": "ed02c35b2cb44b6832fecb32fa897c8ae2f8df858c4998cbe92e5c0503c2b86c",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/mathematik/bm-schwerpunkt-technische-modellierung/": {
+"h": "9f8468ddbae0682d053b5e084fb2f57d90a0e459bf2d4ec26ccf827f487020bd",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/mathematik/bm-schwerpunkt-vertiefte-mathematik/": {
+"h": "e3c2fda35c054acd0808b53e0b8ba69d379a83dddd43d971273eabd720916da3",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/mathematik/ebmp-grundlagenbereich-mathematik/": {
+"h": "da0a13f4adf1d4f85415c19671353224c1b963009d69da4e19990af2065bf657",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/mathematik/ebmp-schwerpunkt-mathematik-tals/": {
+"h": "d86ea68cf1d1a2574e409b0443cdae8cde064111bb0bd59b7d944993d7949152",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/mathematik/fms-arithmetik-und-algebra/": {
+"h": "34c8ed22946717ce3dfd96becc63d77022478c4f3efcb769039ff4ddb623f402",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/mathematik/fms-daten-und-wahrscheinlichkeit/": {
+"h": "8492e51b2ec78d405271434a3f6849c2d2f87206b6c3553dd70a0a6e7209c20d",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/mathematik/fms-funktionen-und-geometrie/": {
+"h": "8477e62aa44429f5fb7856d2f01475ce9a0ba917306371b8d84c7a5f07ad115a",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/mathematik/gymnasium-algebra-und-funktionen/": {
+"h": "9ff6d3dd3d5ff92411e5b34608ea1711f8941f0d11fd2f9306f9c0dabe6706d4",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/mathematik/gymnasium-analysis/": {
+"h": "e5a90a8d99061c460f9623c6502e747041b824ebe9be8d8f4cccac4ac39cf263",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/mathematik/gymnasium-geometrie-und-vektoren/": {
+"h": "b5ef5837fe1135c3d815cc8277efb727621312f174d5b7e541e9e90a304fadac",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/mathematik/gymnasium-stochastik-und-modellierung/": {
+"h": "db883d618e48feb94308d5d0991f2d3ebd2f02d78329b89567ef5311c76174ce",
+"lastmod": "2026-12-07"
 },
 "https://stoffknacker.com/lernen/mathematik/math-algebra/": {
 "h": "7a628506344c15333857aa100317361b34f198be0a3f5f5fe212e0671b916a54",
@@ -1584,7 +1652,7 @@
 "lastmod": "2026-12-07"
 },
 "https://stoffknacker.com/lernen/mathematik/math-conics/": {
-"h": "4ff08b8b9c3666ec7ea2d41eda13f3dd8011fb33c4e22ca8a06b8172de05446e",
+"h": "a2c014821028425e64aa69db59af3356584e023cd8e981511083c0a2fdba8165",
 "lastmod": "2026-12-07"
 },
 "https://stoffknacker.com/lernen/mathematik/math-curve-optimisation/": {
@@ -1639,133 +1707,89 @@
 "h": "aff946225a73aea003bb3a48915d9b26df5bcd4c275dac3e0f00e89d07962774",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/mathematik/v76-bm-focus-math-01-vertiefte-mathematik/": {
-"h": "3f61e43c4cf4bb6b2eaed0b1bc9adac82e1c8a5cfe069785354d73bba0e4fd30",
+"https://stoffknacker.com/lernen/mathematik/passerelle-ableitungen-und-aenderungsraten/": {
+"h": "25b02027e1fc22665532890681b33a353423543cb3c630438d6d538e6a1ed8f8",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/mathematik/v76-bm-focus-math-02-technische-modellierung/": {
-"h": "98eb3201d3e9ebd94109c051467c0e1dfd063095af624ae6cddb779d1552ad2d",
+"https://stoffknacker.com/lernen/mathematik/passerelle-algebra-gleichungen-ungleichungen-und-trigonometrie/": {
+"h": "2744eeca2749608a92df8e5315c8bc4a529bec58dc723e254d2a227ba5138016",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/mathematik/v76-bm-focus-math-03-geometrie-und-modellierung/": {
-"h": "5d561071ff8b3b80ffb74a3b39ce2060811411f9551b1c501a6c5fc9a6a44bd5",
+"https://stoffknacker.com/lernen/mathematik/passerelle-elementare-funktionen-potenz-wurzel-betrag-exponential/": {
+"h": "80214206040118ed67b9b236774e1e199fe18ebbe98d14a1e60b4e8cb27baad9",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/mathematik/v76-bm-math-01-arithmetik-und-algebra/": {
-"h": "817ea554fa5be22b12782d34b7d26571c3ee4bccdb67d68c7462be17c897f4af",
+"https://stoffknacker.com/lernen/mathematik/passerelle-grenzwerte-und-stetigkeit/": {
+"h": "f4130b23f14a7fc034c833af8766f0a4a3278327c8626b97ddaed3375b265103",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/mathematik/v76-bm-math-02-gleichungen-und-funktionen/": {
-"h": "805c255cc332f52072e11f1e610d984bd776f8201a0fba7f7c3bb7a04c3ed2fc",
+"https://stoffknacker.com/lernen/mathematik/passerelle-integralrechnung-und-flaechen/": {
+"h": "a2454f2264160ddd47defa9f38e06a2f60d5c950d6b90f1db599d706c25a4cc3",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/mathematik/v76-bm-math-03-datenanalyse-und-wahrscheinlichkeit/": {
-"h": "8943c0c33c75a6796f21a0ab5a4481987c23df0a8d6c123f3add63c40526ba2f",
+"https://stoffknacker.com/lernen/mathematik/passerelle-kurvendiskussion-und-optimierung/": {
+"h": "478079f6b2edd238a202f3d5f19d81ef28850c2c349e7732a7bd3d40188b1c74",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/mathematik/v76-bm-math-04-geometrie-und-modellierung/": {
-"h": "c6d5a47a5666e643bd496fa3655632a24d834547c77f91485d4ed8cb864ead6e",
+"https://stoffknacker.com/lernen/mathematik/passerelle-muendliche-mathematik-erklaeren-begruenden-und-pruefen/": {
+"h": "2ff48f01c7dee711e96d6f577ba523ec2d890f11c0a8e1ab09c030faa6d4f181",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/mathematik/v76-ebmp-math-01-grundlagenbereich-mathematik/": {
-"h": "4ef4e2b093d5323debcedff7403f24c8f8018ab4e5d34aab8e46a475d1a9ff94",
+"https://stoffknacker.com/lernen/mathematik/passerelle-stochastik-ereignisse-baeume-und-bedingte-wahrscheinlichkeit/": {
+"h": "0afea5c83b89ed7e4e732d780e8751f90e25ed4adc2026d0ef6a583491bfad26",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/mathematik/v76-ebmp-math-02-schwerpunkt-mathematik-tals/": {
-"h": "bc500ab3a34658da94c7fe4e0107a4c510dff8ba3d969249ccff374644ac119d",
+"https://stoffknacker.com/lernen/mathematik/passerelle-vektorgeometrie-in-ebene-und-raum/": {
+"h": "c2b0f856b3a9a489be5ff3b4b6863fd08b0457053c0f767d5cd311293a6cc10b",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/mathematik/v76-fms-math-01-arithmetik-und-algebra/": {
-"h": "8405b182df6a1c95db53a5594b785660858c45a22f3e4f26e0a47787b82f47cd",
+"https://stoffknacker.com/lernen/mathematik/smp-algebra-und-funktionen/": {
+"h": "28c4464fbdbe00f08a2032097f683f8a0f194064db6d8391e2862c78d4d34ebb",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/mathematik/v76-fms-math-02-funktionen-und-geometrie/": {
-"h": "4fc7d01a17e244a8241747c1693d08342f2ca9bc6776627e8961fefc0b098fd8",
+"https://stoffknacker.com/lernen/mathematik/smp-analysis/": {
+"h": "ae5a609c0208d79732c34f1d7a0685e6690adb9142935e117cb6ded454092257",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/mathematik/v76-fms-math-03-daten-und-wahrscheinlichkeit/": {
-"h": "0686c748a95d572286b3fcf06b0aec8606582580755cff9511edd8605570eb78",
+"https://stoffknacker.com/lernen/mathematik/smp-ergaenzungsfach-ergaenzungsfach-anwendungen-der-mathematik/": {
+"h": "e7adfcaac6ced429e13362227497d27c617384b78f0692be325e583cb8721504",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/mathematik/v76-gym-math-01-algebra-und-funktionen/": {
-"h": "567afcc8fea5c53330338aaa712ff7bd1eabdff91609cb13b01ef888dfde6879",
+"https://stoffknacker.com/lernen/mathematik/smp-muendliche-begriffspruefung/": {
+"h": "4f8c4bf30d90e89d212b3c2811c85c13d00f5d06af03671e73b86f759a07fff5",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/mathematik/v76-gym-math-02-analysis/": {
-"h": "ecf937f5e2da2eee00a723b21e22dc25e434c21cbe8cdfc616123a7b068bf265",
+"https://stoffknacker.com/lernen/mathematik/smp-stochastik/": {
+"h": "9dacb9d41f2602677a76a4f97fc5876d26434b97cb701f58d2b80a0293eb45c5",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/mathematik/v76-gym-math-03-geometrie-und-vektoren/": {
-"h": "e23fee371e7419e6a99995bdd7f3b18a6a37625d29252dcaf905d99819ccd506",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/mathematik/v76-gym-math-04-stochastik-und-modellierung/": {
-"h": "eeaa4e3759f3980d1db380c46c3a2c8b4d74718dc360e71dac5f680939f06183",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/mathematik/v76-pass-math-01-algebra-gleichungen-und-trigonometrie/": {
-"h": "b2ac6d1e3b65588a9aa8bab077f431ee61163b3e9fb7efbd34b340b44bd202f7",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/mathematik/v76-pass-math-02-grenzwerte-und-stetigkeit/": {
-"h": "1308b532be3e30dc32ba65011175c019181a518095b0b95e4261fa43aa9e93a9",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/mathematik/v76-pass-math-03-ableitungen-und-anderungsraten/": {
-"h": "bc7ab786c5a1504919c4119227787118b0171fa393d5e0bba47c6dfccc0b1b28",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/mathematik/v76-pass-math-04-kurvendiskussion-und-optimierung/": {
-"h": "c2d22e03a787da0c298eed83eb6c463b99b0653898dd1002fad49ecab1b2a3c7",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/mathematik/v76-pass-math-05-integralrechnung/": {
-"h": "8cf15366f442ace81e630d649459c33381d9b631dfc9ee55d4cabe6bf385aa78",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/mathematik/v76-pass-math-06-vektorgeometrie/": {
-"h": "16344266c0e8ce8aeb128bba7b00d4a32da658b7b4d49abfbb43270cfbab39e2",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/mathematik/v76-pass-math-07-exponential-logarithmus-und-trigonometrische-funktionen/": {
-"h": "739e68d08c847c1bb8e3345a6e5987ae572c3ee6cc85c307b7a9c9bad97188bf",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/mathematik/v76-pass-math-08-stochastik/": {
-"h": "51914967170cc5d18ad013413a85d3fef340f57b2559484e1f3248fba0bd1309",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/mathematik/v76-pass-math-09-mundliche-mathematik/": {
-"h": "0ac7295d688476803c2475687889a60a1d355629a8af53c6f5ef807cd4c865a2",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/mathematik/v76-smp-elective-applied-math/": {
-"h": "8bdb52582a78810599e2b84c58d851dacf66bd49a85373670832f083d1ee28ac",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/mathematik/v76-smp-math-01-algebra-und-funktionen/": {
-"h": "f24806f0c76f885cb494385ece6dbd0f7538af5919853d05cc067c0408875bbd",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/mathematik/v76-smp-math-02-analysis/": {
-"h": "b5c4add2ada5fc5cc38fd4e4b8e1c3f9f5f8e05ce8bb720758e495062eead6c4",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/mathematik/v76-smp-math-03-vektorgeometrie/": {
-"h": "e5eb25ef2249830ea5ef0d24540bfa10951ba59b10b8c9d795e6910765514109",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/mathematik/v76-smp-math-04-stochastik/": {
-"h": "3eab2a6f75f802a98a6010b9d30c2e9b4be742a640f5a646db68abe92b3f1fce",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/mathematik/v76-smp-math-05-mundliche-begriffsprufung/": {
-"h": "19273db453b0abb673653220067acea520ee9019eb633774ab6f1574e9814818",
+"https://stoffknacker.com/lernen/mathematik/smp-vektorgeometrie/": {
+"h": "c8214189c16d4cef35e1d6fae88f68b14c6e8b9bd6c217f69165e9485e65452d",
 "lastmod": "2026-12-07"
 },
 "https://stoffknacker.com/lernen/orientierung/": {
 "h": "11c4b692b1fdd151c2a3ed96ce69c81d8a0b5028eceb03e5591736b961a8d209",
 "lastmod": "2026-11-23"
+},
+"https://stoffknacker.com/lernen/orientierung/gymnasium-bildung-fuer-nachhaltige-entwicklung/": {
+"h": "2ce14b7c88457c69dd0935f51a614ca07e2a05924ffd7741926c2da4bfe1c694",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/orientierung/gymnasium-digitalitaet/": {
+"h": "3a5638f89c0b2931b738ae371a302caa942804cdda9ed7f1eaa3fcadd18738a6",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/orientierung/gymnasium-interdisziplinaritaet/": {
+"h": "cb4ebd3159495d7cd479f3bcb625a860dba586c50e1cf52b0569c392b2812ed9",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/orientierung/gymnasium-kanton-schule-und-profil-als-vollstaendige-konfiguration/": {
+"h": "4399ce1ab3a36e9d44b000b653111084236c0884fddf83a65fa67105562065a2",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/orientierung/gymnasium-politische-bildung/": {
+"h": "af2aa38c5155f9b12db5b6aa5346cbe57fbc44391806135e7aa932d261a3c68e",
+"lastmod": "2026-12-07"
 },
 "https://stoffknacker.com/lernen/orientierung/local-config/": {
 "h": "b891a328db012fb7f8b8423c99aa63d5ea8860b73b2664eb72d34ea497e6f79b",
@@ -1791,6 +1815,22 @@
 "h": "ac7732f0f8fb96fa75b0b42331a6b5398da154184abf50708eedfe5651301432",
 "lastmod": "2026-12-07"
 },
+"https://stoffknacker.com/lernen/orientierung/smp-fachbezogene-bereitschaft/": {
+"h": "574ed01df897d8e2e60c39572085b5d20051289f595ffddd9822b54bff01580b",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/orientierung/smp-fachwahl-konfigurieren/": {
+"h": "6c6ca21da4e893c8e7bf91f4eb60b0eb094d6a1e298dbf85ab584ca6892a344c",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/orientierung/smp-offizielles-programm-je-wahlfach/": {
+"h": "973c3aeaec6465a031f3bb98bca08eeb2856be8dc96e886e40f0e2a4b1bd5917",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/orientierung/smp-schriftliche-und-muendliche-pruefungsform/": {
+"h": "b711a97322afc69aab202fc4ec5290c1f636f3f8fed4d43b43fe83816bcc70ce",
+"lastmod": "2026-12-07"
+},
 "https://stoffknacker.com/lernen/orientierung/smp-subject-loader/": {
 "h": "9a9d85b9543e39d5115711686034d88be327ed70f97f54cb4686aa82935d99fb",
 "lastmod": "2026-12-07"
@@ -1799,45 +1839,77 @@
 "h": "3a6f2d414411de6f790b5168249d91156d06b4a2722fd3d2d2f5b28890b2c847",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/orientierung/v76-gym-orientation-01-digitalitat/": {
-"h": "8ec36eb723f8cb5bac7794f9debed6cf5a34f01f33c9e7ff44270701b31b17da",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/orientierung/v76-gym-orientation-02-politische-bildung/": {
-"h": "b4eba92e788c3c65e5dc0b207fa0b69ed33df4bb3193f27a3547998d1b340c73",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/orientierung/v76-gym-orientation-03-bildung-fur-nachhaltige-entwicklung/": {
-"h": "0f005f62ba6514b330d30108fef932abec69f53c56c7defac6598df263a63ccf",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/orientierung/v76-gym-orientation-04-interdisziplinaritat/": {
-"h": "a4ffb9dc8265196aaf0751b430b2bbde5e770d66f0975bf836a7db2667e28371",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/orientierung/v76-gym-profile-complete/": {
-"h": "4e840ca9c5dda2629f62ac50c1627044d4f63fc6e972f6bdaa8605e00403c49d",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/orientierung/v76-smp-orientation-01-fachwahl-konfigurieren/": {
-"h": "18f139d4d61abefb5118f9fbf9e450d56a3ce96d8239509f873edd59e7ce27d6",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/orientierung/v76-smp-orientation-02-offizielles-programm-je-wahlfach/": {
-"h": "63781d28cb129d360850672a782d0ade327b636f656b31496d3c2beac724e9ba",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/orientierung/v76-smp-orientation-03-schriftliche-und-mundliche-prufungsform/": {
-"h": "a8530190d04f38005be38dba424c83d324a5c90ac91587d8bf829fbecd749799",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/orientierung/v76-smp-orientation-04-fachbezogene-bereitschaft/": {
-"h": "e030d552f88d17f5da2dcf4de17c4f58735cd01f5662e3045a5f5b1077e360e2",
-"lastmod": "2026-12-07"
-},
 "https://stoffknacker.com/lernen/physik/": {
 "h": "5c60d7380b1a8d0d9306335f108a54ec5dc9b1ccb870c1bc3f734f4f3d3dd54b",
 "lastmod": "2026-11-23"
+},
+"https://stoffknacker.com/lernen/physik/bm-schwerpunkt-elektrizitaet-und-waerme/": {
+"h": "c04fdac33a87d41c797c537ea921e73c98f82dbfa7b61d177561413f6eb2f6cc",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/physik/bm-schwerpunkt-elektrizitaet/": {
+"h": "70fcd5422df17256c21c57d7499c25574de43236a6249261f483b4e6ba600dba",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/physik/bm-schwerpunkt-energie-und-bauphysik/": {
+"h": "a8155488340cbde434be8bebcb83c3c73970381285e62b481aceb88a75b9110f",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/physik/bm-schwerpunkt-mechanik-energie-und-umweltanwendungen/": {
+"h": "0d12c5458ad362f03cc74c72932d3805affcfd8a73a6c3b5540753b73c6e3402",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/physik/bm-schwerpunkt-mechanik-und-statik/": {
+"h": "60c9be88b8d4171f82ccc5723b9f23492f42a9cf8ef83c5132319ba6d4ca5058",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/physik/bm-schwerpunkt-mechanik/": {
+"h": "b03bc6117af25b5d262dc584762306bed2ce88a9b8aa7e93e69d4a3e21a429ce",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/physik/bm-schwerpunkt-physik-im-gesundheitskontext/": {
+"h": "dde5cedffd9020a174f31708bf14b65196992009c86f59c847cb1d25c23aa62e",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/physik/bm-schwerpunkt-waerme-und-wellen/": {
+"h": "a6e33309a5a5832bdf6a49c1a5ac743a761673738063bb049f52e038e4b032df",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/physik/ebmp-anwendungsbezogene-auswertung/": {
+"h": "194ef5a92581d0001def4d18ab365a9aa521dc8f92c7b1ee8d1e918de29392ce",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/physik/ebmp-mechanik-und-energie/": {
+"h": "64534014d4235f86cfed462803912a58086ff1883f7c82a4d2c0fa96e5dfe14e",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/physik/ebmp-waerme-elektrizitaet-und-wellen/": {
+"h": "7e066c7b9538ffbc02c80b048da4ddcca89b389b4424f004623f882c4ce3e9a9",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/physik/fms-elektrizitaet-und-technische-anwendungen/": {
+"h": "b7dd1c396da1595a8e61665f918d2df38061ed8e6a6c5d4923c9f53a237ee1cb",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/physik/fms-mechanik-und-energie/": {
+"h": "b7c65416bb552ffa8b64d3e2787f87a5a436591cf5448ea4fbec03c0bbb9b59c",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/physik/gymnasium-elektrizitaet-und-magnetismus/": {
+"h": "11a5649f1b96b672485efedaf79f3dba24ff0840fd453b2d0a50a3853ada9f33",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/physik/gymnasium-energie-und-waerme/": {
+"h": "f991271715a956e5ad8bd5dfe506a2871c1f5cd9bddd22ab6eb71f70368160e9",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/physik/gymnasium-mechanik/": {
+"h": "60a775eba752d4ae42454726bda81651c20e21327b76b4dc7b3f8c08db6c48ee",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/physik/gymnasium-wellen-und-moderne-physik/": {
+"h": "7d574107b0d59e65878084f8109abbefc0f6fd03a490fa072c4efd08aa32e878",
+"lastmod": "2026-12-07"
 },
 "https://stoffknacker.com/lernen/physik/new-physics-nuclear/": {
 "h": "db890e991a9ba762a57e13bca18cbfb9da3b21d7e22d7124852c080b35a8d58d",
@@ -1845,6 +1917,38 @@
 },
 "https://stoffknacker.com/lernen/physik/new-physics-waves/": {
 "h": "0374067f8b51b09f906a4f4b6352cf7089547bf28a691d41897c6dcddc383366",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/physik/passerelle-arbeit-energie-leistung-und-wirkungsgrad/": {
+"h": "d772419451832ff8888e1f40301106ad327eab81e9df2f454c5aed648ee59083",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/physik/passerelle-atomkern-und-radioaktivitaet-optionale-vertiefung/": {
+"h": "b059011a9396d0824ea5c8ebce8d2eaaaa3a894e728d7e08f39e69823bc181ee",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/physik/passerelle-elektrizitaet/": {
+"h": "299189fbc6e5060b05170b3340f823b7b6c5476c1fa73cacc940b08039397652",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/physik/passerelle-kinematik-und-dynamik/": {
+"h": "7e418d03859e5e58d58f39e58d52410dd86d3c58b9712ca1c9099522d766455b",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/physik/passerelle-magnetismus/": {
+"h": "11c47850e4c5354c654a8195eb0493cb02e0d5a97efc4251a0f9904a12dfc67e",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/physik/passerelle-optik-ausbreitung-spiegelung-brechung-spiegel-und-linsen/": {
+"h": "7f970ea019d1b40dfa43f9f945aba59bc3487e5ab6df9cd48ee380c0c83ea57f",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/physik/passerelle-statik-druck-und-auftrieb/": {
+"h": "e67891e55376c29ebdbbb06fe154928c36f5972624e36e91301f91b0a2aaf17d",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/physik/passerelle-waermelehre/": {
+"h": "5e809fb4f53a957cde095c11cb6c715b54fae16c254d40c6e000671c38bff35b",
 "lastmod": "2026-12-07"
 },
 "https://stoffknacker.com/lernen/physik/phys-boundaries/": {
@@ -1935,137 +2039,69 @@
 "h": "cac31fd19e1f356f8be0c74d828bfbc0519be6ebbe24d7c2eab58fc0c8f85178",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/physik/v76-bm-focus-physics-01-mechanik/": {
-"h": "cba8c67d8d2457bec5ae22608c36cbb770fc45fa38de8850e2364a7aeefa7990",
+"https://stoffknacker.com/lernen/physik/smp-atomkern/": {
+"h": "0a4eb76f93e99fefb5f9ff9a139e04494342602e4dd0703c04c0df9c182295da",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/physik/v76-bm-focus-physics-02-elektrizitat/": {
-"h": "5859f06483542361d13acb78b4c0892aff69f8a92342f6e0b781e03c38ec6ccb",
+"https://stoffknacker.com/lernen/physik/smp-elektrizitaet-und-magnetismus/": {
+"h": "5825f034fa54355887a6e76a89d63b872a02280a22e7c7d492e2c1ac6963656a",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/physik/v76-bm-focus-physics-03-warme-und-wellen/": {
-"h": "4143aac8df08ee6bfc029a4a491fe86be6484f76bfd18c4efa55d34e78ed33d4",
+"https://stoffknacker.com/lernen/physik/smp-ergaenzungsfach-ergaenzungsfach-physik/": {
+"h": "2279500a35d72c7d65348ca18d93fa879f0ade8903a55f5d2cfe36ac463299e4",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/physik/v76-bm-focus-physics-04-mechanik-und-statik/": {
-"h": "a0585a969f70f56d0c59273a1590435998f02ad54ed3a39554e089bd89ed4bba",
+"https://stoffknacker.com/lernen/physik/smp-mechanik/": {
+"h": "96ee26a3cac5ee33b7bf2bad375fc81d4195a2b58d4b661a18b9ee544b916fd4",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/physik/v76-bm-focus-physics-05-energie-und-bauphysik/": {
-"h": "f5ccc3895dcef3b74a816e2018448fbb028e721cb68645cb0fd11c3e3ac34028",
+"https://stoffknacker.com/lernen/physik/smp-optik-und-wellen/": {
+"h": "f0b92117fdaa1f469cccf9d2d2292468eb91b98b6a42b9ab7969691930692587",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/physik/v76-bm-focus-physics-06-elektrizitat-und-warme/": {
-"h": "b8bad581e56ce4cd6128a11e2824e1befe91dcff4a00e2723a652f8c93ca303e",
+"https://stoffknacker.com/lernen/physik/smp-schwerpunktfach-schwerpunktfach-physik-und-anwendungen-der-mathematik/": {
+"h": "59444c13fcab9b5efafa504369380861d68d52f5b59554a46c3a0b9765d8b61f",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/physik/v76-bm-focus-physics-07-mechanik-energie-und-umweltanwendungen/": {
-"h": "8e0a77089d41e29ce6f376f93e2f7b7a8f7500a208aefa9de30064929199bcfb",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/physik/v76-bm-focus-physics-08-physik-im-gesundheitskontext/": {
-"h": "1f8ecd1b51c76c1051426360bf4d69746a12394f92ee6b74c5fe337791a50a99",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/physik/v76-ebmp-phys-01-mechanik-und-energie/": {
-"h": "862aff914b8f6b1c8e443b330a4d8b20b99cf8d3a46e79f1d82d39a4e9baf12c",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/physik/v76-ebmp-phys-02-warme-elektrizitat-und-wellen/": {
-"h": "8c45dc4e772607e5cc4d8fb3418bedba10cad139d7044ead4b9de91ca471f032",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/physik/v76-ebmp-phys-03-anwendungsbezogene-auswertung/": {
-"h": "2bb6849354cb511a7df75cf34f985cce71e8da22592d9925850e4e5589e271bd",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/physik/v76-fms-physics-01-mechanik-und-energie/": {
-"h": "d379cc4ab7cbee5158e3a2b349471cecc61865db253cf5dddeaefcc3e11844bc",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/physik/v76-fms-physics-02-elektrizitat-und-technische-anwendungen/": {
-"h": "ba1af31a6f2fce5106ca4aa53371beca6192a30f6a8de7c1c5eea3348c786a19",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/physik/v76-gym-physics-01-mechanik/": {
-"h": "9b18da186712bdb228ae1369e59e01db644874b23f135ebe50dcc4a75b1ead08",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/physik/v76-gym-physics-02-energie-und-warme/": {
-"h": "bdebee962fe6b20e0bf74b084cff1c46e723aaedbbbd76c6b02c8d7117b2029d",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/physik/v76-gym-physics-03-elektrizitat-und-magnetismus/": {
-"h": "9b728523b9cf7eaa311f4973c9cb6205058bd95e9d9fe7447d60dc6e01ad8ad7",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/physik/v76-gym-physics-04-wellen-und-moderne-physik/": {
-"h": "f87e4a98e3316ae549f30f079c7cb72b4506de7d2c66396f4cfc3cf8f678e9c1",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/physik/v76-pass-phys-01-kinematik-und-dynamik/": {
-"h": "8bd8cbe14da3e5ae4ac9d2a7f80aa0b3e72d867299c28a4271d2ce6e7b3a71ab",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/physik/v76-pass-phys-02-statik-druck-und-auftrieb/": {
-"h": "7f7409ecdcaf43e6839cd1bd57fd444ba53bbad9d55ff1fbadae0e8bd0c0b7fc",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/physik/v76-pass-phys-03-arbeit-energie-leistung-und-wirkungsgrad/": {
-"h": "883797a712a74fb9078723e468e729e6ed0e03dd706243e5da932c9983e86385",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/physik/v76-pass-phys-04-warmelehre/": {
-"h": "81dfea427ed8394f0a09ecca263deb23bbaf2ed13b9aaae9a714b94920feee9d",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/physik/v76-pass-phys-05-optik-und-wellen/": {
-"h": "289a1989eb7cd4165b741959846dd6a0328f74bcc1b2e67d464fd78ae53e4261",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/physik/v76-pass-phys-06-elektrizitat/": {
-"h": "2c96503efbc2c44d914838d3b6aea82bc050b9c8d7e2e0433551af1d317c28c6",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/physik/v76-pass-phys-07-magnetismus-und-induktion/": {
-"h": "a1813526e3274805f555cd022f0338413b0bcc49de43c750bfa36a57703ae3ee",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/physik/v76-pass-phys-08-atomkern-und-radioaktivitat/": {
-"h": "535d5c11e30d013b9b5c939f88943cc6076c6d426a2bdee32d094c50796a3dca",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/physik/v76-smp-elective-physics/": {
-"h": "a10a26e785953a8ac593d18eb9a6ac50915948ab4d9dccb61871d4e2eb786f09",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/physik/v76-smp-focus-phys-math/": {
-"h": "9b65131a9ac652c14d91a17b41bed118ff2b5c2b51399644479ecdcebdc53ee7",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/physik/v76-smp-physics-01-mechanik/": {
-"h": "cbab02f76e5ec355f07038c73703e7ef4b4ba030e2b45aa9552a7996fabd84c1",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/physik/v76-smp-physics-02-warmelehre/": {
-"h": "e9b3614aef94ea1d36759f90a6a93768fe5dd2e627323b9f10e32507d1ea155a",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/physik/v76-smp-physics-03-elektrizitat-und-magnetismus/": {
-"h": "808362f62be4b9d5062095e0ab0354e301ec44fe8af5679433f996b0922faab9",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/physik/v76-smp-physics-04-optik-und-wellen/": {
-"h": "833ec32104c421ce622d76ecf58af1785381f45f2cb7021da327fce7e658f69f",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/physik/v76-smp-physics-05-atomkern/": {
-"h": "d2319c1d10847663cd294b8b0f24ad606521070368f09beae701436a8f7875fc",
+"https://stoffknacker.com/lernen/physik/smp-waermelehre/": {
+"h": "744d556967bc963e2492a3b712a5fbf1e1872f46ba15ee9babf46c0ca1e19a15",
 "lastmod": "2026-12-07"
 },
 "https://stoffknacker.com/lernen/projektarbeiten/": {
 "h": "457c8f1e8ef681a217643c7fbbc3a94f9b7bcc4b8abe5d7789120e8ebae90bef",
 "lastmod": "2026-11-23"
+},
+"https://stoffknacker.com/lernen/projektarbeiten/bm-interdisziplinaere-fragestellung/": {
+"h": "8f1d2f1d5edc59dc6cf4fed0e542b8431670108f2a8d1c0e8795bfd3d120f8ed",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/projektarbeiten/bm-methoden-verbinden/": {
+"h": "b60c45d65e4f89ec47ae92c0b900224604ad589885a513f85e3a46a17f488b2a",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/projektarbeiten/bm-projektarbeit-und-praesentation/": {
+"h": "728a95f991aa3b5ca80cd6ec1e59bbfd6cb50942226338dfb75c9cb7c147e86d",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/projektarbeiten/bm-quellen-und-daten/": {
+"h": "9632fa14ed59abf4afa55ebbec0d8501939c72dbbe26369139d6bc69704e6bcc",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/projektarbeiten/ebmp-20-minuetige-praesentation-und-vertiefende-diskussion/": {
+"h": "f56de033ab050d436b140812b3f9d892026bd7d9aae253a46fbe9afc031e60b3",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/projektarbeiten/ebmp-dokumentation/": {
+"h": "c1bcfd27642aa136d4f6058cea817110dfd7c3bf8d69f3fe1f4f71da0258d54e",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/projektarbeiten/ebmp-fragestellung-und-planung/": {
+"h": "baca0f2b2ee765432aae95ebf5fbfab60f6fa817f07123d1cab39b7b225ee61d",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/projektarbeiten/ebmp-interdisziplinaere-bearbeitung/": {
+"h": "cc62e2f11e494491b6c40e22061db6c283f9b84545c8d535c2f89142f81cca6c",
+"lastmod": "2026-12-07"
 },
 "https://stoffknacker.com/lernen/projektarbeiten/fma-config/": {
 "h": "0952bedfadf3cb497ce0b44d80972f3231fe7219c5f624b6473771ea48bc0af1",
@@ -2085,6 +2121,38 @@
 },
 "https://stoffknacker.com/lernen/projektarbeiten/fma-work/": {
 "h": "4ab61eb96bcd7eeea3a1c00b1f3f346789312f99a43a551b03a91b8685124aa1",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/projektarbeiten/fms-fragestellung-und-planung/": {
+"h": "afdf5d2056f1e0872c5841ba002dc3a4c03ab474aef12ad17df8048b2c9f16e5",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/projektarbeiten/fms-kantonales-und-schulisches-fms-profil/": {
+"h": "9ced59fb0d1562057c608718542f8df7e2feb33a89c510e21e1bd55d87a2df14",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/projektarbeiten/fms-methoden-und-quellen/": {
+"h": "2abc498969086e45c3e15e6b6eb137ef1b3682fbd232032bd6b98006235843f9",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/projektarbeiten/fms-produkt-reflexion-und-praesentation/": {
+"h": "8873bc30f970031bc5e91f73d8d166f1f3ea6acc750e2ce94a4d44a7308b0c55",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/projektarbeiten/gymnasium-auswertung/": {
+"h": "57aa8459babf96ce2c80adbb863c9b4f1364df43930a404ffc2591b34e140fd2",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/projektarbeiten/gymnasium-fragestellung/": {
+"h": "5134db06986017df1bb8dde8ffe562d86e52085e1be1a40fcf084d181724e493",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/projektarbeiten/gymnasium-methode-und-quellen/": {
+"h": "7c6e84b63f06863b1e61ffbf333820814fb1bf2ec5fa83c42872ab1d795c941c",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/projektarbeiten/gymnasium-praesentation-und-verteidigung/": {
+"h": "90865a37a16c0a9f53bf04909650d706d02d187bb48c5f8b896ac17e05be440a",
 "lastmod": "2026-12-07"
 },
 "https://stoffknacker.com/lernen/projektarbeiten/idaf-methods-sources/": {
@@ -2167,88 +2235,24 @@
 "h": "716d72c863a98e4fcd6e195bb8233a4674445a628603b46ac14c8c985e6dbcf3",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/projektarbeiten/v76-bm-projects-01-interdisziplinare-fragestellung/": {
-"h": "48cdb19f6521be43886e739eed7503f5bf90954afc596d9f3101889276ce9b5a",
+"https://stoffknacker.com/lernen/projektarbeiten/smp-eigenstaendige-arbeit/": {
+"h": "00e58ad7887ebaa7e1c694220e88d396dfa62be06af657028ddad32691322ec4",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/projektarbeiten/v76-bm-projects-02-methoden-verbinden/": {
-"h": "d74ca8b6c5a616e13651817b2ffa40c6ed38bed28e01e0ad2cf8b5fe78bc667f",
+"https://stoffknacker.com/lernen/projektarbeiten/smp-fragestellung-und-konzept/": {
+"h": "2c4234751ecc3964f0bcd96572089f53e5e0ab7bf9afe67575c831ff49a61abc",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/projektarbeiten/v76-bm-projects-03-quellen-und-daten/": {
-"h": "e6ecc732d93eb5a084c396293aabebb0b970098466eafcc78426bd211b9925e7",
+"https://stoffknacker.com/lernen/projektarbeiten/smp-praesentation-und-diskussion/": {
+"h": "c7d83aef301f99869e6a03c797e5e6a6504ab0a060be3691331d9b2e5146b124",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/projektarbeiten/v76-bm-projects-04-projektarbeit-und-prasentation/": {
-"h": "e2601196fca23700b33b5da86b52f503456912d63e7d4c0f4fcacd0e8eec7ee7",
+"https://stoffknacker.com/lernen/projektarbeiten/smp-quellen-und-methode/": {
+"h": "6740ec93ec38969f1deb5b96900111b1462e8244c198d273a7bfcc3fb50cabcf",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/projektarbeiten/v76-ebmp-idpa-01-fragestellung-und-planung/": {
-"h": "c31d6c5a2eb105ba91245a57eda1e86918de98f39fb040704aef58c06e5446ff",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/projektarbeiten/v76-ebmp-idpa-02-interdisziplinare-bearbeitung/": {
-"h": "d0f44322ad0d69422f81ddd16dff67a25ed2f8497379407d4b69c792e87d2a67",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/projektarbeiten/v76-ebmp-idpa-03-dokumentation/": {
-"h": "a6092472a71065980436942f127f1544abf746553f7a22f3115c4e41ecd7b8ac",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/projektarbeiten/v76-ebmp-idpa-04-20-minutige-prasentation-und-vertiefende-diskussion/": {
-"h": "6d05ddd1326fa4467594c06a86edf55fe5d29bbf4eb9a190bcb450cb7ba5c943",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/projektarbeiten/v76-fms-profile-complete/": {
-"h": "08a84f684e7ff7bd5ee9ba41c4d65b4c5022e0b8fe1a3ff8e8744ac400de88c7",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/projektarbeiten/v76-fms-projects-01-fragestellung-und-planung/": {
-"h": "acdda6172da89e3a20b80caa8e3c33983b8f9ac3d22b6ba2b7dbe2029484e0d1",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/projektarbeiten/v76-fms-projects-02-methoden-und-quellen/": {
-"h": "4276200af1f927c3f842d16635eff0ac93dd83c0159dd7b097eb4a6bbd82f390",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/projektarbeiten/v76-fms-projects-03-produkt-reflexion-und-prasentation/": {
-"h": "9a44c54c5f5429b4f156f8e0fc115e62b5218b34b01b43dc32e0c7981edf0310",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/projektarbeiten/v76-gym-projects-01-fragestellung/": {
-"h": "7ab0bbd4f25d2240b264eea3ac8558a2d8de8e418724495e850b25d8d5fa1702",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/projektarbeiten/v76-gym-projects-02-methode-und-quellen/": {
-"h": "b24ec1eb8d354f851c822c1d6a175f00c93113e5b6ec9f233262954487609bb8",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/projektarbeiten/v76-gym-projects-03-auswertung/": {
-"h": "9dfc8142558bc0daf694a8d7ce454e46c2dcb6a21fe7527155387be0bf3a7416",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/projektarbeiten/v76-gym-projects-04-prasentation-und-verteidigung/": {
-"h": "14e9adf4c25c009bf1cfad88a82ca717cf511b4f82ce1abff2e68b3f39c332dd",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/projektarbeiten/v76-smp-projects-01-fragestellung-und-konzept/": {
-"h": "4cbc69e56e9eb7c634409af2ea05b4062eea22302ed98f339f4a26b970728b68",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/projektarbeiten/v76-smp-projects-02-eigenstandige-arbeit/": {
-"h": "6bfd06cbba8c9989f5358ae778c3102e38c7ed6180c0c6ceb10d1f7fbf2e5949",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/projektarbeiten/v76-smp-projects-03-quellen-und-methode/": {
-"h": "b440be199c196f0fa1c217eed36d2771033d7ddcc32c6b8127f2ac969ae19258",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/projektarbeiten/v76-smp-projects-04-schriftliches-produkt/": {
-"h": "55c301abc67b1939f27e855f98e774d7c48bd046aa70c6e19f73f45a5c54ba3a",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/projektarbeiten/v76-smp-projects-05-prasentation-und-diskussion/": {
-"h": "8d739431445bc0a6e2a0fda32e18a9cd2e9d2f08fa8f64f99c6f711e638eda02",
+"https://stoffknacker.com/lernen/projektarbeiten/smp-schriftliches-produkt/": {
+"h": "4d98bce567a17f90b48cd69f9e589b39404b2167b616515500260dc42017b943",
 "lastmod": "2026-12-07"
 },
 "https://stoffknacker.com/lernen/raetoromanisch/": {
@@ -2319,45 +2323,77 @@
 "h": "5a4981fe33c4787816be27275809e81ff974e5fdf184e524464eb5bc0d6151d0",
 "lastmod": "2026-12-07"
 },
+"https://stoffknacker.com/lernen/rechnungswesen/bm-schwerpunkt-buchhaltung-und-abschluss/": {
+"h": "64350ede512226b0fe13b68955a22843d1499d9eadff4f50b1705ce1cd2c7827",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/rechnungswesen/bm-schwerpunkt-kostenrechnung-und-finanzanalyse/": {
+"h": "409ada7ba058355751042a43e7708bcb9db8514f85c50253579c6e8b774205ba",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/rechnungswesen/bm-schwerpunkt-kostenrechnung/": {
+"h": "2fb0bb80fc84aef09b040f88c95e630e25591dc5f65ce9507a7a97b2ae3e4a8a",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/rechnungswesen/ebmp-buchhaltung-und-abschluss/": {
+"h": "e2360ab4e006a0fe80efc2b66ba2736d1619d3556c4eb14a767fabc8c82a05d1",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/rechnungswesen/ebmp-geldfluss-und-analyse/": {
+"h": "d3a6d4f150364d0cb7e02602f99a5cd645c9874efcfafb2d1ecbe2b6ed9e549e",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/rechnungswesen/ebmp-kostenrechnung-und-nutzschwelle/": {
+"h": "6b91368cb382f083691d86ca8596ad8111e1b4835f7f06194cf4e0d925659cfd",
+"lastmod": "2026-12-07"
+},
 "https://stoffknacker.com/lernen/rechnungswesen/new-finance-accounting/": {
 "h": "e08a5833bd5160af81f65361468eff4942695619dd3870517073a7af8228471b",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/rechnungswesen/v76-bm-focus-accounting-01-buchhaltung-und-abschluss/": {
-"h": "275cecf80f91455fccff888bea5f1d41c562be66fb2c0d319ce36a806f2ae949",
+"https://stoffknacker.com/lernen/russisch/smp-russisch-literatur-und-muendliche-pruefung/": {
+"h": "28eb8a9c33822696076e7e6134cd659b1443b487f2e379ec38d43f9318d57751",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/rechnungswesen/v76-bm-focus-accounting-02-kostenrechnung-und-finanzanalyse/": {
-"h": "5ef81275e0625e29c20a65e050f810e7509e13e87f1d0a2755d4f6708fc47391",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/rechnungswesen/v76-bm-focus-accounting-03-kostenrechnung/": {
-"h": "ce6e4feedfa5e36a8bfbd3fc24dc3f2d60bf596fdfe1bb9d90cf0f7eef31e5b8",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/rechnungswesen/v76-ebmp-frw-01-buchhaltung-und-abschluss/": {
-"h": "00f8f37074a20c6b55a90ad9076cad69d0f71a3f06aeec4af44a0ffa6aa08981",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/rechnungswesen/v76-ebmp-frw-02-kostenrechnung-und-nutzschwelle/": {
-"h": "b177c888b0174bd6e746ccfddcfcefa51cbca137a22f3cd43375b331c772e614",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/rechnungswesen/v76-ebmp-frw-03-geldfluss-und-analyse/": {
-"h": "f47614622d3627e303f4f6dd8908fe471f8172f69befe926dd401de4b89bc268",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/russisch/v76-smp-russian-01-language-competence/": {
-"h": "0cbdccfdf40a18fce2a15470e93a14f5bbc02eae6ff21ccd7541da4cb123c0f7",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/russisch/v76-smp-russian-02-literature/": {
-"h": "7f20cae1ba6b8dfe41c458cded7825a78380a8379edb7a6f1eeb16262eebcd11",
+"https://stoffknacker.com/lernen/russisch/smp-russisch-sprachkompetenz-und-textarbeit/": {
+"h": "a1cf3d09f51aabafad5ddbcb492a9bdc96bd62b357163137f1840c0639618a26",
 "lastmod": "2026-12-07"
 },
 "https://stoffknacker.com/lernen/sozialwissenschaften/": {
 "h": "da90b1e43de3f7bcc7061c5801ace52d143c905f5a72385498896b5e12bd1cd7",
 "lastmod": "2026-11-23"
+},
+"https://stoffknacker.com/lernen/sozialwissenschaften/bm-schwerpunkt-soziologie-psychologie-und-philosophie/": {
+"h": "01b4146c41d5ab6dbc44d598072c8a5244d6e2d930a4fdd4560513554fba59f5",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/sozialwissenschaften/ebmp-fall-und-quellenanalyse/": {
+"h": "5391ba3931775421c48fc6214687fc3c125c203a4c3d4c1188abe17b21c637b9",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/sozialwissenschaften/ebmp-philosophie-und-ethik/": {
+"h": "e4627fe34039491a544437be0e4257311e8624bdab6acbe12915795839663e6c",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/sozialwissenschaften/ebmp-psychologie/": {
+"h": "a36f14a0ac8efe4710fac73117ddd077bf948140c0ca59a750db7422eba36792",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/sozialwissenschaften/ebmp-soziologie/": {
+"h": "7e3fefb21fafff1b890a6dd56b7cb1c25ca7b455452c9a3a77ef1248d387f52a",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/sozialwissenschaften/gymnasium-argumentanalyse/": {
+"h": "3da6f1f5a8725616039a777e6ea5cf2184a073d7f99c9486c47332bd0e94780d",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/sozialwissenschaften/gymnasium-ethik/": {
+"h": "2ea97d24d8ec25e5a48008bb8d15d3605b1e13e50dba9799b30b4400b7021386",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/sozialwissenschaften/gymnasium-psychologische-und-gesellschaftliche-modelle/": {
+"h": "08ca96405a1108498b331331d35da1b7653c85e806138f618e55ace87777eacb",
+"lastmod": "2026-12-07"
 },
 "https://stoffknacker.com/lernen/sozialwissenschaften/new-social-sciences/": {
 "h": "2f8838737bf3949647de56a6f8b3eb93913ba0c03a0da6e159718bbc24a7c40d",
@@ -2387,6 +2423,18 @@
 "h": "1306c1ecad3dfdb8a4489d5f870fba4670b50249cbb1db46999cba8270618e58",
 "lastmod": "2026-12-07"
 },
+"https://stoffknacker.com/lernen/sozialwissenschaften/smp-ergaenzungsfach-ergaenzungsfach-paedagogik-psychologie/": {
+"h": "53b38d7ee8fbd9224c96b9f6781b7f87bc0f9287c552213dc50e118d48df32ab",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/sozialwissenschaften/smp-ergaenzungsfach-ergaenzungsfach-philosophie/": {
+"h": "66ba589da8fba436c20db3f2fbe9166450013713ed337fa48f5a771a9e6fe444",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/sozialwissenschaften/smp-schwerpunktfach-schwerpunktfach-philosophie-und-paedagogik-psychologie/": {
+"h": "f8055f50db668f30ad83727b86e037b685d860d94f560ba16efecb9fb2deaac0",
+"lastmod": "2026-12-07"
+},
 "https://stoffknacker.com/lernen/sozialwissenschaften/soc-inequality-institutions/": {
 "h": "b25e4608c038473ce62829a09ca564b5c712114a904a40c6feb1bab352ad5d4e",
 "lastmod": "2026-12-07"
@@ -2397,50 +2445,6 @@
 },
 "https://stoffknacker.com/lernen/sozialwissenschaften/soc-socialisation-groups/": {
 "h": "3e4782f3936f0b90ef5725e4133962503f54c987856f654fc36062968f8b51b6",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/sozialwissenschaften/v76-bm-focus-social-01-soziologie-psychologie-und-philosophie/": {
-"h": "d9e16c61c1396391b163b0495eb64491644da6de42e323aec8ac111d7c799b1e",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/sozialwissenschaften/v76-ebmp-social-01-soziologie/": {
-"h": "41002ff60b6f6b43a644a645554ae914003f789ad9b2bcf969ec9d9d4902233a",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/sozialwissenschaften/v76-ebmp-social-02-psychologie/": {
-"h": "45f41e228879627dcc085e257e4a5b4bbcc35be71ab6308896c926a9ed953a92",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/sozialwissenschaften/v76-ebmp-social-03-philosophie-und-ethik/": {
-"h": "86d8e948bc8a04ae15b23501505233c5b284bfe69ec06145ba7d159887e3a786",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/sozialwissenschaften/v76-ebmp-social-04-fall-und-quellenanalyse/": {
-"h": "b6ab8fdb2eae033940ef9c5d3dde62bf7ea47d28cbb5a9767ac75b1a2b04f225",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/sozialwissenschaften/v76-gym-social-01-argumentanalyse/": {
-"h": "709328a688344ba0c8172e4b6bbcd40c786bd2b1b17e92dffb403f85b69bd846",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/sozialwissenschaften/v76-gym-social-02-ethik/": {
-"h": "e6f55d84db5678ba50880a365cec4410c48987d63343890a298e92d428857069",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/sozialwissenschaften/v76-gym-social-03-psychologische-und-gesellschaftliche-modelle/": {
-"h": "9f5c695b34714d3d4ea70a9093c3951f2394a4b6f9afcac91d232b938a40bc3f",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/sozialwissenschaften/v76-smp-elective-pedagogy-psychology/": {
-"h": "e6a10308ccab9e0520d70a4e5dba52967e1fa369a4ebdd917cbe0585df5c59d4",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/sozialwissenschaften/v76-smp-elective-philosophy/": {
-"h": "da26b74c1949fe3beaaa4ff15a83786e931df0b08f28da4b26657775e4da3719",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/sozialwissenschaften/v76-smp-focus-phil-psy/": {
-"h": "2e7360483f4d9a0796ffa72a3f3fd12f79692c1a3bb685bee73d7e3dbd9f95dd",
 "lastmod": "2026-12-07"
 },
 "https://stoffknacker.com/lernen/spanisch/": {
@@ -2471,25 +2475,41 @@
 "h": "10f475fb166ab8e1417909d06a8758ef07be377ff008a6d209ee0bb29d6d46b1",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/spanisch/v76-smp-spanish-01-language-competence/": {
-"h": "ff6e480e0300d0feaa651cfb4a94f7146c2247cc9307ad75284c4c5e6451ddc8",
+"https://stoffknacker.com/lernen/spanisch/smp-spanisch-literatur-und-muendliche-pruefung/": {
+"h": "2119050fd24fa1df9dc0b64dac8d0654d16095883f8e3955e9a8a2dc143d678b",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/spanisch/v76-smp-spanish-02-literature/": {
-"h": "db5ec924992f276781e07b82eb29eca2b11c175090bdc3d5d5fd6d32316b501f",
+"https://stoffknacker.com/lernen/spanisch/smp-spanisch-sprachkompetenz-und-textarbeit/": {
+"h": "7327857075374f2fe8a0486e8d3746976525487983ddd2b95bbc164815c58625",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/sport/v76-fms-sport-01-movement-health/": {
-"h": "1cb64d3ac45b3eb537127e14e8510d81e268d9852349313926c5e8268800fffb",
+"https://stoffknacker.com/lernen/sport/fms-bewegung-gesundheit-und-kooperation/": {
+"h": "f93ef7f973d7f4bb2d1727baa5075fa8ac756d60e711b3d15691daf40f195573",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/sport/v76-gym-sport-01-movement-health/": {
-"h": "dc64e920b27e8acdf4345b4d343e2ee79da0824e25696cfc20a5ddc4da3b1796",
+"https://stoffknacker.com/lernen/sport/gymnasium-bewegung-training-und-gesundheit/": {
+"h": "f414d0bba3d030d9ff9e9b589aa5bc3f6f4301e767461ba8d979b1aa729748bd",
 "lastmod": "2026-12-07"
 },
 "https://stoffknacker.com/lernen/sprachen/": {
 "h": "eeef96ae6307b017088f8410b9cab141ccd3ef151b04ae497cb822a0ebab6077",
 "lastmod": "2026-11-23"
+},
+"https://stoffknacker.com/lernen/sprachen/gymnasium-interaktion/": {
+"h": "0d0d4b8cf87010a9f5d2c1d31bdb030cd9abc36fd4b3db2caf71f1c241def2e8",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/sprachen/gymnasium-literatur-und-kulturelle-kontexte/": {
+"h": "68fb5c2c1dc555a7c10931680ae23a7562c3bc06c1f4926033b4aeeb1be7f422",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/sprachen/gymnasium-produktion/": {
+"h": "a703ee7be8ec8c2a8022fceedaddfd6144e5c952f7d49c13d0bbaf697924c624",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/sprachen/gymnasium-rezeption-2/": {
+"h": "4df0e75c40200332adc5e8475dd5d982dd8515495b1190390e6f192f2a02c090",
+"lastmod": "2026-12-07"
 },
 "https://stoffknacker.com/lernen/sprachen/lang2-config/": {
 "h": "bf1a7c7119d2c71b640d081f5e7baeb46eb13e9f4128da2c0ac70ff692df6dc3",
@@ -2547,25 +2567,25 @@
 "h": "4af2c3bac400d3674d9fca8caaf4d080960e89d9cdab6c78ba5799bf7f0d73ac",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/sprachen/v76-gym-languages-01-rezeption/": {
-"h": "1f7dad99e1990959c5ad1f5d4b5c2ffd037fc3c8572600af5ee2654ad714ebd4",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/sprachen/v76-gym-languages-02-produktion/": {
-"h": "07414ceda7daef1721be3167883f20c7dba2e217eec6a9c9b490e425136400f9",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/sprachen/v76-gym-languages-03-interaktion/": {
-"h": "bed6e99739888b249a3941bf8be60718530e75dc4aa3d1f1d85cf93cb7442e69",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/sprachen/v76-gym-languages-04-literatur-und-kulturelle-kontexte/": {
-"h": "f35b3c5c05fab507e59f5304e3190a9d9e3ff0e9481dc2cdd3264cb8c1d8d608",
-"lastmod": "2026-12-07"
-},
 "https://stoffknacker.com/lernen/technik-und-umwelt/": {
 "h": "ab37e36d65cd2506e78c6ca372797bba9fd9593e9c84d7db78d28eb809db4eb9",
 "lastmod": "2026-11-23"
+},
+"https://stoffknacker.com/lernen/technik-und-umwelt/bm-schwerpunkt-technik-und-umwelt/": {
+"h": "3c48d8d032934a286b76f932bbdc5ce9c6a82fd8a2004449dc2c4b2c1b38ed4c",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/technik-und-umwelt/ebmp-ressourcen-und-umwelt/": {
+"h": "81b495e17a49790ca0ee5e4d64205c2eb39ede962a8e49d84c9bbadb4af48d05",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/technik-und-umwelt/ebmp-risiko-und-zielkonfliktanalyse/": {
+"h": "6bf292ebd803c2738523fb7ccc6097ac7a1bebca697463e51094de315e19fd92",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/technik-und-umwelt/ebmp-technische-systeme/": {
+"h": "880c2d6eea0c1791d77cee048afcd21e9f3dafe7ee5ff71b5edc32e993e4b08f",
+"lastmod": "2026-12-07"
 },
 "https://stoffknacker.com/lernen/technik-und-umwelt/new-technology-environment/": {
 "h": "9e3c01c7fbb5b63c7c6af532a612fcee856b469f7dff07ce9ff8ead0366abad9",
@@ -2595,25 +2615,25 @@
 "h": "2567bfa464e6924db985064f25c142bb74a470fa90f2bbe7138b4c64a185b1d4",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/technik-und-umwelt/v76-bm-focus-technology-01-technik-und-umwelt/": {
-"h": "41fd687157a3492ba1e8d6d3f75df9c9a814cd264a8387ba531b0a05650fffd5",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/technik-und-umwelt/v76-ebmp-tu-01-technische-systeme/": {
-"h": "b11d02b93884e8602557b1b4fdd103a8f0589c097ee6ac45cbfb9d7b1df8c9ac",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/technik-und-umwelt/v76-ebmp-tu-02-ressourcen-und-umwelt/": {
-"h": "2b5a7e15656fa87057d80709d7e63776ce3f8accbb027c9311e01e1936294112",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/technik-und-umwelt/v76-ebmp-tu-03-risiko-und-zielkonfliktanalyse/": {
-"h": "23d218d8c39649adf471b210b189fb056c67714efe7b4492f963271a825d75eb",
-"lastmod": "2026-12-07"
-},
 "https://stoffknacker.com/lernen/wirtschaft-und-recht/": {
 "h": "991b748ecfdc7d4f1114b2906e8ee35b87098a00f87187e2b87743db1e1609bc",
 "lastmod": "2026-11-23"
+},
+"https://stoffknacker.com/lernen/wirtschaft-und-recht/bm-schwerpunkt-betriebswirtschaft-und-recht/": {
+"h": "d596ab5f7cb6de092e9dc020b9857967deabaa3a07c60203881224c7145141ad",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/wirtschaft-und-recht/bm-schwerpunkt-betriebswirtschaft/": {
+"h": "01c6cda24bc055e7aa7a6ada05d60784149a07b7c0ad9352a3e1025dec860430",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/wirtschaft-und-recht/bm-schwerpunkt-volkswirtschaft-und-recht/": {
+"h": "c14ea86289346606f7645b82048dac1c2ec87f1684219a56b86c4e1354352d49",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/wirtschaft-und-recht/bm-schwerpunkt-wirtschaft-und-recht/": {
+"h": "003f837f29926e33185a8e21c939bd72ebe037ef62d2b03a7d69feeb11b31942",
+"lastmod": "2026-12-07"
 },
 "https://stoffknacker.com/lernen/wirtschaft-und-recht/business-finance-investment/": {
 "h": "b2ed73da384adb40d792e840466b6e36df52ecee2b5dd390abced4e0dbe5e5f2",
@@ -2625,6 +2645,22 @@
 },
 "https://stoffknacker.com/lernen/wirtschaft-und-recht/business-models-stakeholders/": {
 "h": "77ada4b3c84635b34cdf0ea3578ce30632855c379258585fb6081bea3c25b3bd",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/wirtschaft-und-recht/ebmp-betriebswirtschaft/": {
+"h": "be02d66f4f3ed5891e71d21588beecaa82458aaadd3bae5c158e5f89c12bcb0a",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/wirtschaft-und-recht/ebmp-fallloesung-und-urteil/": {
+"h": "47dbd7f35fd7f7aac2e7a128c1c26b175a6aad53f9f6c87cc6ad11a38f96fbc3",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/wirtschaft-und-recht/ebmp-privat-und-gesellschaftsrecht/": {
+"h": "3e2720501916bb2640eb9e936e2b5ccee12eda8610b3f23de623608b50295fb3",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/wirtschaft-und-recht/ebmp-volkswirtschaft/": {
+"h": "8944e6c40a7662a2e5557b1e7e9582fb74d3cb76e35bc5e25f38ecc2a2a4f8a1",
 "lastmod": "2026-12-07"
 },
 "https://stoffknacker.com/lernen/wirtschaft-und-recht/eco-global-trade/": {
@@ -2643,6 +2679,34 @@
 "h": "f99c578ec9604d5c2559147b7b57c09f7b206f8b00e5800e12e8de5cc50bbb6f",
 "lastmod": "2026-12-07"
 },
+"https://stoffknacker.com/lernen/wirtschaft-und-recht/fms-fallbezug/": {
+"h": "953ef650fa8beb92c87f9c29c5af6d4bb7944000f2bb898ab61d8c44c07121a9",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/wirtschaft-und-recht/fms-recht-und-staat/": {
+"h": "e8c7b71c3ccc151970c533278bee2b7dbafca3c756a5c17e35ed3514481d553a",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/wirtschaft-und-recht/fms-wirtschaftliche-grundmodelle/": {
+"h": "5637c37c26dbc533ccecc26d193e35244344846f4dcc4c9f0d725cb606079c1a",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/wirtschaft-und-recht/gymnasium-betriebswirtschaft/": {
+"h": "f99d0967f11bc7cdbe6a980bea6d41ac04367b09bf8beb1e27cbfdca5f7dda11",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/wirtschaft-und-recht/gymnasium-recht-und-staat/": {
+"h": "55d689881414dc7cf0f350e8d34eb75fb50928a48b820824fe0c5e5c1dae7cc8",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/wirtschaft-und-recht/gymnasium-volkswirtschaft/": {
+"h": "878d6bffecfbb3158c83d48099f1046586bf34e8c98c1479c20a48fce7ae6789",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/lernen/wirtschaft-und-recht/gymnasium-zielkonflikte-und-urteil/": {
+"h": "7ae813648b15677ae343ee64e33b830bc819e917cd76e41e47da530beada9681",
+"lastmod": "2026-12-07"
+},
 "https://stoffknacker.com/lernen/wirtschaft-und-recht/law-contracts-liability/": {
 "h": "d9d0da051d42818e08d63886fae65713e1acabcea13c2e33a205e06b3be73553",
 "lastmod": "2026-12-07"
@@ -2659,76 +2723,16 @@
 "h": "b260f0b903abb65ab8fa50a4174b57fc142ed75ad644f08a743acd5fb7213235",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/wirtschaft-und-recht/v76-bm-focus-economics-01-betriebswirtschaft/": {
-"h": "37b5c9e78619c0b39cf12d235f8193b9e147c8b6f13cee1cdc28db9cc0bca2c0",
+"https://stoffknacker.com/lernen/wirtschaft-und-recht/smp-ergaenzungsfach-ergaenzungsfach-wirtschaft-und-recht/": {
+"h": "8eb7274328dd9a3236f2ee498dbad7612230c2dc71898755ceb347b9172029e2",
 "lastmod": "2026-12-07"
 },
-"https://stoffknacker.com/lernen/wirtschaft-und-recht/v76-bm-focus-economics-02-volkswirtschaft-und-recht/": {
-"h": "34dd46674b74bab3dc382775057f4e95bf7abd091cfcde8f8b791e773e4858ef",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/wirtschaft-und-recht/v76-bm-focus-economics-03-betriebswirtschaft-und-recht/": {
-"h": "04fb6dd2aa6c7d73738a6766cf1a4f90491cd839c2fe404a7d40f2cb49ead47a",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/wirtschaft-und-recht/v76-bm-focus-economics-04-wirtschaft-und-recht/": {
-"h": "27722063bd5def81cca39fc5bd9991bc95119a10c628184f71144a87f49c74af",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/wirtschaft-und-recht/v76-ebmp-wr-01-betriebswirtschaft/": {
-"h": "91428c9b609f41b8b2d8b598b7480de14e96f357b0c6038f7ca92f05177af966",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/wirtschaft-und-recht/v76-ebmp-wr-02-volkswirtschaft/": {
-"h": "e2de79fe98d48e9ef576be2c3e531877bbdf26bbe2fde482e1ba1901056d50b1",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/wirtschaft-und-recht/v76-ebmp-wr-03-privat-und-gesellschaftsrecht/": {
-"h": "585226fd6c903f4995a31fc6acc7bf16c713b5dc0df0a159e3fc80afaab2630a",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/wirtschaft-und-recht/v76-ebmp-wr-04-falllosung-und-urteil/": {
-"h": "bc40ce0b18fc8212777c9c98b3ca88aaf7f5bfa323e646231d51ef66ac069f79",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/wirtschaft-und-recht/v76-fms-economics-01-wirtschaftliche-grundmodelle/": {
-"h": "67383f079e2783471f275a95b1d291f62a5ce7392cfcdaed2b74d4c2b1474b40",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/wirtschaft-und-recht/v76-fms-economics-02-recht-und-staat/": {
-"h": "b41ae896a5acc57c9c28e3a05924d705290083dc6cd06cff31bb4d87f4121f8c",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/wirtschaft-und-recht/v76-fms-economics-03-fallbezug/": {
-"h": "971aa53914572cb31d75fdece83902ed007b00de702944d353da25751bd33bb6",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/wirtschaft-und-recht/v76-gym-economics-01-volkswirtschaft/": {
-"h": "33132f70354e4f522acf75364bf26aad93d87ee12e89c4d34c4909cf254316d2",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/wirtschaft-und-recht/v76-gym-economics-02-betriebswirtschaft/": {
-"h": "ea5b8574e9ebc3ec4bc8115ea637e142e25784026df8bdfeee4d8eba0460fd51",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/wirtschaft-und-recht/v76-gym-economics-03-recht-und-staat/": {
-"h": "dcf2326cc7c579917755be3852211180eb7311bae7260d15b7491a24df6a2b5f",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/wirtschaft-und-recht/v76-gym-economics-04-zielkonflikte-und-urteil/": {
-"h": "b3e63fbe31a147ead942ac1b5d6c43d8bfcca537c6c94c809c4de278bf420f8d",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/wirtschaft-und-recht/v76-smp-elective-economics-law/": {
-"h": "4efcac6c2538527d7dc2f3031f52f9d40f5dae879f47728248b96fc15857cd0b",
-"lastmod": "2026-12-07"
-},
-"https://stoffknacker.com/lernen/wirtschaft-und-recht/v76-smp-focus-economics-law/": {
-"h": "b95c887dbc112a84a52309cae06bd92b2144850c5324ae604e114d9d38f4f2ca",
+"https://stoffknacker.com/lernen/wirtschaft-und-recht/smp-schwerpunktfach-schwerpunktfach-wirtschaft-und-recht/": {
+"h": "380813a19cf63783df0cc26b06362bf932798a247b70964d23760cb454a61785",
 "lastmod": "2026-12-07"
 },
 "https://stoffknacker.com/lernqualitaet/": {
-"h": "12fbdd0ac7ee908b0fd196cd695a5d2365ff354459c81cac804ae1063eb11523",
+"h": "43b7c2a20a66650dbc5b9942b9162848d208a8a288e50bb685afcd50416e5d5c",
 "lastmod": "2026-12-07"
 },
 "https://stoffknacker.com/nutzungsbedingungen/": {
@@ -2736,7 +2740,7 @@
 "lastmod": "2026-11-19"
 },
 "https://stoffknacker.com/passerelle/": {
-"h": "ae9e7b9784b53ac267dfb9032d066442d2bbf5740f7b0168336952b0046e97f4",
+"h": "372dfabe6790e34eba3e50832cb558006438b25903d4ce42276c206045a89550",
 "lastmod": "2026-12-07"
 },
 "https://stoffknacker.com/passerelle/lehrplan/": {
@@ -2744,16 +2748,20 @@
 "lastmod": "2026-11-23"
 },
 "https://stoffknacker.com/presse/": {
-"h": "6f8cb5b61d8ef12938c5954138c902efb995275f56b4a85a834b9e0946c1b9d8",
+"h": "3801b87cb76abcce366eaba7fe0a41d1ec61c9f105ec8205c63a8ff3756131a6",
 "lastmod": "2026-12-07"
 },
 "https://stoffknacker.com/pruefungssimulation/": {
-"h": "db895d5f946e165b18f64871cd786c786a7a73d645cfaea66bf3149715e0a26d",
+"h": "1f147100bf8b8e3cb05a2205a569514364500f39bbecc8925deb59262df187c1",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/pruefungsvorbereitung/": {
+"h": "84dafa87a7c21ffad085de455f25640dd5f202a45c01890d9762958ad02634d2",
 "lastmod": "2026-12-07"
 },
 "https://stoffknacker.com/schule-fuers-leben/": {
-"h": "b0bf1b2010547686e544ddfc4930251d5bef68feebea54f6c68257c7b422a36b",
-"lastmod": "2026-11-19"
+"h": "96455ff5614f3cee11ac26faea8e307c6636f6dd05b568328a7f63d1adbef79a",
+"lastmod": "2026-12-07"
 },
 "https://stoffknacker.com/schule-fuers-leben/grundlagen/": {
 "h": "b1bd7019e9574f4abf265c492301ece5c3a48cd2919ce65b5e0cf85ba8a7291f",
@@ -3612,7 +3620,11 @@
 "lastmod": "2026-12-07"
 },
 "https://stoffknacker.com/smp/": {
-"h": "ae74a4d203d72c751b7d1ed27f45232bc6623cd799ff5bc8f5d3b2e196d39e72",
+"h": "3b9f42b386ee5220d0ff88b52e8b2cf6557037fe091d76ec436cc7daf7bad9ff",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/sprachen/": {
+"h": "c8b00f611cd488fe2d7bc48ad871c04650d57bf31ff3974dc3cfe43ed27ea1c9",
 "lastmod": "2026-12-07"
 },
 "https://stoffknacker.com/sprachen/en/": {
@@ -3884,7 +3896,15 @@
 "lastmod": "2026-12-07"
 },
 "https://stoffknacker.com/ueber/": {
-"h": "a3410f1bd3b396caab77ed1499df1bd13a11f1630d43faa67cbacbcdb6b15c9f",
-"lastmod": "2026-11-23"
+"h": "db1fcde4a5291ee247437b9699aa7084028b7fff0a14244babbed315ff4b2886",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/uebungen/": {
+"h": "8a8cc49b2abfaf8e5d737ffe6e729575361b60bf88869a8729ce4058723e1935",
+"lastmod": "2026-12-07"
+},
+"https://stoffknacker.com/vergleich/": {
+"h": "1799ba3396cdba2f24306aaa4f1785bdb6e1041c8c993a9fc3fbc3990e2b38e7",
+"lastmod": "2026-12-07"
 }
 }

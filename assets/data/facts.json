@@ -1,0 +1,120 @@
+{
+ "version": "1.0",
+ "release": "r244",
+ "updated": "2026-12-07",
+ "methodology_version": "Prüfweg 2.0 (r243, 7.12.2026)",
+ "claims": {
+  "chapters": 640,
+  "subjects": 32,
+  "explainer_films": 930,
+  "practice_films": 1272,
+  "exercises": 20379,
+  "worked_examples": 1693,
+  "flashcard_chapters": 638,
+  "worksheet_chapters": 606,
+  "qualifications": 6,
+  "languages": 4,
+  "language_exams": 9,
+  "sfl_lessons": 178,
+  "sfl_topics": 34,
+  "exam_sim_subjects": 7,
+  "exam_sim_items": 4707
+ },
+ "labels": {
+  "chapters": "Lernkapitel",
+  "subjects": "Fächer",
+  "explainer_films": "Erklärfilme",
+  "practice_films": "Übungsfilme",
+  "exercises": "aktive Übungsaufgaben in der App",
+  "worked_examples": "durchgerechnete Beispiele",
+  "flashcard_chapters": "Kapitel mit Karteikarten",
+  "worksheet_chapters": "Kapitel mit Arbeitsblatt",
+  "qualifications": "Abschlüsse",
+  "languages": "Fremdsprachen im Vokabeltrainer",
+  "language_exams": "internationale Sprachprüfungen",
+  "sfl_lessons": "Lektionen Schule fürs Leben",
+  "sfl_topics": "Themen Schule fürs Leben",
+  "exam_sim_subjects": "Fächer in der Echtzeit-Prüfung",
+  "exam_sim_items": "Aufgaben im Pool der Echtzeit-Prüfung"
+ },
+ "definitions": {
+  "chapters": "Kapitelseiten unter /lernen/, identisch mit den Kapiteln der App",
+  "explainer_films": "Filme mit Erklärteil auf Lernseiten",
+  "practice_films": "Übungsfilme (Fragerunden) auf Lernseiten",
+  "exercises": "Aufgaben der App, die für Tests und Übungen freigegeben sind",
+  "worked_examples": "Beispiele mit Aufgabe und Lösungsweg auf Lern- und Schule-fürs-Leben-Seiten"
+ },
+ "patterns": {
+  "chapters": "(?<!von )(?<![\\d’'])(?<!\\d )(?P<n>\\d{1,3}(?:[ ’' ]\\d{3})+|\\d+)(?! von)[  ]+(?:Lern)?[Kk]apiteln?\\b(?! (?:für|im|der|in) )",
+  "explainer_films": "(?<![\\d’'])(?<!\\d )(?P<n>\\d{1,3}(?:[ ’' ]\\d{3})+|\\d+)[  ]+(?:kurze[n]? )?Erklärfilme[n]?\\b",
+  "practice_films": "(?<![\\d’'])(?<!\\d )(?P<n>\\d{1,3}(?:[ ’' ]\\d{3})+|\\d+)[  ]+Übungsfilme[n]?\\b",
+  "exercises": "(?<![\\d’'])(?<!\\d )(?P<n>\\d{1,3}(?:[ ’' ]\\d{3})+|\\d+)[  ]+(?:aktive )?(?:Übungsa|A)ufgaben\\b(?! (?:im|in der|pro|je|zur|zum|aus))",
+  "worked_examples": "(?<![\\d’'])(?<!\\d )(?P<n>\\d{1,3}(?:[ ’' ]\\d{3})+|\\d+)[  ]+durchgerechnete Beispiele\\b"
+ },
+ "ranges": {
+  "chapters": [
+   600,
+   699
+  ],
+  "explainer_films": [
+   800,
+   1099
+  ],
+  "practice_films": [
+   1000,
+   1999
+  ],
+  "exercises": [
+   10000,
+   99999
+  ],
+  "worked_examples": [
+   1000,
+   2999
+  ]
+ },
+ "exam_sim": {
+  "de": {
+   "label": "Erstsprache Deutsch",
+   "minutes": 240,
+   "items": 460,
+   "chapters": 23
+  },
+  "en": {
+   "label": "Englisch",
+   "minutes": 180,
+   "items": 351,
+   "chapters": 13
+  },
+  "fr": {
+   "label": "Französisch",
+   "minutes": 180,
+   "items": 296,
+   "chapters": 13
+  },
+  "it": {
+   "label": "Italienisch",
+   "minutes": 180,
+   "items": 48,
+   "chapters": 6
+  },
+  "math": {
+   "label": "Mathematik",
+   "minutes": 180,
+   "items": 645,
+   "chapters": 25
+  },
+  "nw": {
+   "label": "Naturwissenschaften (Biologie, Chemie, Physik)",
+   "minutes": 240,
+   "items": 1796,
+   "chapters": 73
+  },
+  "gsw": {
+   "label": "Geistes- und Sozialwissenschaften (Geschichte, Geografie)",
+   "minutes": 240,
+   "items": 1111,
+   "chapters": 49
+  }
+ }
+}

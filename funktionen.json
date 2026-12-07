@@ -34,7 +34,7 @@
   },
   {
    "name": "Erklärfilme",
-   "beschreibung": "Kurze Filme, in denen zwei Lehrpersonen den Stoff im Gespräch erklären."
+   "beschreibung": "Kurze Filme, in denen zwei gezeichnete KI-Lehrfiguren den Stoff im Gespräch erklären."
   },
   {
    "name": "Prüfungen",
@@ -63,7 +63,7 @@
    "kategorie": "Lernen",
    "status": "verfügbar",
    "beschreibung": "Jedes Kapitel führt durch Erklärung, Beispiele und Übungen mit Lösungsweg und Rückmeldung zu jeder Antwort.",
-   "umfang": "640 Kapitel in über 30 Fächern",
+   "umfang": "640 Kapitel in 32 Fächern",
    "datum": "2026-11-30",
    "link": "/lernen/"
   },
@@ -72,7 +72,7 @@
    "kategorie": "Lernen",
    "status": "verfügbar",
    "beschreibung": "Musterlösungen Schritt für Schritt, damit du den Lösungsweg nachvollziehen kannst, bevor du selbst rechnest.",
-   "umfang": "1 634 Beispiele",
+   "umfang": "1693 durchgerechnete Beispiele",
    "datum": "2026-11-30",
    "link": "/lernen/"
   },
@@ -86,11 +86,11 @@
    "link": "/lernen/"
   },
   {
-   "name": "Karteikarten in jedem Kapitel",
+   "name": "Karteikarten zu den Kapiteln",
    "kategorie": "Lernen",
    "status": "verfügbar",
    "beschreibung": "Begriffe, Kernsätze, typische Fehler und Formeln als Karten zum Umdrehen, direkt aus dem Kapitel.",
-   "umfang": "638 Kapitel",
+   "umfang": "638 von 640 Kapiteln",
    "datum": "2026-12-07",
    "link": "/lernen/"
   },
@@ -99,16 +99,16 @@
    "kategorie": "Lernen",
    "status": "verfügbar",
    "beschreibung": "Ein Klick erstellt ein Arbeitsblatt mit Aufgaben und einem separaten Lösungsblatt, ideal für Papier und Stift.",
-   "umfang": "606 Kapitel",
+   "umfang": "606 von 640 Kapiteln",
    "datum": "2026-12-07",
    "link": "/lernen/"
   },
   {
-   "name": "Erklärfilme mit zwei Lehrpersonen",
+   "name": "Erklärfilme mit zwei KI-Lehrfiguren",
    "kategorie": "Erklärfilme",
    "status": "verfügbar",
    "beschreibung": "Kurze Filme von rund einer Minute mit Tafelbild, Untertiteln, wählbarem Tempo und Filmtext zum Nachlesen.",
-   "umfang": "878 Filme",
+   "umfang": "930 Erklärfilme",
    "datum": "2026-12-05",
    "link": "/filme/"
   },
@@ -247,7 +247,7 @@
    "link": "/sprachen/en/wortschatz/"
   },
   {
-   "name": "Inhalts-Audit mit Bericht pro Kapitel",
+   "name": "Prüfvermerk und Prüfbericht pro Lernseite",
    "kategorie": "Qualität und Vertrauen",
    "status": "verfügbar",
    "beschreibung": "Jeder Abschnitt jedes Kapitels wird vor jeder Veröffentlichung auf sechs Regeln geprüft: genug Inhalt, kurze Sätze, eigener Text, keine Systemsprache, gute Darstellung, vollständige Beispiele.",
@@ -308,11 +308,11 @@
   },
   {
    "datum": "2026-11-30",
-   "text": "Lektionen in Reitern, Markierungen und Notizen; Inhalts-Audit von 330 Kapiteln mit Bericht pro Kapitel."
+   "text": "Lektionen in Reitern, Markierungen und Notizen; Prüfvermerk mit Datum und Quellen auf allen Lernseiten, mit Bericht pro Seite."
   },
   {
    "datum": "2026-12-05",
-   "text": "Suche über alle Inhalte, Funktionsübersicht, fremdsprachige Filmbeispiele in richtiger Aussprache und grössere Lehrpersonen-Porträts in den Filmen."
+   "text": "Suche über alle Inhalte, Funktionsübersicht, fremdsprachige Filmbeispiele in richtiger Aussprache und grössere Porträts der KI-Lehrfiguren in den Filmen."
   },
   {
    "datum": "2026-12-07",

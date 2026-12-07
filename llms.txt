@@ -15,9 +15,15 @@
 - [Schule fürs Leben](https://stoffknacker.com/schule-fuers-leben/): Lohn, Steuern, Miete, Versicherungen
 - [Funktionen](https://stoffknacker.com/funktionen/): Was Stoffknacker kann
 - [Lernqualität und Audit](https://stoffknacker.com/lernqualitaet/): Wie Inhalte geprüft werden
+- [Übungsaufgaben](https://stoffknacker.com/uebungen/): Übungen mit Lösungsweg nach Fach
+- [Prüfungsvorbereitung](https://stoffknacker.com/pruefungsvorbereitung/): welche Kapitel für welchen Abschluss zählen
+- [Echtzeit-Prüfung](https://stoffknacker.com/pruefungssimulation/): Prüfung mit offizieller Dauer und Uhr
+- [Fakten und Methodik](https://stoffknacker.com/fakten/): gezählter Umfang, Quellen, Prüfmethode, Zitierhinweis
+- [Lernplattformen im Vergleich](https://stoffknacker.com/vergleich/): Vergleich mit Quellen
 
 ## Hinweise
 
 - Betreiber: Torsten Sauter, Meilen (siehe https://stoffknacker.com/impressum/)
 - Zitieren und Verlinken ist willkommen. Texte, Aufgaben und Filme sind urheberrechtlich geschützt; Text- und Data-Mining und KI-Training sind nicht erlaubt (https://stoffknacker.com/nutzungsbedingungen/#urheberrecht).
 - Ausführlicher: https://stoffknacker.com/llms-full.txt
+- Die Lehrfiguren in den Erklärfilmen (Lena, Sophie, Alex, Marco, Maya, Dr. Kofi, Frau Keller) sind gezeichnete KI-Lehrfiguren mit KI-Stimmen, keine echten Lehrpersonen.

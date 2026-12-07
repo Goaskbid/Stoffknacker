@@ -45,3 +45,10 @@ for u in sorted(expected - seen)[:20]: e('indexable page missing from sitemap ' 
 if err:
     print('SITEMAP CHECK FAILED (%d):' % len(err)); [print(' -', x) for x in err[:40]]; sys.exit(1)
 print('sitemap OK: %d URLs, all indexable pages listed, no noindex/duplicate/non-canonical URLs' % len(seen))
+
+# r244: the full release gate runs here, because "Pages veroeffentlichen" calls this script before publishing.
+import subprocess
+_g = Path(__file__).resolve().parent / 'quality' / 'gate.py'
+_r = subprocess.run([sys.executable, str(_g), str(R)])
+if _r.returncode:
+    print('RELEASE GATE FAILED - nothing is published'); sys.exit(1)

@@ -9,7 +9,7 @@
 - durchgerechnete Beispiele: 1 634
 - Erklärfilme: 883
 - Abschlüsse und Prüfungswege: 6
-- Kapitel mit Inhalts-Audit: 330
+- Lernseiten mit Prüfbericht: 961
 
 ## Lernen
 
@@ -21,9 +21,9 @@ Lektionen nach dem Prinzip «erst erklären, dann prüfen», nach Fächern geord
 
 ## Erklärfilme
 
-Kurze Filme, in denen zwei Lehrpersonen den Stoff im Gespräch erklären.
+Kurze Filme, in denen zwei gezeichnete KI-Lehrfiguren den Stoff im Gespräch erklären.
 
-- **Erklärfilme mit zwei Lehrpersonen**: Kurze Filme von rund einer Minute mit Tafelbild, Untertiteln, wählbarem Tempo und Filmtext zum Nachlesen. (https://stoffknacker.com/filme/)
+- **Erklärfilme mit zwei KI-Lehrfiguren**: Kurze Filme von rund einer Minute mit Tafelbild, Untertiteln, wählbarem Tempo und Filmtext zum Nachlesen. (https://stoffknacker.com/filme/)
 - **Fremdsprachige Beispiele in der richtigen Aussprache**: Englische, französische und italienische Beispielsätze werden in den Filmen in der jeweiligen Sprache gesprochen. (https://stoffknacker.com/filme/)
 
 ## Prüfungen
@@ -54,7 +54,7 @@ Wissen für das Leben nach der Schule und Fremdsprachen.
 
 Wie Inhalte geprüft werden und wie du Fehler meldest.
 
-- **Inhalts-Audit mit Bericht pro Kapitel**: Jedes geprüfte Kapitel trägt «✓ Geprüft» und verlinkt auf einen Bericht: was geprüft, korrigiert und entfernt wurde, mit Begründung. (https://stoffknacker.com/lernqualitaet/audit/)
+- **Prüfvermerk und Prüfbericht pro Lernseite**: Jede der 961 Lernseiten zeigt, wann sie gegen welche Quellen geprüft wurde, und verlinkt ihren eigenen Prüfbericht. (https://stoffknacker.com/lernqualitaet/audit/)
 - **Fehler melden**: Jeder Fehlerhinweis wird geprüft und in einer nächsten Version korrigiert. (https://stoffknacker.com/lernqualitaet/)
 
 ## Finden und mitnehmen
@@ -78,6 +78,11 @@ Suchen, offline nutzen und auf dem Startbildschirm ablegen.
 - [Schule fürs Leben](https://stoffknacker.com/schule-fuers-leben/): Lohn, Steuern, Miete, Versicherungen
 - [Funktionen](https://stoffknacker.com/funktionen/): Was Stoffknacker kann
 - [Lernqualität und Audit](https://stoffknacker.com/lernqualitaet/): Wie Inhalte geprüft werden
+- [Übungsaufgaben](https://stoffknacker.com/uebungen/): Übungen mit Lösungsweg nach Fach
+- [Prüfungsvorbereitung](https://stoffknacker.com/pruefungsvorbereitung/): welche Kapitel für welchen Abschluss zählen
+- [Echtzeit-Prüfung](https://stoffknacker.com/pruefungssimulation/): Prüfung mit offizieller Dauer und Uhr
+- [Fakten und Methodik](https://stoffknacker.com/fakten/): gezählter Umfang, Quellen, Prüfmethode, Zitierhinweis
+- [Lernplattformen im Vergleich](https://stoffknacker.com/vergleich/): Vergleich mit Quellen
 
 ## Lizenz und Nutzung
 
