@@ -90,6 +90,33 @@ async def main():
             if not await pg.locator('.skf .skf-mount').count():FAIL.append(f'no film mount on {u}')
             if errs:FAIL.append(f'JS error on {u}: {errs[0]}')
             await pg.close()
+        # explainer film: German device voice speaks every cue; without a German voice the recording plays
+        MOCK="""(()=>{const V=[{name:'Anna',lang:'de-DE',localService:true},{name:'Markus',lang:'de-DE',localService:true},{name:'Alice',lang:'it-IT',localService:true}];window.__sp=[];let tm=0;
+Object.defineProperty(window,'speechSynthesis',{value:{getVoices:()=>V,addEventListener(){},speak(u){window.__sp.push([u.text,u.lang]);tm=setTimeout(()=>u.onend&&u.onend(),25*u.text.length)},cancel(){clearTimeout(tm)}}});
+window.SpeechSynthesisUtterance=function(t){this.text=t}})()"""
+        films=[p for p in glob.glob(ROOT+'/lernen/*/*/index.html') if not is_stub(p) and '"audio":"ton/' in open(p,encoding='utf-8').read()]
+        for p in random.sample(films,min(3,len(films))):
+            u='/'+os.path.relpath(p,ROOT)[:-10]
+            for mode in('voice','fallback'):
+                c2=await b.new_context(viewport={'width':390,'height':844});pg=await c2.new_page();errs=[];pg.on('pageerror',lambda e:errs.append(str(e)[:120]))
+                mp3=[];pg.on('request',lambda r:'/ton/' in r.url and mp3.append(1))
+                if mode=='voice':await pg.add_init_script(MOCK)
+                await pg.goto(U+u);await pg.wait_for_timeout(900)
+                st=pg.locator('.sks-start').first
+                if not await st.count():FAIL.append(f'film without start button on {u}');await c2.close();continue
+                await st.dispatch_event('click')
+                for k in range(240):
+                    await pg.wait_for_timeout(500)
+                    if await pg.locator('.sks.done').count() or (mode=='fallback' and k>=6):break
+                if mode=='voice':
+                    n=await pg.evaluate('window.__sp.length');dev=await pg.locator('.sks-dev').count()
+                    if not dev or n<3:FAIL.append(f'film on {u}: German device voice not used ({n} phrases)')
+                    if mp3:FAIL.append(f'film on {u}: recording downloaded although a German device voice exists')
+                    if not await pg.locator('.sks.done').count():FAIL.append(f'film on {u}: does not finish with device voice')
+                else:
+                    if not mp3:FAIL.append(f'film on {u}: no German device voice and the recording is not loaded')
+                if errs:FAIL.append(f'film JS error on {u}: {errs[0]}')
+                await c2.close()
         await b.close()
 asyncio.run(main())
 print(f'Stoffknacker browser gate: {len(pages)} pages at 390 px plus app, simulation, film and quiz flows')
