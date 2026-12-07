@@ -46,3 +46,4 @@
 Every defect found by an audit, a user or an external tool gets a regression check here, in the same release as the fix.
 - Answer keys: a true/false explanation may not start with a verdict that contradicts the key, and a choice explanation may not name a wrong option as «Richtig ist». Enforced by gate check 22.
 - Films: the German device voice is the default narration and the recorded soundtrack the fallback. The browser gate fails if a film does not speak with a mocked German voice, downloads the recording when a German voice exists, or stays silent without one.
+- Learner-facing text never shows internal review status, raw ids or English working notes, and never contains generated filler sentences; enforced by gate check 23 over packs, runtime, scripts and chapter pages.

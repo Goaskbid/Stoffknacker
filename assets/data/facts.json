@@ -1,6 +1,6 @@
 {
  "version": "1.0",
- "release": "r246",
+ "release": "r248",
  "updated": "2026-12-07",
  "methodology_version": "Prüfweg 2.0 (r243, 7.12.2026)",
  "claims": {
@@ -8,7 +8,7 @@
   "subjects": 32,
   "explainer_films": 930,
   "practice_films": 1272,
-  "exercises": 20379,
+  "exercises": 20199,
   "worked_examples": 1693,
   "flashcard_chapters": 638,
   "worksheet_chapters": 606,

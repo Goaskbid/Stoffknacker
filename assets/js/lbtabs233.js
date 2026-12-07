@@ -35,7 +35,7 @@ window.SK_AUDITED={"it-grammar-system": 1, "it-grammatica": 1, "it-lettura": 1, 
       a.innerHTML = '<a href="lernqualitaet/#pruefweg">✓ Prüfweg abgeschlossen</a><span> · Inhalt vollständig geprüft nach dem Stoffknacker-Prüfweg r234</span>'; book.insertBefore(a, toc); }
     var m5 = /#lesson\/([^?&#\/]+)/.exec(location.hash);
     if (m5 && (window.SK_AUDIT235 || {})[m5[1]]) { var o5 = book.querySelector('.sk-audit'); if (o5) o5.remove(); var a5 = document.createElement('p'); a5.className = 'sk-audit sk-audit235';
-      a5.innerHTML = '<a href="lernqualitaet/audit/' + m5[1] + '/">✓ Geprüft</a><span> · KI-Audit 30.11.2026 – <a href="lernqualitaet/audit/' + m5[1] + '/">was geprüft wurde</a></span>'; book.insertBefore(a5, toc); }
+      a5.innerHTML = '<a href="lernqualitaet/audit/' + m5[1] + '/">✓ Geprüft am 7.12.2026</a><span> · <a href="lernqualitaet/audit/' + m5[1] + '/">was geprüft wurde</a></span>'; book.insertBefore(a5, toc); }
     show(0);
   }
   function scan() { [].forEach.call(document.querySelectorAll('section.lb-buch'), enhance); }

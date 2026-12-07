@@ -1,7 +1,20 @@
 # Changelog
 
+## r248 – 2026-12-07
+- Complete mock exams in the official format: Cambridge B2 First (Reading and Use of English 52 items, Writing, Listening 30 items, Speaking), TOEFL iBT 2026 (all new task types), IELTS Academic (Listening 40, Reading 40, Writing Task 1 and 2, Speaking) and DELF B2 (current multiple-choice format, Production écrite, Production orale).
+- Timer per section, instant scoring with a rough band, listening read aloud by a device voice in the exam language (transcript as fallback), word counter for writing, timed speaking prompts, assessment criteria and model answers.
+- Every answer key verified automatically in a browser (100 % with the keyed answers) and checked by gate check 22.
+
+## r247 – 2026-12-07
+- Internal review notes removed from the learner interface (no «Fachabnahme offen», no pilot labels, no raw identifiers); the source panel shows the official sources and page references in German.
+- 93 curriculum requirement labels translated from English to German; English page notes in source references translated.
+- Generated filler removed from the app lessons: 614 template flashcards, 708 generic lesson blocks, 74 examples with tasks from other subjects, about 24 000 filler sentences in hints, explanations and lesson text.
+- 1 416 template exercises without subject content switched off; every chapter keeps at least 4 real exercises.
+- 30 section titles that were cut at «und» restored («Brutto- und Nettolohn», «Kartesische und Polarform»).
+- Release gate check 23 blocks internal notes, English labels and generated filler from coming back.
+
 ## r246 – 2026-12-07
-- Explainer films speak with the German voice built into the visitor's device (Siri voices on Apple, Microsoft voices on Windows, Google voices on Android and Chrome): native German, no English accent. Swiss German voices are preferred, then German; low-quality novelty voices are skipped. Each character pair gets a female and a male voice where the device has both.
+- Explainer films speak with the German voice built into the visitor's device (Siri voices on Apple, Microsoft voices on Windows, Google voices on Android and Chrome): native German, no English accent. Voices set to Swiss Standard German (de-CH) are preferred, then German (de-DE); low-quality novelty voices are skipped. Each character pair gets a female and a male voice where the device has both.
 - Foreign phrases in language films are spoken by a voice of that language.
 - The recorded soundtrack stays as fallback for devices without a German voice; it is no longer downloaded when a device voice is used.
 - Browser gate checks both paths on every release.

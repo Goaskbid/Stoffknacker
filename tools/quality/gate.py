@@ -287,9 +287,40 @@ try:
         chk_items(json.load(open(f)),'exam/'+os.path.basename(f))
     for f in glob.glob(ROOT+'/assets/js/mq238/*.json'):
         for k,v in json.load(open(f)).items():chk_items(v,'quiz/'+k)
+    for f in glob.glob(ROOT+'/sprachen/pruefungen/*/probepruefung/index.html'):
+        t=open(f,encoding='utf-8').read();m=re.search(r'<script type="application/json" id="sk-mock-data">(.*?)</script>',t,re.S)
+        if not m:fail('22_content_validity',f'{rel(f)}: mock exam without data');continue
+        d=json.loads(m.group(1).replace('<\\/','</'))
+        for s_ in d['sections']:
+            for p_ in s_['parts']:
+                k=p_.get('kind')
+                for it in p_.get('items',[]):
+                    if k=='mc' and not (isinstance(it.get('a'),int) and 0<=it['a']<len(it.get('o',[]))):fail('22_content_validity',f'{rel(f)}: invalid choice item')
+                    if k=='pick' and not (isinstance(it.get('a'),int) and 0<=it['a']<len(p_.get('options',[]))):fail('22_content_validity',f'{rel(f)}: invalid matching item')
+                    if k in('gap','word','transform','letters') and not it.get('acc'):fail('22_content_validity',f'{rel(f)}: gap without answer')
+                    if k=='order' and sorted(' '.join(it['w']).lower().split())!=sorted(it['ans'].lower().split()):fail('22_content_validity',f'{rel(f)}: sentence task with wrong word set')
 except Exception as e:fail('22_content_validity',repr(e))
 
-NAMES=['01_build','02_url_patterns','03_status','04_internal_links','05_canonical','06_robots_lang','07_sitemap','08_metadata','09_h1_main','10_server_rendered','11_structured_data','12_public_counts','13_template_vars','14_placeholders','15_dev_exposure','16_duplicate_urls','17_assets','18_mobile','19_app','20_performance','21_ai_disclosure','22_content_validity']
+# 23 no internal notes and no generated filler in what learners see
+BANNED_UI=['" Denke dabei an «"+','" Hier wird das am Inhalt von «"+','Fachabnahme offen','fachliche Abnahme offen','keine unabhängige Fachfreigabe','(Pilot)','KI-Audit 30.11.2026','<b>Inhaltsstatus</b>','<b>Geltung</b>','Was dieser Nachweis bedeutet','Lehrbuchkapitel wird geteilt','fehlt der Grund, nicht die Vokabel']
+FILLER=[r'In dieser Einheit bezeichnet «',r'Denke dabei an «[^»]*»\.',r'Hier wird das am Inhalt von «',r'Denk an: Auftrag, Methode, Anwendung, Kontrolle',r'Prüfe jede Antwort an Begriff und Voraussetzung',r'Trainiere deshalb nicht nur Resultate',r'Mit dem Begriff kannst du',r'So wird es in Schule und Prüfung bearbeitet',r'Die Einheit beginnt mit einem klaren Fachmodell',r'Eine gute Lösung nennt Ausgangslage, Vorgehen, Ergebnis und Kontrolle',r'Beispiel zu «[^»]*»: ']
+try:
+    for f in glob.glob(ROOT+'/assets/runtime/*.js')+glob.glob(ROOT+'/assets/js/*.js'):
+        t=open(f,encoding='utf-8').read()
+        for b in BANNED_UI:
+            if b in t:fail('23_no_internal_notes',f'{rel(f)}: shows «{b}»')
+        for m in re.finditer(r'item:"([a-z][a-z ,/-]* (?:and|of) [a-z ,/-]+)"',t):fail('23_no_internal_notes',f'{rel(f)}: English requirement label «{m.group(1)}»')
+        for m in re.finditer(r'"(?:[^"]*\b(?:subject frameworks|exam split|field goals|basis and document role|\\(nicht gelesen\\)|Wortlaut nicht abrufbar|per WebFetch)\b[^"]*)"',t):fail('23_no_internal_notes',f'{rel(f)}: internal or English page reference {m.group(0)[:60]}')
+    for f in glob.glob(ROOT+'/assets/content/*.json')+glob.glob(ROOT+'/assets/js/*.js')+glob.glob(ROOT+'/assets/runtime/*.js')+[p for p in pages if '/lernen/' in p]:
+        t=open(f,encoding='utf-8').read()
+        t=re.sub(r'/(?:[^/\n\\]|\\.){20,}/[gimsuy]*','',t) if f.endswith('.js') else t
+        for r in FILLER:
+            k=len(re.findall(r,t))
+            if k:fail('23_no_internal_notes',f'{rel(f)}: {k}× generated filler «{r[:50]}»')
+        for m in re.finditer(r'"(?:[^"]*\b(?:subject frameworks|exam split|field goals|basis and document role|\\(nicht gelesen\\)|Wortlaut nicht abrufbar|per WebFetch)\b[^"]*)"',t):fail('23_no_internal_notes',f'{rel(f)}: internal or English page reference {m.group(0)[:60]}')
+except Exception as e:fail('23_no_internal_notes',repr(e))
+
+NAMES=['01_build','02_url_patterns','03_status','04_internal_links','05_canonical','06_robots_lang','07_sitemap','08_metadata','09_h1_main','10_server_rendered','11_structured_data','12_public_counts','13_template_vars','14_placeholders','15_dev_exposure','16_duplicate_urls','17_assets','18_mobile','19_app','20_performance','21_ai_disclosure','22_content_validity','23_no_internal_notes']
 ok=True
 print(f'Stoffknacker gate: {len(pages)} pages ({len(INDEXABLE)} indexable, {len(NOIDX)} noindex, {len(STUBS)} redirects), {len(SMURLS)} sitemap URLs')
 for n in NAMES:

@@ -90,6 +90,24 @@ async def main():
             if not await pg.locator('.skf .skf-mount').count():FAIL.append(f'no film mount on {u}')
             if errs:FAIL.append(f'JS error on {u}: {errs[0]}')
             await pg.close()
+        # app lessons render real text (no letter-split text, no undefined, no internal notes)
+        import json as _j
+        cids=[]
+        for f in glob.glob(ROOT+'/assets/content/*.json'):
+            if f.endswith('manifest.json'):continue
+            try:d=_j.load(open(f,encoding='utf-8'))
+            except Exception:continue
+            if isinstance(d,dict):cids+=[c.get('id') for c in d.get('chapters',[]) if c.get('id')]
+        for cid in random.sample(cids,min(8,len(cids))):
+            pg=await ctx.new_page();errs=[];pg.on('pageerror',lambda e:errs.append(str(e)[:120]))
+            await pg.goto(U+'/index.html#lesson/'+cid);await pg.wait_for_timeout(3500)
+            txt=await pg.evaluate("(document.querySelector('#v-read')||{}).innerText||''")
+            if len(txt)<300:FAIL.append(f'app lesson {cid}: almost empty')
+            if re.search(r'(?:\b\w ){8,}',txt):FAIL.append(f'app lesson {cid}: text split into single letters')
+            for bad in ('undefined','[object Object]','Fachabnahme','Abnahme offen','PROVISIONAL_'):
+                if bad in txt:FAIL.append(f'app lesson {cid}: shows «{bad}»')
+            if errs:FAIL.append(f'app lesson {cid} JS error: {errs[0]}')
+            await pg.close()
         # explainer film: German device voice speaks every cue; without a German voice the recording plays
         MOCK="""(()=>{const V=[{name:'Anna',lang:'de-DE',localService:true},{name:'Markus',lang:'de-DE',localService:true},{name:'Alice',lang:'it-IT',localService:true}];window.__sp=[];let tm=0;
 Object.defineProperty(window,'speechSynthesis',{value:{getVoices:()=>V,addEventListener(){},speak(u){window.__sp.push([u.text,u.lang]);tm=setTimeout(()=>u.onend&&u.onend(),25*u.text.length)},cancel(){clearTimeout(tm)}}});
