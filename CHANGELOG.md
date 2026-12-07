@@ -1,5 +1,10 @@
 # Changelog
 
+## r245 – 2026-12-07
+- Deep answer-key audit of 35 886 exercises, quiz, film and exam items: explanations checked against keys, 27 core facts (Swiss politics, law, physics, history) cross-checked across all pages and data, a stratified sample re-solved by hand.
+- 77 one-word or vague explanations rewritten into full explanations; one garbled sentence repaired.
+- Release gate check 22 now also blocks explanations that contradict the answer key.
+
 ## r244 – 2026-12-07
 - One source of truth for every public count (`assets/data/facts.json`), measured from the data at build time; stale feature counts corrected.
 - Teacher characters labelled as drawn AI characters with AI voices on the home page, film captions, film overview, app profiles and press texts.

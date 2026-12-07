@@ -265,6 +265,17 @@ def chk_items(items,where):
         if t in('numeric','num') and not isinstance(a,(int,float)):fail('22_content_validity',f'{where}: numeric item without number «{str(q.get("p") or q.get("prompt"))[:60]}»')
         if t not in('order','match') and not str(e or '').strip() and not q.get('modelAnswer'):fail('22_content_validity',f'{where}: item without explanation «{str(q.get("p") or q.get("prompt"))[:60]}»')
         if not str(q.get('p') or q.get('prompt') or q.get('statement') or q.get('template') or '').strip():fail('22_content_validity',f'{where}: item without question')
+        # answer-key consistency: the explanation must not contradict the key
+        es=re.sub(r'\s+',' ',str(e or '')).strip()
+        if t in('tf','truefalse'):
+            key=a if isinstance(a,bool) else ({0:True,1:False}.get(a) if isinstance(a,int) else {'true':True,'false':False,'richtig':True,'falsch':False}.get(str(a).lower()))
+            m=re.match(r'(Richtig|Falsch|Stimmt nicht|Stimmt|Trifft nicht zu|Trifft zu)\b[.!:,]',es)
+            if key is not None and m and (m.group(1) in('Richtig','Stimmt','Trifft zu'))!=key:fail('22_content_validity',f'{where}: true/false explanation contradicts key «{str(q.get("p") or q.get("prompt"))[:60]}»')
+        if t=='mc' and isinstance(a,int) and o and 0<=a<len(o):
+            for m in re.finditer(r'Richtig ist:? «([^»]+)»',es):
+                said=m.group(1).strip().rstrip('.').lower();keyed=str(o[a]).strip().rstrip('.').lower()
+                others=[str(x).strip().rstrip('.').lower() for i,x in enumerate(o) if i!=a]
+                if said!=keyed and said in others:fail('22_content_validity',f'{where}: explanation names a wrong option as correct «{str(q.get("p") or q.get("prompt"))[:60]}»')
 try:
     for f in glob.glob(ROOT+'/assets/content/*.json'):
         if f.endswith('manifest.json'):continue
