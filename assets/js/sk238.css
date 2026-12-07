@@ -1,0 +1,51 @@
+/* Stoffknacker r238 · Lernposter + Mini-Quiz */
+.sk238-poster{--pp:#27348f;margin:.6em 0 1.2em;padding:0;border-radius:20px;overflow:hidden;background:#fff;border:2px solid color-mix(in srgb,var(--pp) 30%,#fff);box-shadow:0 8px 24px rgba(20,32,74,.08);display:grid;gap:0;max-width:100%}
+.sk238-poster *{box-sizing:border-box}
+.sk238-poster .pp-head{display:flex;gap:12px;align-items:center;padding:14px 16px;background:linear-gradient(135deg,var(--pp),color-mix(in srgb,var(--pp) 70%,#14204a));color:#fff}
+.sk238-poster .pp-ic{flex:none;display:inline-flex;align-items:center;justify-content:center;width:46px;height:46px;border-radius:14px;background:rgba(255,255,255,.18);color:#fff}
+.sk238-poster .pp-ic svg{width:28px;height:28px}
+.sk238-poster .pp-k{margin:0;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;opacity:.85}
+.sk238-poster .pp-t{margin:0;font-weight:800;font-size:1.12rem;line-height:1.25}
+.sk238-poster .pp-lab{display:inline-block;font-size:.75rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--pp);margin-bottom:6px}
+.sk238-poster p{margin:0}
+.sk238-poster .pp-core{margin:14px 16px 4px;padding:14px 16px;border-radius:16px;background:color-mix(in srgb,var(--pp) 9%,#fff);border-left:6px solid var(--pp);font-size:1.06rem;font-weight:650;line-height:1.45}
+.sk238-poster .pp-flow,.sk238-poster .pp-memo,.sk238-poster .pp-keys{margin:10px 16px 4px}
+.sk238-poster .pp-flow ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px;counter-reset:pf}
+.sk238-poster .pp-flow li{counter-increment:pf;position:relative;flex:1 1 120px;min-width:0;background:var(--pp);color:#fff;border-radius:12px;padding:10px 10px 10px 36px;font-weight:700;font-size:.95rem;line-height:1.25}
+.sk238-poster .pp-flow li::before{content:counter(pf);position:absolute;left:9px;top:50%;transform:translateY(-50%);width:20px;height:20px;border-radius:50%;background:#fff;color:var(--pp);font-size:.8rem;display:flex;align-items:center;justify-content:center;font-weight:800}
+.sk238-poster .pp-memo p{background:#fff8e1;border:1px dashed #e0a91b;border-radius:12px;padding:10px 12px;font-weight:600}
+.sk238-poster .pp-keys ol{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px;counter-reset:pk}
+.sk238-poster .pp-keys li{counter-increment:pk;background:#f6f8fd;border:1px solid #e3e8f4;border-radius:12px;padding:10px 12px 10px 40px;position:relative;font-size:.94rem;line-height:1.4}
+.sk238-poster .pp-keys li::before{content:counter(pk);position:absolute;left:10px;top:10px;width:22px;height:22px;border-radius:7px;background:color-mix(in srgb,var(--pp) 16%,#fff);color:var(--pp);font-weight:800;font-size:.8rem;display:flex;align-items:center;justify-content:center}
+.sk238-poster .pp-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:8px;margin:10px 16px 6px}
+.sk238-poster .pp-warn{background:#fff1f1;border:1px solid #f3c2c2;border-radius:12px;padding:10px 12px;font-size:.94rem}
+.sk238-poster .pp-warn .pp-lab{color:#b42318}
+.sk238-poster .pp-goal{background:#eefaf2;border:1px solid #bfe5cc;border-radius:12px;padding:10px 12px;font-size:.94rem}
+.sk238-poster .pp-goal .pp-lab{color:#17663a}
+.sk238-poster .pp-goal ul{margin:0;padding-left:1.1em}
+.sk238-poster figcaption{padding:8px 16px 12px;font-size:.8rem;color:#5a6488}
+.sk238-mq-s .mq-lead{margin-top:0}
+.sk238-mq{background:#fff;border:2px solid #e3e8f4;border-radius:18px;padding:14px 16px;box-shadow:0 6px 18px rgba(20,32,74,.06);transition:box-shadow .3s}
+.sk238-mq.mq-win{box-shadow:0 0 0 4px #f6c445,0 6px 18px rgba(20,32,74,.1)}
+.sk238-mq .mq-top{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;font-size:.88rem;color:#4a5578}
+.sk238-mq .mq-dots{display:flex;gap:5px}.sk238-mq .mq-dots i{width:10px;height:10px;border-radius:50%;background:#e3e8f4}
+.sk238-mq .mq-dots i.d{background:#22a35a}.sk238-mq .mq-dots i.c{background:#27348f}
+.sk238-mq .mq-q{font-weight:650;font-size:1.04rem;line-height:1.5;margin-bottom:10px;overflow-wrap:anywhere}
+.sk238-mq .mq-o{display:grid;gap:8px}
+.sk238-mq .mq-o button{font:inherit;text-align:left;padding:11px 14px;border-radius:12px;border:2px solid #dfe5f3;background:#fbfcff;cursor:pointer;min-height:44px;color:#14204a;overflow-wrap:anywhere}
+.sk238-mq .mq-o button:hover:not(:disabled){border-color:#9fb0e8}
+.sk238-mq .mq-o button.ok{border-color:#22a35a;background:#e9f8ef}
+.sk238-mq .mq-o button.no{border-color:#e05252;background:#fdeeee}
+.sk238-mq .mq-o button:disabled{cursor:default;opacity:1}
+.sk238-mq .mq-fb p{margin:10px 0;padding:10px 12px;border-radius:12px;line-height:1.45}
+.sk238-mq .mq-fb p.ok{background:#e9f8ef}.sk238-mq .mq-fb p.no{background:#fff4e5}
+.sk238-mq .mq-next,.sk238-mq .mq-again{font:inherit;font-weight:700;border:0;border-radius:12px;background:#27348f;color:#fff;padding:10px 16px;min-height:44px;cursor:pointer}
+.sk238-mq button:focus-visible{outline:3px solid #f6c445;outline-offset:2px}
+.sk238-mq .mq-score{font-size:1.1rem;font-weight:700;margin:0 0 6px}.sk238-mq .mq-score span{font-size:2rem;color:#27348f}
+@media print{.sk238-poster{box-shadow:none;break-inside:avoid}}
+@media (prefers-reduced-motion:reduce){.sk238-mq{transition:none}}
+.sk238-poster .pp-flow li span{display:inline-block}.sk238-poster .pp-flow li span::first-letter{text-transform:uppercase}
+.sk238-poster .pp-words{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))!important}
+.sk238-poster .pp-words li{padding-left:40px}
+.sk238-poster .pp-words b{color:var(--pp);font-size:1.02rem}
+.sk238-poster .pp-core p+p.pp-tr{margin-bottom:6px;font-weight:500;color:#4a5578;font-size:.95rem}

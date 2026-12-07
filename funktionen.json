@@ -23,8 +23,8 @@
    "was": "Abschlüsse und Prüfungswege"
   },
   {
-   "wert": "330",
-   "was": "Kapitel mit Inhalts-Audit"
+   "wert": "13 270",
+   "was": "Abschnitte im Inhalts-Check bestanden"
   }
  ],
  "kategorien": [
@@ -86,6 +86,24 @@
    "link": "/lernen/"
   },
   {
+   "name": "Karteikarten in jedem Kapitel",
+   "kategorie": "Lernen",
+   "status": "verfügbar",
+   "beschreibung": "Begriffe, Kernsätze, typische Fehler und Formeln als Karten zum Umdrehen, direkt aus dem Kapitel.",
+   "umfang": "638 Kapitel",
+   "datum": "2026-12-07",
+   "link": "/lernen/"
+  },
+  {
+   "name": "Arbeitsblatt zum Ausdrucken mit Lösungen",
+   "kategorie": "Lernen",
+   "status": "verfügbar",
+   "beschreibung": "Ein Klick erstellt ein Arbeitsblatt mit Aufgaben und einem separaten Lösungsblatt, ideal für Papier und Stift.",
+   "umfang": "606 Kapitel",
+   "datum": "2026-12-07",
+   "link": "/lernen/"
+  },
+  {
    "name": "Erklärfilme mit zwei Lehrpersonen",
    "kategorie": "Erklärfilme",
    "status": "verfügbar",
@@ -130,9 +148,28 @@
   {
    "name": "Zeitgesteuerte Prüfungssimulation",
    "kategorie": "Prüfungen",
-   "status": "geplant",
-   "beschreibung": "Ganze Prüfung unter Zeitdruck, ohne Zwischenlösungen, mit Note und Hinweis auf die schwächsten Kapitel.",
-   "datum": "2026-12-05"
+   "status": "verfügbar",
+   "beschreibung": "Schreib eine Passerelle-Prüfung mit offizieller Dauer, laufender Uhr und ohne Hilfen. Nach der Abgabe siehst du Übungsnote, Lösungen und die Kapitel, in denen du Punkte holen kannst.",
+   "datum": "2026-12-07",
+   "link": "/pruefungssimulation/"
+  },
+  {
+   "name": "Welche Kapitel für welchen Abschluss",
+   "kategorie": "Prüfungen",
+   "status": "verfügbar",
+   "beschreibung": "Jedes Kapitel zeigt, für welche Abschlüsse es zählt, mit Link zur Rechtsgrundlage. Umgekehrt listet jede Abschlussseite ihre Module nach den Schweizer Richtlinien.",
+   "umfang": "640 Kapitel, 6 Abschlüsse",
+   "datum": "2026-12-07",
+   "link": "/abschluesse/"
+  },
+  {
+   "name": "Sprachprüfungen Cambridge, TOEFL, DELF, DELE und CILS",
+   "kategorie": "Prüfungen",
+   "status": "verfügbar",
+   "beschreibung": "Format, Bestehensregel und Übungen für neun internationale Sprachprüfungen, mit Bereitschafts-Check aus Wortschatztest und Einstufung.",
+   "umfang": "9 Prüfungen",
+   "datum": "2026-12-07",
+   "link": "/sprachen/pruefungen/"
   },
   {
    "name": "Fällige Wiederholungen",
@@ -166,6 +203,14 @@
    "datum": "2026-11-24"
   },
   {
+   "name": "Lernstand pro Kapitel",
+   "kategorie": "Wiederholen und planen",
+   "status": "verfügbar",
+   "beschreibung": "Jedes Kapitel zeigt, ob es neu, angefangen, vertraut oder sicher ist. Die Fachübersichten zeigen das für alle Kapitel auf einen Blick.",
+   "datum": "2026-12-07",
+   "link": "/lernen/"
+  },
+  {
    "name": "Schule fürs Leben",
    "kategorie": "Alltag und Sprachen",
    "status": "verfügbar",
@@ -184,12 +229,30 @@
    "link": "/sprachtrainer/"
   },
   {
+   "name": "Vokabeltrainer mit Stufen von A1 bis C1",
+   "kategorie": "Alltag und Sprachen",
+   "status": "verfügbar",
+   "beschreibung": "Karteikarten, Auswahl, Schreiben und Hören mit Wiederholung im richtigen Abstand. Die Wörter sind nach Häufigkeit in Stufen geordnet.",
+   "umfang": "Englisch 3 267, Französisch 2 423, Italienisch 2 457, Spanisch 2 542 Wörter",
+   "datum": "2026-12-07",
+   "link": "/sprachen/en/wortschatz/"
+  },
+  {
+   "name": "Wortschatztest und Einstufung",
+   "kategorie": "Alltag und Sprachen",
+   "status": "verfügbar",
+   "beschreibung": "Ein Wortschatztest mit 40 Wörtern schätzt deinen Wortschatz, eine Einstufung mit 24 Fragen zeigt dein Niveau von A2 bis C1.",
+   "umfang": "4 Sprachen",
+   "datum": "2026-12-07",
+   "link": "/sprachen/en/wortschatz/"
+  },
+  {
    "name": "Inhalts-Audit mit Bericht pro Kapitel",
    "kategorie": "Qualität und Vertrauen",
    "status": "verfügbar",
-   "beschreibung": "Jedes geprüfte Kapitel trägt «✓ Geprüft» und verlinkt auf einen Bericht: was geprüft, korrigiert und entfernt wurde, mit Begründung.",
-   "umfang": "330 Kapitel",
-   "datum": "2026-11-30",
+   "beschreibung": "Jeder Abschnitt jedes Kapitels wird vor jeder Veröffentlichung auf sechs Regeln geprüft: genug Inhalt, kurze Sätze, eigener Text, keine Systemsprache, gute Darstellung, vollständige Beispiele.",
+   "umfang": "13 270 Abschnitte, alle bestanden",
+   "datum": "2026-12-07",
    "link": "/lernqualitaet/audit/"
   },
   {
@@ -250,6 +313,10 @@
   {
    "datum": "2026-12-05",
    "text": "Suche über alle Inhalte, Funktionsübersicht, fremdsprachige Filmbeispiele in richtiger Aussprache und grössere Lehrpersonen-Porträts in den Filmen."
+  },
+  {
+   "datum": "2026-12-07",
+   "text": "Jeder Abschnitt geprüft, Kapitel den Abschlüssen zugeordnet, Vokabeltrainer mit Stufen, neun Sprachprüfungen, Karteikarten, Arbeitsblätter und Lernstand pro Kapitel."
   }
  ]
 }
