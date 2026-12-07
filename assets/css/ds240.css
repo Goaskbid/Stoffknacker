@@ -87,3 +87,6 @@ html:root body footer .sk232-more button{font-size:13px!important;background:#ff
 html:root body footer .sk232-more button.sk-privacy-footer{line-height:1.2!important;min-height:0!important;height:auto!important;padding:5px 12px!important}
 html:root body footer#mn-footer a{text-decoration:none!important}
 html:root body footer#mn-footer a:hover{text-decoration:underline!important}
+html:root p.sk-audit.sk243-audit{display:block;margin:1.4em 0 .6em;padding:0;background:none;border:0;font-size:.9rem;line-height:1.5;color:#475569;font-weight:400}
+html:root p.sk243-audit time{all:unset}
+html:root p.sk243-audit a{display:inline;padding:0;background:none;border:0;border-radius:0;color:#3341d6;font-weight:500;text-decoration:underline;text-decoration-color:#b6bfcc;text-underline-offset:2px}

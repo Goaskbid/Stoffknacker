@@ -9,7 +9,7 @@ function describe(t){var el=t&&t.closest?(t.closest('button,a,[role=button],summ
  return {id:n&&n.id?n.id:'',p:p,t:norm(el.textContent||el.getAttribute('aria-label')||''),g:el.tagName,a:el.getAttribute('aria-label')||''};}
 function fail(){S.busy=0;E.classList.remove('sk-booting','sk-now');}
 function go(rec){if(S.busy)return;S.busy=1;W.__skReplay=rec||null;E.classList.add('sk-booting');
- var x=new XMLHttpRequest();x.open('GET','assets/runtime/app-shell.html?v=82fa302590b7',true);
+ var x=new XMLHttpRequest();x.open('GET','assets/runtime/app-shell.html?v=06e87d66bf20',true);
  x.onload=function(){if(x.status!==200)return fail();var t=x.responseText;function w(){setTimeout(function(){try{delete W.SKPrivacy;}catch(e){W.SKPrivacy=undefined;}D.open();D.write(t);D.close();},0);}if(D.readyState==='complete')w();else W.addEventListener('load',w);};
  x.onerror=fail;x.send();}
 S.go=go;
@@ -26,7 +26,7 @@ D.addEventListener('keydown',function(e){if(S.busy||e.defaultPrevented)return;va
  var a=t.closest?t.closest('a[href]'):null;if(a&&!app(a))return;
  if(/^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName)||k==='Enter'||k===' '){e.preventDefault();go(describe(t));}},true);
 D.addEventListener('focusin',function(e){var t=e.target;if(!S.busy&&t&&/^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName))go(describe(t));},true);
-function warm(){try{var l=D.createElement('link');l.rel='prefetch';l.href='assets/runtime/app-shell.html?v=82fa302590b7';D.head.appendChild(l);}catch(e){}}
+function warm(){try{var l=D.createElement('link');l.rel='prefetch';l.href='assets/runtime/app-shell.html?v=06e87d66bf20';D.head.appendChild(l);}catch(e){}}
 if(D.readyState==='complete')setTimeout(warm,1500);else W.addEventListener('load',function(){setTimeout(warm,1500);});
 })();</script><style id="sk-static-css">.sk-now body{visibility:hidden}.sk-booting,.sk-booting *{cursor:progress!important}@media (max-width:579px){html body [data-sksw="1"]{font-size:12px !important}html body [data-sksw="2"]{font-size:12px !important}html body [data-sksw="3"]{font-size:12px !important}html body [data-sksw="4"]{font-size:12px !important}html body [data-sksw="5"]{font-size:12px !important}html body [data-sksw="6"]{font-size:12px !important}html body [data-sksw="7"]{font-size:12px !important}}@media (min-width:580px) and (max-width:1023px){html body [data-sksw="1"]{font-size:22px !important}}@media (min-width:1024px){html body [data-sksw="1"]{font-size:22px !important}}</style>
 <!-- R105: URL des KI-Proxys eintragen (proxy/ki-tutor-worker.js); kein Schluessel im HTML -->
