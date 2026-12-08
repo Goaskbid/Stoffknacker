@@ -1,5 +1,10 @@
 # Changelog
 
+## r250 – 2026-12-08
+- Mock exams redesigned as a guided journey: start screen with exam stats, exam or practice mode, section cards with status and the recommended next part; page-by-page work with sticky bar (section, page, timer with pause, progress), page dots, side-by-side text and questions on wide screens, compact gap items, listening player with play counter, writing editor with word meter and criteria self-check, speaking prompts with countdown rings and optional local recording.
+- Results per part with score ring, coloured part bars, the part with most points to gain, full review with explanations, next steps; overall evaluation; progress saved on the device.
+- Exam pages get a mock exam card with direct links to each part; the exam overview gets a card grid of all ten mock exams.
+
 ## r249 – 2026-12-07
 - Complete mock exams for the remaining six language diplomas on the site: Cambridge B1 Preliminary (Reading 32, Listening 25, Writing, Speaking), DELF B1, DELE B1 (Lectura 30, Auditiva 30), DELE B2 (Lectura 36, Auditiva 30), CILS UNO-B1 and CILS DUE-B2 (all five parts). All ten language diplomas now have a full mock exam.
 - New page /einbinden/: ready-to-copy text link, search box and lists of subjects, qualifications, language exams and features for schools, authorities, careers advice, firms, media and agencies. Plain HTML links, no scripts, no cookies. Linked from the footer, the press, teacher and features pages.
