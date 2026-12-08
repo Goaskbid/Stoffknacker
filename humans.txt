@@ -7,3 +7,5 @@ Kontakt: torsten.sauter@icloud.com
 Sprache: Deutsch (Schweiz)
 Technik: statische Seiten, Vanilla JavaScript, Service Worker; ohne Konto, ohne Tracking, ohne Werbung
 Weitere Projekte: https://tixterex.com/, https://nestlyzer.com/, https://curvescout.com/, https://dipmapper.com/
+
+© 2026 Stoffknacker. Alle Rechte vorbehalten.

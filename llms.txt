@@ -27,3 +27,5 @@
 - Zitieren und Verlinken ist willkommen. Texte, Aufgaben und Filme sind urheberrechtlich geschützt; Text- und Data-Mining und KI-Training sind nicht erlaubt (https://stoffknacker.com/nutzungsbedingungen/#urheberrecht).
 - Ausführlicher: https://stoffknacker.com/llms-full.txt
 - Die Lehrfiguren in den Erklärfilmen (Lena, Sophie, Alex, Marco, Maya, Dr. Kofi, Frau Keller) sind gezeichnete KI-Lehrfiguren mit KI-Stimmen, keine echten Lehrpersonen.
+
+© 2026 Stoffknacker. Alle Rechte vorbehalten. Kein Text- und Data-Mining und kein KI-Training: https://stoffknacker.com/nutzungsbedingungen/#urheberrecht

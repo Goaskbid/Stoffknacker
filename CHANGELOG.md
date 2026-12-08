@@ -1,5 +1,9 @@
 # Changelog
 
+## r249 – 2026-12-07
+- Complete mock exams for the remaining six language diplomas on the site: Cambridge B1 Preliminary (Reading 32, Listening 25, Writing, Speaking), DELF B1, DELE B1 (Lectura 30, Auditiva 30), DELE B2 (Lectura 36, Auditiva 30), CILS UNO-B1 and CILS DUE-B2 (all five parts). All ten language diplomas now have a full mock exam.
+- New page /einbinden/: ready-to-copy text link, search box and lists of subjects, qualifications, language exams and features for schools, authorities, careers advice, firms, media and agencies. Plain HTML links, no scripts, no cookies. Linked from the footer, the press, teacher and features pages.
+
 ## r248 – 2026-12-07
 - Complete mock exams in the official format: Cambridge B2 First (Reading and Use of English 52 items, Writing, Listening 30 items, Speaking), TOEFL iBT 2026 (all new task types), IELTS Academic (Listening 40, Reading 40, Writing Task 1 and 2, Speaking) and DELF B2 (current multiple-choice format, Production écrite, Production orale).
 - Timer per section, instant scoring with a rough band, listening read aloud by a device voice in the exam language (transcript as fallback), word counter for writing, timed speaking prompts, assessment criteria and model answers.
