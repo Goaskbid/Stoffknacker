@@ -96,3 +96,7 @@ html body[data-ds] main .st-hero h1{color:#fff!important;-webkit-text-fill-color
 .s253{margin:1.4rem 0 0}.s253 h2{font-size:1.15rem!important;margin:0 0 .6rem!important}.s253 .c{display:flex;flex-wrap:wrap;gap:.45rem;margin:0 0 1.2rem}
 .s253 button,.s253 a.t{font:inherit;font-weight:700;min-height:44px;padding:.3rem .95rem;border-radius:999px;border:1.5px solid var(--k-ink);background:#fff;color:var(--k-ink)!important;cursor:pointer;text-decoration:none!important;display:inline-flex;align-items:center}
 .s253 a.t{background:var(--k-lime2)}
+html body[data-ds] footer.kf .kf-legal a{color:#e8eaf4!important;text-decoration:none}
+html body[data-ds] footer.kf .kf-legal a:hover{color:#b8ff4a!important}
+html body[data-ds] main p>a.cta+a.cta{background:#fff!important;color:var(--k-ink)!important;box-shadow:none!important;margin-left:.4rem}
+html body[data-ds] main p>a.cta+a.cta:hover{background:var(--k-lilac2)!important;transform:none}

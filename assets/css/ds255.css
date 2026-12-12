@@ -1,0 +1,62 @@
+/* r255 – livelier look + teachers on every page (sits on top of ds253.css) */
+body[data-ds]{background:radial-gradient(900px 420px at 0% -80px,#ece7ff 0,rgba(236,231,255,0) 70%),radial-gradient(800px 380px at 100% 0,#dcfbe8 0,rgba(220,251,232,0) 65%),#fbfaff;background-repeat:no-repeat;background-color:#fbfaff}
+body[data-ds] main h1{font-size:clamp(34px,6.2vw,58px);line-height:1.04;letter-spacing:-.035em}
+body[data-ds] main h2{letter-spacing:-.02em}
+body[data-ds] main p.lead{font-size:clamp(17px,2.1vw,20px);line-height:1.55;color:#2b2f45;max-width:68ch}
+@media(min-width:1000px){body[data-ds] main#sk231-main:not(.skc){max-width:1040px}}
+
+/* teacher accents */
+.skt-lena{--ta:#7c5cff;--tb:#efeaff}.skt-sophie{--ta:#0ea5a4;--tb:#dcf7f4}.skt-alex{--ta:#2f9e44;--tb:#e3f7e7}
+.skt-marco{--ta:#e8590c;--tb:#ffeedd}.skt-maya{--ta:#d6336c;--tb:#ffe5ef}.skt-dr-kofi{--ta:#1c7ed6;--tb:#e2efff}.skt-frau-keller{--ta:#b7791f;--tb:#fff4da}
+
+/* teacher card under the intro */
+.skt-hero{display:flex;gap:20px;align-items:center;margin:22px 0 26px;padding:18px 22px 18px 18px;border-radius:26px;background:linear-gradient(135deg,var(--tb) 0,#fff 75%);border:2px solid var(--ta);box-shadow:0 10px 30px -14px var(--ta);max-width:760px;box-sizing:border-box}
+.skt-hf{flex:none;width:128px;height:128px;border-radius:50%;background:#fff;border:4px solid var(--ta);object-fit:cover;object-position:50% 12%;box-shadow:0 8px 20px -10px rgba(0,0,0,.35)}
+.skt-hb{min-width:0;flex:1}
+.skt-who{margin:0 0 6px;display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline}
+.skt-who b{font:800 20px/1.1 "Bricolage Grotesque","Public Sans",system-ui,sans-serif;color:#141833}
+.skt-who span{font-size:13px;font-weight:700;color:var(--ta);text-transform:uppercase;letter-spacing:.04em}
+.skt-say{position:relative;margin:0;font-size:17px;line-height:1.5;color:#1f2338;background:#fff;border-radius:18px;padding:12px 16px;box-shadow:0 2px 0 rgba(20,24,51,.06)}
+.skt-say:before{content:"";position:absolute;left:-9px;top:18px;border:9px solid transparent;border-left:0;border-right-color:#fff}
+.skt-acts{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0 0}
+.skt-b{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 18px;border-radius:999px;font-weight:800;font-size:15px;text-decoration:none!important;transition:transform .15s}
+.skt-b:hover{transform:translateY(-2px)}
+.skt-b1{background:var(--ta);color:#fff!important}
+.skt-b2{background:#141833;color:#fff!important;box-shadow:inset 0 -3px 0 #b8ff4a}
+@media(max-width:560px){.skt-hero{display:grid;grid-template-columns:76px minmax(0,1fr);gap:10px 14px;align-items:center;padding:14px}.skt-hb{display:contents}.skt-hf{width:76px;height:76px;border-width:3px}.skt-who{margin:0;flex-direction:column;gap:2px}.skt-who b{font-size:19px}.skt-who span{font-size:11.5px}.skt-say,.skt-acts{grid-column:1/-1}.skt-acts{margin:0}.skt-say{font-size:16px}.skt-say:before{left:30px;top:-9px;border:9px solid transparent;border-top:0;border-bottom-color:#fff}.skt-b{flex:1 1 130px;justify-content:center}.skt-pf{width:56px;height:56px}body[data-ds] section.skf .skf-mount{max-width:270px}}
+
+/* teacher tip in the page */
+.skt-tip{display:flex;gap:14px;align-items:center;margin:30px 0 18px;padding:12px 16px 12px 12px;border-radius:20px;background:var(--tb);border-left:6px solid var(--ta);max-width:760px;box-sizing:border-box}
+.skt-pf{flex:none;width:72px;height:72px;border-radius:50%;background:#fff;border:3px solid var(--ta);object-fit:cover;object-position:50% 12%}
+.skt-tip p{margin:0;font-size:16px;line-height:1.5;color:#1f2338;min-width:0}
+.skt-tip b{color:var(--ta)}
+
+/* team row before the footer */
+.skt-team{margin:56px auto 0;padding:26px 16px 18px;max-width:1040px;text-align:center;box-sizing:border-box}
+.skt-team-h{margin:0 0 14px;font:800 22px/1.2 "Bricolage Grotesque","Public Sans",system-ui,sans-serif;color:#141833}
+.skt-team ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:14px 18px}
+.skt-team li{margin:0;padding:0}
+.skt-team a{display:flex;flex-direction:column;align-items:center;gap:6px;text-decoration:none!important;color:#141833;font-weight:700;font-size:14px}
+.skt-tf{width:72px;height:72px;border-radius:50%;object-fit:cover;object-position:50% 12%;background:#fff;border:3px solid #fff;box-shadow:0 0 0 2px #7c5cff,0 8px 18px -10px rgba(0,0,0,.4);transition:transform .18s}
+.skt-team a:hover .skt-tf{transform:translateY(-4px) rotate(-3deg)}
+.skt-team-n{margin:14px 0 0;font-size:12.5px;color:#5b6078}
+@media(max-width:560px){.skt-tf{width:56px;height:56px}.skt-team ul{gap:12px 12px}}
+
+/* colourful cards in chapter lists */
+body[data-ds] ul.liste{display:grid!important;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px!important}
+body[data-ds] ul.liste>li{margin:0!important;border-radius:22px!important;border:0!important;background:#fff!important;box-shadow:0 1px 0 rgba(20,24,51,.05),0 10px 26px -18px rgba(20,24,51,.45)!important;position:relative;overflow:hidden;transition:transform .16s,box-shadow .16s}
+body[data-ds] ul.liste>li:before{content:"";position:absolute;left:0;top:0;right:0;height:6px;background:#7c5cff}
+body[data-ds] ul.liste>li:nth-child(5n+2):before{background:#0ea5a4}
+body[data-ds] ul.liste>li:nth-child(5n+3):before{background:#ff7a59}
+body[data-ds] ul.liste>li:nth-child(5n+4):before{background:#b8e62e}
+body[data-ds] ul.liste>li:nth-child(5n+5):before{background:#1c7ed6}
+body[data-ds] ul.liste>li:hover{transform:translateY(-3px);box-shadow:0 18px 34px -18px rgba(20,24,51,.5)!important}
+
+/* chapter: roomier info boxes, compact film */
+body[data-ds] .l6-cards{grid-template-columns:repeat(auto-fit,minmax(290px,1fr))!important}
+body[data-ds] .l6-card{border-radius:22px!important}
+body[data-ds] section.skf .skf-mount{max-width:300px;margin-left:auto;margin-right:auto}
+.skt-top{display:block}
+@media(min-width:980px){.skt-top{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:36px;align-items:start}
+.skt-top .skt-r section.skf{margin:0!important}.skt-top .skt-r .skf-mount{max-width:100%}.skt-top .skt-r h2{font-size:17px!important}
+.skt-top .skt-hero{margin-bottom:0}}

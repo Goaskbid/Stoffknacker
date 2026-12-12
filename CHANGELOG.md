@@ -1,5 +1,15 @@
 # Changelog
 
+## r254 (2026-12-12)
+- Teachers everywhere: a teacher card under the intro of 2,009 pages (the subject's teacher with portrait, a short tip and buttons to the film and to practice), a teacher tip before the mini quiz or chapter list on 935 pages, «Dein Lernteam» with all seven faces above the footer of every content page, and a daily teacher greeting on the home page.
+- Livelier look: soft colour background, bigger headings, colourful chapter cards, wider subject pages with the film next to the intro on wide screens, a more compact film player, roomier chapter boxes.
+- Teacher faces: Alex's 16 talking and expression files replaced by a repaired set that changes only the mouth; blink frames of Lena, Marco and Dr. Kofi rebuilt (lenses were a flat brown patch); left-over dots next to Lena's and Maya's mouth removed in 18 files; new cache key so every visitor loads the repaired pictures.
+- Intro: the stick figures are replaced by the seven new teacher portraits side by side (no overlap, they shrink on narrow phones), a large white wordmark, a lime tagline and progress bar; header logo in the same bold font.
+- Swiss certificate data: costs, test centres, dates and acceptance on all 18 certificate pages; university rules (ETH, UZH, EPFL, UNIGE, UNIL) and a cost column on the hub.
+- Legal: trademark and independence notes, section «Marken und Prüfungen anderer Anbieter» in the terms of use.
+- Usability: duplicate old footers removed on 606 chapter pages, readable legal links, the second chapter button is now secondary, example searches on /suche/.
+- Source register tools/freshness (not published): 697 sources, 36 of them facts; daily rotation (about 25 per day, facts every 30 days, the rest every 28 days) and a yearly full check every 1 December.
+
 ## r253 (2026-12-12)
 - New design language «Knack» (ink, indigo, lime, coral) on all content pages.
 - One header with five main areas, search, «App öffnen» and a full menu; one grouped footer on every page (606 chapter pages had no legal links in the footer before).
@@ -7,6 +17,7 @@
 - Sprachzertifikate: new hub with finder (language, level, goal), comparison of 18 certificates, journey steps, FAQ and sources; nine new certificate pages (C1 Advanced, C2 Proficiency, IELTS Academic, PTE Academic, Duolingo English Test, Linguaskill, DALF C1, DELE C1, PLIDA), all facts with source, checked 12 Dec 2026. Every certificate page also shows costs in Switzerland, test centres, dates and which Swiss universities accept it (ETH Zürich, Universität Zürich, EPFL, Universität Genf, Universität Lausanne), each with its source, plus an independence and correction note.
 - Teacher figures: 35 redrawn portraits (same names) and 140 native-portrait files (mouth shapes, blink, greeting, thinking, praise, surprise, laugh, loops) per the supplied pack; the film player maps its existing pose and mouth requests onto them, so speech cues, voices and timing stay as they were. The recovered full-body poses are not deployed (still need visual review).
 - Widgets: colour band, gradient header and buttons, hover lift, answer pop and confetti on correct answers; no tracking, nothing stored.
+- Legal: trademark and independence note on the certificate hub, all 18 certificate pages and all 10 mock exams; new section «Marken und Prüfungen anderer Anbieter» in the terms of use. Chapter pages: duplicate old footer removed, footer links readable, second chapter button now secondary.
 - Ontology: tools/ontology/build_ontology.py writes the object model (qualifications, subjects, chapters, exercises, official outcomes, films, certificates) and checks links on every build.
 
 ## r252 (2026-12-12)

@@ -142,3 +142,8 @@ UNI=[('ETH Zürich, Master (Englisch)','TOEFL iBT, IELTS, C1 Advanced (höchsten
  ('EPFL, Bachelor','Französisch auf Niveau B2 nötig, C1 empfohlen.',EPFL),
  ('Universität Genf','Keine Französisch-Eingangsprüfung mit DELF B2 (mindestens 60 Punkte, davon 15 im Schreiben) oder DALF C1/C2 (mindestens 60 Punkte).',UNIGE),
  ('Universität Lausanne','Befreiung von der Französischprüfung unter anderem mit DELF B1, DELF B2, DALF C1 oder DALF C2.',UNIL)]
+OWN={'cambridge':'Cambridge University Press & Assessment','ielts':'British Council, IDP: IELTS Australia und Cambridge University Press & Assessment','toefl':'ETS (Educational Testing Service)','pte':'Pearson','duolingo':'Duolingo, Inc.','linguaskill':'Cambridge University Press & Assessment','delf':'France Éducation international im Auftrag des französischen Bildungsministeriums','dalf':'France Éducation international im Auftrag des französischen Bildungsministeriums','dele':'Instituto Cervantes','cils':'Università per Stranieri di Siena','plida':'Società Dante Alighieri'}
+def owner(slug):
+    for k,v in OWN.items():
+        if slug.startswith(k):return v
+    return 'den jeweiligen Inhabern'
