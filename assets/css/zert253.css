@@ -61,3 +61,11 @@ html body[data-ds] main .z-ph h1{margin:.5rem 0 .6rem!important}
 .z-tips li{background:#fff;border-radius:16px;padding:.8rem 1rem;border-left:5px solid var(--c);border-top:1.5px solid var(--k-line,#e3e5f0);border-right:1.5px solid var(--k-line,#e3e5f0);border-bottom:1.5px solid var(--k-line,#e3e5f0)}
 .z-check{font-size:.85rem;color:#5b6580;margin-top:.4rem}
 @media(max-width:560px){.z-row>span{min-width:100%}.z-hero{border-radius:22px}}
+.z-chg{display:grid;gap:.9rem;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));margin:.4rem 0 1.2rem}
+.z-chg>div{background:#fff;border:1.5px solid var(--k-line,#e3e5f0);border-radius:18px;padding:.9rem 1rem}
+.z-chg h3{margin:0 0 .35rem;font-size:.8rem!important;letter-spacing:.08em;text-transform:uppercase;color:#5b6580}
+.z-chg p{margin:.2rem 0;color:#2a3352}.z-big{font:800 1.3rem/1.2 "Bricolage Grotesque","Public Sans",sans-serif!important;color:#0b1026!important}
+.z-q{font-size:.82rem;color:#5b6580!important}.z-ll{margin:.4rem 0 0;padding-left:1.1rem;font-size:.9rem}
+.z-acc{margin:.3rem 0 1rem;padding:0;list-style:none;display:grid;gap:.5rem}.z-acc li{background:#fff;border-left:5px solid #b8ff4a;border-radius:12px;padding:.6rem .9rem;border-top:1.5px solid #e3e5f0;border-right:1.5px solid #e3e5f0;border-bottom:1.5px solid #e3e5f0}
+.z-trust{display:block;margin:1rem 0;padding:.9rem 1rem;border-radius:16px;background:#0b1026;color:#d5d9ee;font-size:.93rem;line-height:1.5}
+.z-trust b{color:#b8ff4a}html body[data-ds] main .z-trust a{color:#fff!important;font-weight:700}

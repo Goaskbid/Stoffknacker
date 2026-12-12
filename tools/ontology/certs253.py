@@ -89,3 +89,56 @@ P={
  prep=[('/sprachen/it/wortschatz/','Italienischer Wortschatz'),('/sprachen/pruefungen/cils-b1/probepruefung/','Probeprüfung CILS B1 (ähnliche Teile)'),('/sprachen/it/','Italienisch: Einstufung und Übungen')],
  src=[('Società Dante Alighieri: PLIDA','https://plida.dante.global/en'),('Italienisches Aussenministerium: Tabelle der Zertifikate','https://www.esteri.it/mae/resource/doc/2016/11/allegato1tabella_certificazioni.pdf'),('Wikipedia: PLIDA (Dauer je Stufe)','https://en.wikipedia.org/wiki/PLIDA')]),
 }
+# --- In der Schweiz: Kosten, Prüfungsorte, Termine, Anerkennung (geprüft am 12.12.2026) ---
+CB='https://cambridgeenglish-basel.ch/termine';CR='https://registration.cambridge-exams.ch/en?location=chur'
+DD='https://www.delfdalf.ch/prufungszentrum-zurich-limmat';DDL='https://www.delfdalf.ch/?id=152';DDG='https://delfdalf.ch/index.php?id=117';DDB='https://www.delfdalf.ch/prufungszentrum-bern'
+CERV='https://munich.cervantes.es/de/dele_spanisch/pruefungszentren_schweiz_spanisch.htm';KSSO='https://ksso.so.ch/unsere-schule/pruefungszentrum-dele/'
+VERM='https://www.liceo-vermigli.ch/artelingua-CILS-liceo-vermigli-zurigo.php';IIC='https://iiczurigo.esteri.it/de/lingua-e-cultura/i-corsi-di-lingua/cils-in-zuerich/'
+DANTE='https://dantealighieri.ch/zurigo/plida/';DANTEK='https://dantealighieri.ch/costi-esami/'
+ETH='https://ethz.ch/de/studium/master/bewerbung/sprachanforderungen.html';UZH='https://www.uzh.ch/de/studies/application/languagerequirements.html'
+UNIGE='https://www.unige.ch/immatriculations/en/informations/french-exam';UNIL='https://unil.ch/immat/page5380_en.html';EPFL='https://epfl.ch/education/admission/bachelor-admission-criteria-and-application/'
+CAMB_WO=('Autorisierte Cambridge-Prüfungszentren in vielen Städten, zum Beispiel Basel, Bern, Neuchâtel, Lausanne, Genf und Chur; auf Papier oder am Computer.',[('Termine und Preise, Zentrum Basel (auch Bern, Genf, Lausanne, Neuchâtel)',CB),('Termine und Preise, Cambridge-Prüfungen Chur',CR)])
+CAMB_DAT='Fast jeden Monat gibt es Termine. Anmeldeschluss ist meist fünf bis neun Wochen vor dem Prüfungstag.'
+ETH_EN=('ETH Zürich, Master','anerkannt; höchstens 2 Jahre alt (C1 Advanced mit Grade A: 5 Jahre). Mit gymnasialer Matura brauchst du keinen Englischnachweis.',ETH)
+CH={
+'cambridge-b1-preliminary':dict(fee='CHF 257.50 bis 270',feesrc=[CB,CR],wo=CAMB_WO,dat=CAMB_DAT,acc=[]),
+'cambridge-b2-first':dict(fee='CHF 402.50 bis 432.50',feesrc=[CB],wo=CAMB_WO,dat=CAMB_DAT,acc=[]),
+'cambridge-c1-advanced':dict(fee='CHF 412.50 bis 425',feesrc=[CB,CR],wo=CAMB_WO,dat=CAMB_DAT,acc=[ETH_EN,('Universität Zürich','anerkannt ab Note B',UZH)]),
+'cambridge-c2-proficiency':dict(fee='CHF 427.50 bis 435',feesrc=[CB,CR],wo=CAMB_WO,dat=CAMB_DAT,acc=[('ETH Zürich, Master','anerkannt, höchstens 5 Jahre alt',ETH),('Universität Zürich','anerkannt',UZH)]),
+'ielts-academic':dict(fee='CHF 390 (Papier) bis 450 (Computer)',feesrc=['https://ielts-test.swiss-exams.ch/exams-and-certifications/ielts/registration/location/official-test-centre-zurich/exam-dates','https://www.ielts.org/en-us/for-test-takers/book-a-test/ielts/switzerland/zurich'],
+  wo=('Zwei Anbieter: British Council mit Swiss Exams und IDP mit Partnerzentren, unter anderem in Zürich und Genf.',[('Termine Zürich (Swiss Exams)','https://ielts-test.swiss-exams.ch/exams-and-certifications/ielts/registration/location/official-test-centre-zurich/exam-dates'),('Termine Genf (Swiss Exams)','https://ielts-test.swiss-exams.ch/exams-and-certifications/ielts/registration/location/official-test-centre-geneva/exam-dates')]),
+  dat='Am Computer gibt es mehrere Termine pro Monat.',acc=[('ETH Zürich, Master','anerkannt, höchstens 2 Jahre alt',ETH),('Universität Zürich','Gesamtnote 7, mindestens 6.5 im Sprechen und Schreiben, höchstens 2 Jahre alt; IELTS Online wird nicht angenommen',UZH)]),
+'toefl-ibt':dict(fee='rund US$ 475',feesrc=['https://bandladder.com/guides/toefl-fee-2026'],feenote='ETS legt den Preis pro Land fest; die Schweiz gehört zu den teuersten Ländern. Massgebend ist der Preis bei der Anmeldung bei ETS.',
+  wo=('Im Testzentrum, zum Beispiel in Zürich, oder als Home Edition zu Hause.',[('Anmeldung bei ETS','https://www.ets.org/toefl/test-takers/ibt/scores/understanding')]),
+  dat='Termine gibt es laufend; Resultate kommen nach einigen Tagen.',acc=[('ETH Zürich, Master','anerkannt, höchstens 2 Jahre alt',ETH),('Universität Zürich','ab Testdatum 21. Januar 2026: Gesamtwert 5, mindestens 5 im Sprechen und Schreiben; die Home Edition wird nicht angenommen',UZH)]),
+'pte-academic':dict(fee='je nach Testzentrum',feesrc=['https://www.pearsonpte.com/pteacademic'],feenote='Einen offiziellen Schweizer Preis haben wir nicht gefunden; der Preis erscheint bei der Buchung.',
+  wo=('Computer-Testzentren unter anderem in Zürich und Genf.',[('Buchung bei Pearson','https://www.pearsonpte.com/pteacademic')]),
+  dat='Termine gibt es laufend, oft schon wenige Tage im Voraus.',acc=[('ETH Zürich, Master','steht nicht auf der abschliessenden Liste',ETH),('Universität Zürich','steht nicht auf der Liste der anerkannten Zertifikate',UZH)]),
+'duolingo-english-test':dict(fee='US$ 70',feesrc=['https://en.wikipedia.org/wiki/Duolingo_English_Test'],wo=('Online zu Hause, ohne Testzentrum.',[('Duolingo English Test','https://englishtest.duolingo.com/')]),
+  dat='Jederzeit buchbar.',acc=[('ETH Zürich, Master','steht nicht auf der abschliessenden Liste',ETH),('Universität Zürich','steht nicht auf der Liste der anerkannten Zertifikate',UZH)]),
+'linguaskill':dict(fee='CHF 325 (alle Module)',feesrc=['https://cambridgeenglish-basel.ch/termine/location/Jura'],wo=('Über eine Schule, eine Firma oder ein Cambridge-Prüfungszentrum, zum Beispiel Basel.',[('Cambridge-Zentrum Basel',CB)]),
+  dat='Auf Anfrage beim Zentrum; oft organisiert die Schule den Termin.',acc=[('ETH Zürich, Master','steht nicht auf der abschliessenden Liste',ETH)]),
+'delf-b1':dict(fee='CHF 280 bis 295',feesrc=[DD,DDB,DDG],wo=('Rund ein Dutzend Prüfungszentren im Netz DELF DALF Suisse, unter anderem Zürich, Bern, Basel, Luzern, Aarau, Genf, Lausanne und Sierre.',[('DELF DALF Suisse, Zentrum Zürich Limmat',DD),('Zentrum Lac Léman (Genf, Lausanne)',DDG)]),
+  dat='Jedes Zentrum hat eigene Sessionen, meist im Frühling und im Herbst; die mündliche Prüfung kann vor der schriftlichen liegen.',acc=[('Universität Lausanne','für die Befreiung von der Französischprüfung aufgeführt',UNIL)]),
+'delf-b2':dict(fee='CHF 375 bis 395',feesrc=[DD,DDL,DDG],wo=('Rund ein Dutzend Prüfungszentren im Netz DELF DALF Suisse, unter anderem Zürich, Bern, Basel, Luzern, Aarau, Genf, Lausanne und Sierre.',[('DELF DALF Suisse, Zentrum Zürich Limmat',DD),('Zentrum Lac Léman (Genf, Lausanne)',DDG)]),
+  dat='Jedes Zentrum hat eigene Sessionen, meist im Frühling und im Herbst.',acc=[('Universität Genf','befreit vom Französischtest mit mindestens 60 Punkten, davon 15 im Schreiben',UNIGE),('Universität Lausanne','für die Befreiung von der Französischprüfung aufgeführt',UNIL),('EPFL, Bachelor','Französisch auf Niveau B2 ist nötig, C1 wird empfohlen',EPFL)]),
+'dalf-c1':dict(fee='CHF 410 bis 420',feesrc=[DD,DDL,DDB],wo=('Prüfungszentren im Netz DELF DALF Suisse, unter anderem Zürich, Bern, Basel, Luzern, Aarau, Genf und Lausanne.',[('DELF DALF Suisse, Zentrum Zürich Limmat',DD),('Zentrum Lac Léman (Genf, Lausanne)',DDG)]),
+  dat='Jedes Zentrum hat eigene Sessionen; nicht jedes bietet C1 in jeder Session an.',acc=[('Universität Zürich','anerkannt für Französisch',UZH),('Universität Genf','befreit vom Französischtest mit mindestens 60 Punkten',UNIGE),('Universität Lausanne','für die Befreiung von der Französischprüfung aufgeführt',UNIL)]),
+'dele-b1':dict(fee='CHF 311',feesrc=[CERV,KSSO],wo=('Prüfungszentren des Instituto Cervantes in der Deutschschweiz, zum Beispiel Dübendorf, Solothurn, Bern und Zürich.',[('Instituto Cervantes: Zentren und Preise Schweiz',CERV),('Kantonsschule Solothurn',KSSO)]),
+  dat='Zwei Termine im Herbst 2026: 16. Oktober (B1, B2, C1) und 14. November (alle Stufen). Die Daten für 2027 veröffentlicht das Instituto Cervantes.',acc=[]),
+'dele-b2':dict(fee='CHF 358',feesrc=[CERV,KSSO],wo=('Prüfungszentren des Instituto Cervantes in der Deutschschweiz, zum Beispiel Dübendorf, Solothurn, Bern und Zürich.',[('Instituto Cervantes: Zentren und Preise Schweiz',CERV),('Kantonsschule Solothurn',KSSO)]),
+  dat='Zwei Termine im Herbst 2026: 16. Oktober (B1, B2, C1) und 14. November (alle Stufen).',acc=[]),
+'dele-c1':dict(fee='CHF 405',feesrc=[CERV,KSSO],wo=('Prüfungszentren des Instituto Cervantes in der Deutschschweiz, zum Beispiel Dübendorf, Bern und Zürich. Die Kantonsschule Solothurn prüft C1 nicht.',[('Instituto Cervantes: Zentren und Preise Schweiz',CERV)]),
+  dat='Zwei Termine im Herbst 2026: 16. Oktober und 14. November.',acc=[('Universität Zürich','anerkannt für Spanisch',UZH)]),
+'cils-b1':dict(fee='CHF 300 bis 320',feesrc=[VERM],wo=('In der Deutschschweiz nur in Zürich: Sprachenzentrum ArteLingua am Liceo Vermigli, zusammen mit dem Italienischen Kulturinstitut.',[('CILS in Zürich (Italienisches Kulturinstitut)',IIC),('Liceo Vermigli: Kosten und Sessionen',VERM)]),
+  dat='Alle Stufen in den Sessionen im Juni und Dezember.',acc=[]),
+'cils-b2':dict(fee='CHF 315',feesrc=[VERM],wo=('In der Deutschschweiz nur in Zürich: Sprachenzentrum ArteLingua am Liceo Vermigli, zusammen mit dem Italienischen Kulturinstitut.',[('CILS in Zürich (Italienisches Kulturinstitut)',IIC),('Liceo Vermigli: Kosten und Sessionen',VERM)]),
+  dat='Alle Stufen in den Sessionen im Juni und Dezember.',acc=[('Universität Zürich','CILS C1 ist für Italienisch anerkannt',UZH)]),
+'plida':dict(fee='Zürich: CHF 170 (B1), 180 (B2), 200 (C1)',feesrc=[DANTEK],wo=('Società Dante Alighieri, zum Beispiel in Zürich und St. Gallen.',[('Dante Alighieri Zürich: Termine',DANTE),('Kosten Zürich',DANTEK)]),
+  dat='In Zürich mehrere Sessionen pro Jahr (2026: Februar, März, Mai, Juni, September, November). Resultate nach rund 90 Tagen, gegen Aufpreis nach 45 Tagen.',acc=[('Universität Zürich','PLIDA C1 ist für Italienisch anerkannt',UZH)]),
+}
+UNI=[('ETH Zürich, Master (Englisch)','TOEFL iBT, IELTS, C1 Advanced (höchstens 2 Jahre alt), C2 Proficiency und C1 Advanced mit Grade A (höchstens 5 Jahre alt). Die Liste ist abschliessend. Mit gymnasialer Schweizer Matura braucht es keinen Nachweis.',ETH),
+ ('Universität Zürich','Englisch: IELTS Academic 7, TOEFL iBT (ab 21.1.2026: 5), C1 Advanced ab Note B, C2 Proficiency. Französisch: DALF C1. Italienisch: PLIDA C1, CELI C1, CILS C1. Spanisch: DELE C1.',UZH),
+ ('EPFL, Bachelor','Französisch auf Niveau B2 nötig, C1 empfohlen.',EPFL),
+ ('Universität Genf','Keine Französisch-Eingangsprüfung mit DELF B2 (mindestens 60 Punkte, davon 15 im Schreiben) oder DALF C1/C2 (mindestens 60 Punkte).',UNIGE),
+ ('Universität Lausanne','Befreiung von der Französischprüfung unter anderem mit DELF B1, DELF B2, DALF C1 oder DALF C2.',UNIL)]
