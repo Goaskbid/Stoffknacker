@@ -320,7 +320,35 @@ try:
         for m in re.finditer(r'"(?:[^"]*\b(?:subject frameworks|exam split|field goals|basis and document role|\\(nicht gelesen\\)|Wortlaut nicht abrufbar|per WebFetch)\b[^"]*)"',t):fail('23_no_internal_notes',f'{rel(f)}: internal or English page reference {m.group(0)[:60]}')
 except Exception as e:fail('23_no_internal_notes',repr(e))
 
-NAMES=['01_build','02_url_patterns','03_status','04_internal_links','05_canonical','06_robots_lang','07_sitemap','08_metadata','09_h1_main','10_server_rendered','11_structured_data','12_public_counts','13_template_vars','14_placeholders','15_dev_exposure','16_duplicate_urls','17_assets','18_mobile','19_app','20_performance','21_ai_disclosure','22_content_validity','23_no_internal_notes']
+# 24: no private e-mail address anywhere in the published files; public contact is info@stoffknacker.com
+try:
+    for f in [os.path.join(d,x) for d,_,fs in os.walk(ROOT) for x in fs]:
+        if not f.endswith(('.html','.js','.json','.txt','.xml','.css','.webmanifest','.md','.svg')):continue
+        t=open(f,encoding='utf-8',errors='ignore').read()
+        if re.search(r'torsten[._-]?sauter\s*(?:@|%40|&#64;|&#x40;|\[at\]|\(at\))\s*[a-z]|icloud\.com',t,re.I):fail('24_private_contact',rel(f)+': private e-mail address')
+    for f in ('impressum/index.html','datenschutz/index.html'):
+        if os.path.exists(ROOT+'/'+f) and 'info@stoffknacker.com' not in open(ROOT+'/'+f,encoding='utf-8').read():fail('24_private_contact',f+': no public contact address')
+except Exception as e:fail('24_private_contact',repr(e))
+# 25: widgets are noindex, carry an attribution link and load their script; partner pages exist
+try:
+    W=['aufgabe','fach','abschluss','wortschatz','probepruefung','sammlung']
+    for w in W:
+        f=ROOT+'/embed/'+w+'/index.html'
+        if not os.path.exists(f):fail('25_widgets','missing widget '+w);continue
+        t=open(f,encoding='utf-8').read()
+        if 'noindex' not in t:fail('25_widgets',w+': widget page is indexable')
+        if 'https://stoffknacker.com' not in t or 'Stoffknacker</b>' not in t:fail('25_widgets',w+': no attribution link')
+        if 'w251.js' not in t:fail('25_widgets',w+': widget script missing')
+    d=json.load(open(ROOT+'/embed/data/widgets.json',encoding='utf-8'))
+    for k,c in d['ch'].items():
+        if not os.path.exists(ROOT+c['u']+'index.html'):fail('25_widgets','widget chapter link broken: '+c['u'])
+    for f in glob.glob(ROOT+'/embed/data/aufgaben-*.json'):
+        for q in json.load(open(f,encoding='utf-8')):
+            if not(isinstance(q.get('a'),int) and 0<=q['a']<len(q.get('o',[]))) or q['c'] not in d['ch']:fail('25_widgets',rel(f)+': invalid exercise '+q.get('c',''))
+    for u in ('/partner/','/partner/schulen/','/partner/nachhilfe/','/partner/sprachschulen/','/partner/berufsbildung/'):
+        if not os.path.exists(ROOT+u+'index.html'):fail('25_widgets','missing partner page '+u)
+except Exception as e:fail('25_widgets',repr(e))
+NAMES=['01_build','02_url_patterns','03_status','04_internal_links','05_canonical','06_robots_lang','07_sitemap','08_metadata','09_h1_main','10_server_rendered','11_structured_data','12_public_counts','13_template_vars','14_placeholders','15_dev_exposure','16_duplicate_urls','17_assets','18_mobile','19_app','20_performance','21_ai_disclosure','22_content_validity','23_no_internal_notes','24_private_contact','25_widgets']
 ok=True
 print(f'Stoffknacker gate: {len(pages)} pages ({len(INDEXABLE)} indexable, {len(NOIDX)} noindex, {len(STUBS)} redirects), {len(SMURLS)} sitemap URLs')
 for n in NAMES:

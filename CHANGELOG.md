@@ -1,5 +1,12 @@
 # Changelog
 
+## r251 – 2026-12-12
+- Six embeddable widgets under /embed/ (Aufgabe des Tages, Fachkarte, Prüfungsweg, Wort des Tages, Probeprüfung, Lernsammlung) with preselected content, light and dark themes, accent colour, three sizes, optional automatic height; no cookies, attribution link to the relevant page.
+- Widget builder on /einbinden/ with live preview and one-click copy; partner area /partner/ with pages for schools, tutoring, language schools and vocational training; collection widget on /lehrpersonen/.
+- Learning status backed up in the browser database (IndexedDB) and restored if local storage is cleared; persistent storage requested where the browser allows; storage panel on /statistik/; privacy notice updated.
+- The private e-mail address is removed everywhere; info@stoffknacker.com is the only public contact (footer, imprint, privacy notice, error reports, comparison page). Gate check 24 prevents regressions; gate check 25 validates the widgets.
+- Comparison page: bestanden.ch and Academic Gateway added with dated sources.
+
 ## r250 – 2026-12-08
 - Mock exams redesigned as a guided journey: start screen with exam stats, exam or practice mode, section cards with status and the recommended next part; page-by-page work with sticky bar (section, page, timer with pause, progress), page dots, side-by-side text and questions on wide screens, compact gap items, listening player with play counter, writing editor with word meter and criteria self-check, speaking prompts with countdown rings and optional local recording.
 - Results per part with score ring, coloured part bars, the part with most points to gain, full review with explanations, next steps; overall evaluation; progress saved on the device.

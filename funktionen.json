@@ -211,6 +211,14 @@
    "link": "/lernen/"
   },
   {
+   "name": "Sicherungskopie des Lernstands auf dem Gerät",
+   "kategorie": "Wiederholen und planen",
+   "status": "verfügbar",
+   "beschreibung": "Der Lernstand wird zusätzlich in der Datenbank des Browsers gesichert und wiederhergestellt, falls der Browser den normalen Speicher leert. Wo der Browser es erlaubt, bleibt der Speicher dauerhaft. Keine Cookies, keine Übertragung.",
+   "datum": "2026-12-12",
+   "link": "/statistik/#speicher"
+  },
+  {
    "name": "Schule fürs Leben",
    "kategorie": "Alltag und Sprachen",
    "status": "verfügbar",
@@ -291,6 +299,24 @@
    "status": "verfügbar",
    "beschreibung": "Keine Anmeldung, keine Werbe- oder Tracking-Cookies; der Lernstand bleibt auf deinem Gerät.",
    "datum": "2026-11-30"
+  },
+  {
+   "name": "Widgets zum Einbinden",
+   "kategorie": "Finden und mitnehmen",
+   "status": "verfügbar",
+   "beschreibung": "Aufgabe des Tages, Fachkarte, Prüfungsweg, Wort des Tages, Probeprüfung und Lernsammlung für Schulen, Lehrpersonen, Nachhilfe und Sprachschulen. Mit Baukasten für Fach, Farbe, Grösse und Titel, ohne Cookies.",
+   "umfang": "6 Widgets",
+   "datum": "2026-12-12",
+   "link": "/einbinden/#widgets"
+  },
+  {
+   "name": "Partnerseiten",
+   "kategorie": "Finden und mitnehmen",
+   "status": "verfügbar",
+   "beschreibung": "Eigene Seiten für Schulen, Nachhilfe, Sprachschulen sowie Lehrbetriebe und Berufsberatung, jeweils mit passenden Widgets und Anleitung.",
+   "umfang": "4 Partnergruppen",
+   "datum": "2026-12-12",
+   "link": "/partner/"
   }
  ],
  "entwicklung": [
@@ -317,6 +343,10 @@
   {
    "datum": "2026-12-07",
    "text": "Jeder Abschnitt geprüft, Kapitel den Abschlüssen zugeordnet, Vokabeltrainer mit Stufen, neun Sprachprüfungen, Karteikarten, Arbeitsblätter und Lernstand pro Kapitel."
+  },
+  {
+   "datum": "2026-12-12",
+   "text": "Sechs Widgets zum Einbinden mit Baukasten, Partnerseiten für Schulen, Nachhilfe, Sprachschulen und Berufsbildung, Sicherungskopie des Lernstands auf dem Gerät."
   }
  ]
 }
