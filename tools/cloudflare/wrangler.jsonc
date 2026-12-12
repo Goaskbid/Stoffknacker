@@ -1,0 +1,8 @@
+// Stoffknacker on Cloudflare Workers (static assets + one small Worker route). Used by the Cloudflare deploy step.
+{
+  "name": "stoffknacker",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "../..", "binding": "ASSETS", "run_worker_first": ["/sk-sicherung", "/sk-sicherung/*"], "not_found_handling": "404-page" },
+  "observability": { "enabled": false }
+}

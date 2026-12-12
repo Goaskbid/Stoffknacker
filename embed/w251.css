@@ -74,3 +74,6 @@ html.auto,html.auto body,html.auto #w{height:auto}html.auto .w{height:auto}html.
 html[data-size=kompakt] .w-head{padding:11px 13px 8px}html[data-size=kompakt] .w-body{padding:11px 13px}html[data-size=kompakt] .w-foot{padding:8px 13px}html[data-size=kompakt] .w-s,html[data-size=kompakt] .hide-k{display:none!important}html[data-size=kompakt] .w-t{font-size:16px}html[data-size=kompakt] .v-w{font-size:23px}
 @media (prefers-reduced-motion:no-preference){.q-b,.l-a,.tile{transition:border-color .15s,background .15s}}
 .w-body{overflow-x:hidden}
+
+/* r252: soft fade at the lower edge of a scrolling widget body; the extra padding lets the last item scroll fully clear of it */
+.w-body{-webkit-mask-image:linear-gradient(to bottom,#000 calc(100% - 22px),transparent);mask-image:linear-gradient(to bottom,#000 calc(100% - 22px),transparent);padding-bottom:26px}

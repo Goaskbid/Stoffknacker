@@ -1,5 +1,18 @@
 # Changelog
 
+## r253 (2026-12-12)
+- New design language «Knack» (ink, indigo, lime, coral) on all content pages.
+- One header with five main areas, search, «App öffnen» and a full menu; one grouped footer on every page (606 chapter pages had no legal links in the footer before).
+- Home: «Was ist dein Ziel?» chooser after the hero; partner promo moved further down.
+- Sprachzertifikate: new hub with finder (language, level, goal), comparison of 18 certificates, journey steps, FAQ and sources; nine new certificate pages (C1 Advanced, C2 Proficiency, IELTS Academic, PTE Academic, Duolingo English Test, Linguaskill, DALF C1, DELE C1, PLIDA), all facts with source, checked 12 Dec 2026.
+- Teacher figures: 35 redrawn portraits (same names) and 140 native-portrait files (mouth shapes, blink, greeting, thinking, praise, surprise, laugh, loops) per the supplied pack; the film player maps its existing pose and mouth requests onto them, so speech cues, voices and timing stay as they were. The recovered full-body poses are not deployed (still need visual review).
+- Widgets: colour band, gradient header and buttons, hover lift, answer pop and confetti on correct answers; no tracking, nothing stored.
+- Ontology: tools/ontology/build_ontology.py writes the object model (qualifications, subjects, chapters, exercises, official outcomes, films, certificates) and checks links on every build.
+
+## r252 (2026-12-12)
+- Partner pages and widget builder: each widget shown live on a sample partner website (school, tutoring, language school, apprenticeship portal), with "Code kopieren" and "Als Datei herunterladen".
+- Jahres-Sicherung: the learning status is also kept for 12 months as first-party HttpOnly cookies set by a small Cloudflare Worker (/sk-sicherung/), which Safari does not clear after 7 days. Nothing is stored on the server. Inactive on GitHub Pages (404), switches on with the Cloudflare server. Status and off switch on «Mein Lernstand», privacy policy updated.
+
 ## r251 – 2026-12-12
 - Six embeddable widgets under /embed/ (Aufgabe des Tages, Fachkarte, Prüfungsweg, Wort des Tages, Probeprüfung, Lernsammlung) with preselected content, light and dark themes, accent colour, three sizes, optional automatic height; no cookies, attribution link to the relevant page.
 - Widget builder on /einbinden/ with live preview and one-click copy; partner area /partner/ with pages for schools, tutoring, language schools and vocational training; collection widget on /lehrpersonen/.

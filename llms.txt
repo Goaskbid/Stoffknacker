@@ -20,6 +20,9 @@
 - [Echtzeit-Prüfung](https://stoffknacker.com/pruefungssimulation/): Prüfung mit offizieller Dauer und Uhr
 - [Fakten und Methodik](https://stoffknacker.com/fakten/): gezählter Umfang, Quellen, Prüfmethode, Zitierhinweis
 - [Lernplattformen im Vergleich](https://stoffknacker.com/vergleich/): Vergleich mit Quellen
+- [Sprachzertifikate im Vergleich](https://stoffknacker.com/sprachen/pruefungen/): 18 Zertifikate für Englisch, Französisch, Italienisch und Spanisch mit Aufbau, Bewertung, Gültigkeit und Quellen; komplette Probeprüfungen
+- [Sprachen und Wortschatz](https://stoffknacker.com/sprachen/): Einstufung, Wortschatz A1 bis C1, Übungen
+- [Für Schulen und Partner](https://stoffknacker.com/partner/): Widgets und Links zum Einbinden
 
 ## Hinweise
 
