@@ -1,5 +1,13 @@
 # Changelog
 
+## r256 (2026-12-13)
+- Films: praise, surprise, greeting, stop and farewell now also use the waist-up drawings (and the start screen the breathing loop), so the teachers keep the same framing through the whole film; no portrait close-ups any more.
+- Einstufungstest (/sprachen/einstufungstest/): Englisch, Französisch, Italienisch, Spanisch, levels A2 to C1, 92 written tasks in seven formats (gap, vocabulary, word order, find the mistake, reading, style, meaning), solution after each answer, level and matching certificates at the end.
+- Language strip with flags: «Unterrichtssprache Deutsch» plus the eight languages taught, on the home page, the languages hub, the certificate hub and the placement test.
+- Berufs- und Studienwahl-Check: foreign-language stage now in four languages, 16 more German tasks incl. «find the mistake», two more reading texts, more English and French tasks.
+- Schule fürs Leben: four more guides (first weeks in the apprenticeship, Berufsmaturität, learning at vocational school, pay, budget and insurance), 16 guides in total.
+- Maya is shown as the teacher for all foreign languages.
+
 ## r255 (2026-12-13)
 - New intro: the team rises in, wordmark and claim, four facts (640 chapters with film, 23'000 exercises, 18 language certificates, free without account); 3.4 s, tap skips.
 - Home: dark hero with lime headline, team group picture, daily teacher greeting, card for the career check.
