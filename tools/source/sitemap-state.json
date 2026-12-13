@@ -11,6 +11,10 @@
 "h": "b0e145d3812509844b07ecd817695e04c003c488f85cf1f7029f1e6235eaf3f6",
 "lastmod": "2026-12-12"
 },
+"https://stoffknacker.com/berufswahl/": {
+"h": "3a9e724af21e13defeb444ae66e0db8090cb0f7ac62c9c60886181213b993c0d",
+"lastmod": "2026-12-12"
+},
 "https://stoffknacker.com/datenschutz/": {
 "h": "55bbdf119722d9dc89dbdcc6fd16db6e2c23b669677c75bc7a71396b3f597b21",
 "lastmod": "2026-12-12"
@@ -24,7 +28,7 @@
 "lastmod": "2026-12-12"
 },
 "https://stoffknacker.com/fakten/": {
-"h": "3cbd81be667df6df2708dffdd097d9dfea814120df550d706d01ab592e37a991",
+"h": "15ca6dd89e85eb362170b05127529a34d63181ce3170de69e71059efb4a7d8e2",
 "lastmod": "2026-12-12"
 },
 "https://stoffknacker.com/filme/": {
@@ -2776,7 +2780,7 @@
 "lastmod": "2026-12-12"
 },
 "https://stoffknacker.com/pruefungssimulation/": {
-"h": "c7eff53709ef0db28b6cffda400e1b35f80341f3e2e51ee75e03135540ea53c0",
+"h": "656c8ee8991f11a91164035a32e70f693da434c031f36084d1f7c6da4d33e510",
 "lastmod": "2026-12-12"
 },
 "https://stoffknacker.com/pruefungsvorbereitung/": {
@@ -2785,6 +2789,58 @@
 },
 "https://stoffknacker.com/schule-fuers-leben/": {
 "h": "fe19e055df46193e3febef932444aef38e2099d0be13c41dd3d9508d283fc4eb",
+"lastmod": "2026-12-12"
+},
+"https://stoffknacker.com/schule-fuers-leben/berufswahl/": {
+"h": "0e1d31b1d53db3e84c26721723c54968cce7efb689333b71879f61613ff40800",
+"lastmod": "2026-12-12"
+},
+"https://stoffknacker.com/schule-fuers-leben/berufswahl/absagen/": {
+"h": "74879e3fd78c250657f15545d1d28a43809586910a8d40ab347dd3c578e41912",
+"lastmod": "2026-12-12"
+},
+"https://stoffknacker.com/schule-fuers-leben/berufswahl/beruf-finden/": {
+"h": "3b317b9343c3f96c5b77bb4b207d3cd3a0e8a4e8efeef54147e6dcc05a6332dd",
+"lastmod": "2026-12-12"
+},
+"https://stoffknacker.com/schule-fuers-leben/berufswahl/bewerbung/": {
+"h": "51ac80680ebd60d1d924566cf138fcdf6c3a8305b30a1afc81e1e3049e6d5349",
+"lastmod": "2026-12-12"
+},
+"https://stoffknacker.com/schule-fuers-leben/berufswahl/eignungstests/": {
+"h": "a58ec72d89f02be8b61b86eafdb1ebe252c53968fe506b0bf4415614dae64ba1",
+"lastmod": "2026-12-12"
+},
+"https://stoffknacker.com/schule-fuers-leben/berufswahl/lehrvertrag/": {
+"h": "53c1c38eab521196a167458e39cade9f6f3c098790a28ded56ccc93216a55145",
+"lastmod": "2026-12-12"
+},
+"https://stoffknacker.com/schule-fuers-leben/berufswahl/nach-der-lehre/": {
+"h": "8281b23b51414dfa1d70373c5f1c3710b2715b0325924dc1bcab70e018906761",
+"lastmod": "2026-12-12"
+},
+"https://stoffknacker.com/schule-fuers-leben/berufswahl/schnupperlehre/": {
+"h": "21618679b6ccf8cfbda9ad160ca8d9b15de693f69e8aaaa75dab2d8cb07ced93",
+"lastmod": "2026-12-12"
+},
+"https://stoffknacker.com/schule-fuers-leben/berufswahl/studium-finanzieren/": {
+"h": "ab05bccf15094c52df534aa26317ac310a72240dd980b55d528015d333033a4d",
+"lastmod": "2026-12-12"
+},
+"https://stoffknacker.com/schule-fuers-leben/berufswahl/uni-eth-fh/": {
+"h": "3a341b901184ae568298211f537781b29e6db88db6a16461a5c7913d611c4e24",
+"lastmod": "2026-12-12"
+},
+"https://stoffknacker.com/schule-fuers-leben/berufswahl/vorstellungsgespraech/": {
+"h": "6e44065da7fb051d7919e02aab2a52a0e4db2f347e21a179a4ff9b6fbab99600",
+"lastmod": "2026-12-12"
+},
+"https://stoffknacker.com/schule-fuers-leben/berufswahl/wege-nach-der-volksschule/": {
+"h": "151a9b3ff5b0dcf6b6a4e6b6d3cfdbb82429f0cbe5fea0e00458d5d49e581f51",
+"lastmod": "2026-12-12"
+},
+"https://stoffknacker.com/schule-fuers-leben/berufswahl/zwischenloesungen/": {
+"h": "30f9ff296622a949d8744b3ca4c16f2353f8ed17035440947a604146bf3bb750",
 "lastmod": "2026-12-12"
 },
 "https://stoffknacker.com/schule-fuers-leben/grundlagen/": {
@@ -4000,11 +4056,11 @@
 "lastmod": "2026-12-12"
 },
 "https://stoffknacker.com/uebungen/": {
-"h": "1519b55f0250e69b5affc51ec2bcd0dac9c3fa6ee7d1d448e069e745c899f4c0",
+"h": "d9a2bd8b7262e964cb9bf602f3de8cb808adad7498be1f8ca0206e645a76d819",
 "lastmod": "2026-12-12"
 },
 "https://stoffknacker.com/vergleich/": {
-"h": "b844f4382cd19e81af04065a21808625a150e78dcedd54e4cf9000806cc46f21",
+"h": "97516ae76eea79ecb1c4720efd63c1fa8542ff3b30eae44d5edc0f710b997d80",
 "lastmod": "2026-12-12"
 }
 }

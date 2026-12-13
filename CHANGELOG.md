@@ -1,7 +1,19 @@
 # Changelog
 
+## r255 (2026-12-13)
+- New intro: the team rises in, wordmark and claim, four facts (640 chapters with film, 23'000 exercises, 18 language certificates, free without account); 3.4 s, tap skips.
+- Home: dark hero with lime headline, team group picture, daily teacher greeting, card for the career check.
+- Berufs- und Studienwahl-Check (/berufswahl/): nine stages (interests, work style, logic, numbers, German, English or French, spatial, technical, memory and concentration), generated ability tasks, profile chart, ability bars, matches from 114 Swiss occupations and study fields.
+- Schule fürs Leben: new section «Berufswahl und Studium» with 12 guides and checklists.
+- Own design language: notebook dots, ink outlines with offset shadows, sticker labels, marker squiggle, torn-paper footer, sticker header states.
+- Flags on all language-certificate cards and pages.
+- Fix: app shell cache keys are stamped from file contents (29 were stale), so returning app users always load the newest scripts.
+- Films: new waist-up gesture drawings for all seven teachers (neutral, explaining, asking, pointing left, pointing right, tablet), each with five mouth shapes and blinking; the listening teacher stands in the neutral pose and thinking uses the asking pose, so both teachers keep the same framing. 294 files, checked against the package checksums.
+- Reactions (praise, surprise, greeting, stop, oops, farewell) keep the portrait close-up until their drawings are delivered.
+
 ## r254 (2026-12-12)
 - Teachers everywhere: a teacher card under the intro of 2,009 pages (the subject's teacher with portrait, a short tip and buttons to the film and to practice), a teacher tip before the mini quiz or chapter list on 935 pages, «Dein Lernteam» with all seven faces above the footer of every content page, and a daily teacher greeting on the home page.
+- Ask a question: the search understands questions («Was ist Osmose?», «Wie rechnet man Zinseszins?»), ignores question words, also searches chapter headings and key terms, and the matching teacher points to the chapter that explains it.
 - Livelier look: soft colour background, bigger headings, colourful chapter cards, wider subject pages with the film next to the intro on wide screens, a more compact film player, roomier chapter boxes.
 - Teacher faces: Alex's 16 talking and expression files replaced by a repaired set that changes only the mouth; blink frames of Lena, Marco and Dr. Kofi rebuilt (lenses were a flat brown patch); left-over dots next to Lena's and Maya's mouth removed in 18 files; new cache key so every visitor loads the repaired pictures.
 - Intro: the stick figures are replaced by the seven new teacher portraits side by side (no overlap, they shrink on narrow phones), a large white wordmark, a lime tagline and progress bar; header logo in the same bold font.

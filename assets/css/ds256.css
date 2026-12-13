@@ -1,0 +1,56 @@
+/* r256 – Stoffknacker signature: notebook paper, ink outlines, offset "print" shadows, stickers, lime marker */
+:root{--sk-ink:#141833;--sk-lime:#b8ff4a;--sk-vio:#7c5cff;--sk-cor:#ff7a59;--sk-aqua:#0ea5a4;--sk-paper:#fbfaff}
+body[data-ds]{background-image:radial-gradient(900px 420px at 0% -80px,rgba(236,231,255,.9) 0,rgba(236,231,255,0) 70%),radial-gradient(800px 380px at 100% 0,rgba(220,251,232,.9) 0,rgba(220,251,232,0) 65%),radial-gradient(rgba(20,24,51,.13) 1px,transparent 1.3px)!important;background-size:auto,auto,22px 22px!important;background-repeat:no-repeat,no-repeat,repeat!important;background-color:var(--sk-paper)!important}
+
+/* marker squiggle under section headings */
+body[data-ds] main h2:not(.skt-team-h):not([id^="skf"]):after{content:"";display:block;width:74px;height:10px;margin-top:6px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 74 10'%3E%3Cpath d='M2 6c6-5 10 3 16-1s10-4 16 0 10 3 16-1 10-3 22 1' fill='none' stroke='%23b8ff4a' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat}
+body[data-ds] main h1{text-shadow:none}
+
+/* stickers instead of pills */
+body[data-ds] .z-chip,body[data-ds] .z-tag,body[data-ds] .skl-tag,body[data-ds] nav.bc a,body[data-ds] .z-lvl,body[data-ds] .bw-chip,body[data-ds] .bw-tag,body[data-ds] .s253 a,body[data-ds] .bw-type{
+ border:2px solid var(--sk-ink)!important;border-radius:9px 13px 8px 12px!important;box-shadow:2.5px 2.5px 0 var(--sk-ink)!important;background:#fff!important;color:var(--sk-ink)!important;font-weight:800!important;transform:rotate(-1.2deg);transition:transform .14s,box-shadow .14s,background .14s;text-decoration:none!important}
+body[data-ds] .z-chip:nth-child(2n),body[data-ds] .z-tag:nth-child(2n),body[data-ds] nav.bc a:nth-child(2n),body[data-ds] .skl-tag:nth-child(2n),body[data-ds] .bw-chip:nth-child(2n){transform:rotate(1deg)}
+body[data-ds] .z-chip:hover,body[data-ds] nav.bc a:hover,body[data-ds] .z-tag:hover{transform:rotate(0) translate(-1px,-2px);box-shadow:4px 4px 0 var(--sk-ink)!important}
+body[data-ds] .z-chip[aria-pressed="true"]{background:var(--sk-lime)!important;transform:rotate(0) translate(2px,2px);box-shadow:.5px .5px 0 var(--sk-ink)!important}
+body[data-ds] .z-tag.mk{background:var(--sk-ink)!important;color:#fff!important;box-shadow:2.5px 2.5px 0 var(--sk-lime)!important}
+body[data-ds] .z-tag.ok{background:#e6ffd0!important}
+body[data-ds] nav.bc{gap:8px 10px}
+
+/* ink cards with offset print shadow */
+body[data-ds] ul.liste>li,body[data-ds] .l6-card,body[data-ds] .z-card,body[data-ds] .bw-car,body[data-ds] .bw-panel{border:2px solid var(--sk-ink)!important;border-radius:20px 24px 20px 22px!important;box-shadow:5px 5px 0 var(--c,var(--sk-vio))!important;background:#fff!important}
+body[data-ds] ul.liste>li:nth-child(5n+2){--c:var(--sk-aqua)}body[data-ds] ul.liste>li:nth-child(5n+3){--c:var(--sk-cor)}body[data-ds] ul.liste>li:nth-child(5n+4){--c:#9bd61f}body[data-ds] ul.liste>li:nth-child(5n+5){--c:#1c7ed6}
+body[data-ds] ul.liste>li:before{display:none}
+body[data-ds] ul.liste>li:hover,body[data-ds] .z-card:hover{transform:translate(-2px,-3px)!important;box-shadow:8px 8px 0 var(--c,var(--sk-vio))!important}
+
+/* buttons: chunky, inked, pressable */
+body[data-ds] main a.cta,body[data-ds] .skt-b,body[data-ds] .bw-btn{border:2px solid var(--sk-ink)!important;box-shadow:4px 4px 0 var(--sk-ink)!important;transition:transform .12s,box-shadow .12s!important}
+body[data-ds] main a.cta:hover,body[data-ds] .skt-b:hover,body[data-ds] .bw-btn:hover{transform:translate(-1px,-2px)!important;box-shadow:6px 6px 0 var(--sk-ink)!important}
+body[data-ds] main a.cta:active,body[data-ds] .skt-b:active,body[data-ds] .bw-btn:active{transform:translate(3px,3px)!important;box-shadow:1px 1px 0 var(--sk-ink)!important}
+body[data-ds] .skt-b2{box-shadow:4px 4px 0 var(--sk-lime)!important}
+
+/* teacher cards in the same print style */
+body[data-ds] .skt-hero{border:2px solid var(--sk-ink)!important;box-shadow:6px 6px 0 var(--ta)!important;border-radius:26px 30px 26px 28px!important}
+body[data-ds] .skt-tip{border:2px solid var(--sk-ink)!important;box-shadow:4px 4px 0 var(--ta)!important}
+body[data-ds] .skt-say{border:2px solid var(--sk-ink);box-shadow:3px 3px 0 rgba(20,24,51,.14)}
+body[data-ds] .skt-say:after{right:-11px;border-left-color:var(--sk-ink)}
+body[data-ds] .skt-who b{background:linear-gradient(transparent 58%,var(--sk-lime) 58%,var(--sk-lime) 90%,transparent 90%)}
+
+/* signature sparkle on the team heading + sticker stamp */
+body[data-ds] .skt-team-h:before{content:"";display:inline-block;width:.9em;height:.9em;margin-right:.3em;vertical-align:-.08em;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 1c.9 4.6 3.4 7.1 8 8-4.6.9-7.1 3.4-8 8-.9-4.6-3.4-7.1-8-8 4.6-.9 7.1-3.4 8-8z' fill='%23b8ff4a' stroke='%23141833' stroke-width='1.6'/%3E%3C/svg%3E") no-repeat center/contain}
+
+/* footer: torn-paper top edge */
+body[data-ds] footer.kf{position:relative;margin-top:34px}
+body[data-ds] footer.kf:before{content:"";position:absolute;left:0;right:0;top:-15px;height:16px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 16' preserveAspectRatio='none'%3E%3Cpath d='M0 16L0 9 5 4 10 10 16 3 22 9 28 2 34 8 40 4 40 16z' fill='%230b1026'/%3E%3C/svg%3E") repeat-x;background-size:40px 16px}
+
+@media (prefers-reduced-motion:reduce){body[data-ds] .z-chip,body[data-ds] .z-tag,body[data-ds] nav.bc a{transform:none!important}}
+
+/* header: inked sticker states instead of rounded pills */
+html:root body[data-ds] header.k.kh nav.kh-nav a{border-radius:10px 13px 9px 12px!important;border:2px solid transparent!important}
+html:root body[data-ds] header.k.kh nav.kh-nav a:hover{background:#fff!important;border-color:var(--sk-ink)!important;box-shadow:2.5px 2.5px 0 var(--sk-ink)}
+html:root body[data-ds] header.k.kh nav.kh-nav a[aria-current]{background:var(--sk-lime)!important;color:var(--sk-ink)!important;border-color:var(--sk-ink)!important;box-shadow:2.5px 2.5px 0 var(--sk-ink);transform:rotate(-1.5deg)}
+html body[data-ds] header.k.kh .kh-app,html body[data-ds] header.k.kh .kh-m>summary{border:2px solid var(--sk-ink)!important;border-radius:12px 14px 11px 13px!important;box-shadow:3px 3px 0 var(--sk-ink)!important}
+html body[data-ds] header.k.kh .kh-ico{border:2px solid var(--sk-ink)!important;border-radius:12px!important;box-shadow:2.5px 2.5px 0 var(--sk-ink)!important}
+/* stats in dark heroes: stamped badges */
+body[data-ds] .z-stats li{border:2px solid var(--sk-lime)!important;border-radius:10px 14px 9px 13px!important;background:rgba(184,255,74,.08)!important;transform:rotate(-1deg)}
+body[data-ds] .z-stats li:nth-child(2n){transform:rotate(1.2deg)}
+body[data-ds] .z-stats b{color:var(--sk-lime)!important}
