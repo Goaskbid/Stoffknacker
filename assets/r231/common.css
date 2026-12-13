@@ -1,4 +1,4 @@
-.sk231-practice,.sk231-planner{background:#fffaf0;color:#202b31;border:1px solid #a58a46;border-radius:14px;padding:clamp(16px,3vw,30px);margin:2rem 0;font-family:Arial,sans-serif;line-height:1.6}
+.sk231-practice,.sk231-planner{background:#fffaf0;color:#202b31;border:1px solid #a58a46;border-radius:14px;padding:clamp(16px,3vw,30px);margin:2rem 0;font-family:Public Sans,Arial,sans-serif;line-height:1.6}
 .sk231-stage{display:grid;grid-template-columns:minmax(100px,180px) minmax(0,1fr);gap:22px;align-items:start}
 .sk231-teacher{width:100%;height:auto;max-width:180px;object-fit:contain;border-radius:50%}
 .sk231-board{min-width:0;background:white;border:2px solid #405650;border-radius:8px;padding:20px}

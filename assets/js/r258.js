@@ -50,7 +50,7 @@ function open(id){var t=T[id];if(!t)return;css();close();
  '<a class="tp8-go" href="'+prep+'">Test bald? Mit '+t[0]+' vorbereiten</a>'+
  (t[4]?'<a class="tp8-go tp8-go2" href="'+film+'">Erklärfilm mit '+t[0]+' ansehen</a>':'<a class="tp8-go tp8-go2" href="/pruefungsvorbereitung/">Alle Prüfungen ansehen</a>')+
  '<p class="tp8-h">'+(t[4]?"Fächer":"Weiter")+'</p><ul class="tp8-l">'+t[3].map(function(x){return'<li><a href="'+x[1]+'">'+x[0]+'</a></li>'}).join("")+'</ul>'+
- '<p class="tp8-n">Gezeichnete KI-Lehrfigur, keine echte Lehrperson.</p></div>';
+ '</div>';
  document.body.appendChild(bg);cur=bg;document.addEventListener("keydown",esc,true);
  bg.addEventListener("click",function(e){if(e.target===bg||e.target.closest(".tp8-x"))close()});
  var x=bg.querySelector(".tp8-x");try{x.focus({preventScroll:true})}catch(e){}
@@ -73,7 +73,6 @@ function hotspots(){[].forEach.call(document.querySelectorAll('img[src*="team-25
   hs.style.cssText="left:"+(r.left-hr.left)+"px;top:"+(r.top-hr.top)+"px;width:"+r.width+"px;height:"+r.height+"px;right:auto;bottom:auto";
   var sig=ord.join();if(hs.dataset.sig===sig)return;hs.dataset.sig=sig;
   hs.innerHTML=ord.map(function(k,i){return'<button type="button" data-tp="'+k+'" style="left:'+(c0+i*st-w/2)+'%;width:'+w+'%"><span>'+T[k][0]+'</span><b class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">'+T[k][0]+': '+T[k][1]+'</b></button>'}).join("")}
- if(host.matches('a.h256-art')&&!document.querySelector('.tp8-ki')){var ki=document.createElement('p');ki.className='tp8-ki';ki.textContent='Unser Lernteam: gezeichnete KI-Lehrfiguren. Tippe auf eine Figur.';host.parentNode.insertBefore(ki,host)}
  draw();img.addEventListener("load",draw);addEventListener("resize",draw);setTimeout(draw,800)});
  // the name list under the banner opens the card too
  [].forEach.call(document.querySelectorAll(".skt-team li a"),function(a,i){var k=["lena","sophie","alex","marco","maya","dr-kofi","frau-keller"][i];if(k&&!a.dataset.tp){a.dataset.tp=k;a.setAttribute("href","#lernteam-"+k)}})}

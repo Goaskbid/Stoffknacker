@@ -108,7 +108,7 @@ async def main():
                 if bad in txt:FAIL.append(f'app lesson {cid}: shows «{bad}»')
             if errs:FAIL.append(f'app lesson {cid} JS error: {errs[0]}')
             await pg.close()
-        # explainer film: German device voice speaks every cue; without a German voice the recording plays
+        # explainer film: the recorded soundtrack plays, with or without a device voice (r259)
         MOCK="""(()=>{const V=[{name:'Anna',lang:'de-DE',localService:true},{name:'Markus',lang:'de-DE',localService:true},{name:'Alice',lang:'it-IT',localService:true}];window.__sp=[];let tm=0;
 Object.defineProperty(window,'speechSynthesis',{value:{getVoices:()=>V,addEventListener(){},speak(u){window.__sp.push([u.text,u.lang]);tm=setTimeout(()=>u.onend&&u.onend(),25*u.text.length)},cancel(){clearTimeout(tm)}}});
 window.SpeechSynthesisUtterance=function(t){this.text=t}})()"""
@@ -125,12 +125,12 @@ window.SpeechSynthesisUtterance=function(t){this.text=t}})()"""
                 await st.dispatch_event('click')
                 for k in range(240):
                     await pg.wait_for_timeout(500)
-                    if await pg.locator('.sks.done').count() or (mode=='fallback' and k>=6):break
+                    if await pg.locator('.sks.done').count() or k>=6:break
                 if mode=='voice':
-                    n=await pg.evaluate('window.__sp.length');dev=await pg.locator('.sks-dev').count()
-                    if not dev or n<3:FAIL.append(f'film on {u}: German device voice not used ({n} phrases)')
-                    if mp3:FAIL.append(f'film on {u}: recording downloaded although a German device voice exists')
-                    if not await pg.locator('.sks.done').count():FAIL.append(f'film on {u}: does not finish with device voice')
+                    # r259: Anton wants the recorded human-sounding soundtrack, never the robot device voice
+                    n=await pg.evaluate('window.__sp.length')
+                    if not mp3:FAIL.append(f'film on {u}: recorded soundtrack not played although it exists')
+                    if n:FAIL.append(f'film on {u}: device voice spoke {n} phrases instead of the recording')
                 else:
                     if not mp3:FAIL.append(f'film on {u}: no German device voice and the recording is not loaded')
                 if errs:FAIL.append(f'film JS error on {u}: {errs[0]}')

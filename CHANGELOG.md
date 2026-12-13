@@ -1,5 +1,16 @@
 # Changelog
 
+## r259 (2026-12-13)
+- Trainieren (/trainieren/): practice in many question forms for every subject (choice, true/false, typing, calculating, ordering, matching, multiple choice, find the mistake) and, for English, French, Italian and Spanish, vocabulary, sentence tiles, gaps, replies, listening and speaking. 22,605 questions in the trainer.
+- Listening uses recorded natural voices (no device voice for foreign languages). Speaking uses the browser's speech recognition, only after the learner switches it on.
+- Adaptive next question: the trainer tracks strengths and weaknesses per subject, chapter, skill and question form and picks the next question at the right difficulty, repeats mistakes and spaces reviews.
+- Mein Stand (/mein-stand/): strengths, weaknesses, missing topics, language skill radar, accuracy by question form and a 12-week activity chart.
+- Learning progress is kept as long as the browser allows: local storage, IndexedDB and a small 3-year cookie, persistent storage requested, export and import as a file.
+- Teachers: AI wording removed from every page; one plain footer line states that the team consists of drawn AI characters with computer voices.
+- Films: recorded voices are back as the main soundtrack; no italics anywhere; film boards use the site fonts.
+- Home: no more blink for returning visitors (the page no longer reloads into the app on the second visit; the simple home is decided before the first paint). Intro closes with a smooth wipe instead of a hard cut.
+- Question audit, round 2: notation fixed in 306 questions, 694 too-short explanations replaced by step-by-step solutions, typos fixed, 30 broken ordering items excluded.
+
 ## r258 (2026-12-13)
 - Intro rebuilt: no more blink. It is solid from the first frame (the old fade-in let the home page shine through on slower phones) and it no longer replays after a reload or after the first tap on the home page. Real animation: the book logo opens, the wordmark drops in letter by letter, all seven teachers pop up one by one, switch to a greeting gesture and blink, a squiggle draws itself under the claim. Text cut to wordmark, claim and «Film. Üben. Kurztest. Gratis.». The animation waits until the drawings are loaded. Phones: the team in two big rows.
 - Teachers are clickable everywhere: the team picture on the home page and in «Dein Lernteam», the teacher cards on content pages, the tips, and the teachers in the intro. A tap opens the teacher's card: the teacher talks (mouth moves, blinks), subjects, «Test bald? Mit … vorbereiten», film link.
@@ -7,7 +18,7 @@
 - Diagrams readable: step-by-step flows are stacked vertically unless the card is wide enough for columns of about 200 px, so words are no longer broken into syllables; no hyphenation inside diagrams; numbers like 24 000 and «= − 20 000» never break across lines; bar values get thousands spaces; trees, matrices and cycles adapt to the card width.
 - Home: taps on teacher hotspots, the guide and the goal tiles work instantly instead of loading the app shell first.
 - Text audit of all 2,775 pages: chapter pages no longer repeat themselves (summary that repeated the intro word for word removed on 14 chapters, intros cut where the same text follows, «Das Wichtigste» merged into the learning poster on 245 chapters, 517 repeated paragraphs removed); 31 poster sentences that were cut off after a number or abbreviation («an die 2.») completed; release codes (r243, r234, r258) removed from the quality pages and the facts page; teacher card removed from the 961 audit reports; technical and filler sentences removed («Stimme und Musik entstehen direkt in deinem Browser» on 886 pages, «Im Erklärfilm siehst du das Wichtigste zuerst ganz einfach» on 105 pages, «auch ohne JavaScript lesbar», stale «Neu:» labels); wrong «nicht nicht» in two French explanations fixed.
-- Home: visible note «gezeichnete KI-Lehrfiguren» above the team picture.
+- Home: visible note «gezeichnete KI-Lehrfiguren» above the team picture (moved to the footer in r259).
 
 ## r257 (2026-12-13)
 - Simple first, depth on demand: the home page shows the headline, one search box, the team and six big goals («Was hast du vor?»); everything else sits behind «Alles auf Stoffknacker entdecken». Home went from about 12,700 to about 4,400 pixels on a phone.

@@ -38,11 +38,11 @@ var ST={kern:["Den Kern verstehen",5,function(i){return U(i)+"#sk-kern"}],film:[
  bsp:["Beispiele durchrechnen",10,function(i){return U(i)+"#sk-beispiele"}],u5:["5 Aufgaben üben",10,function(i){return"/#uebung/"+encodeURIComponent(i)+"/5"}],
  fehler:["Typische Fehler anschauen",3,function(i){return U(i)+"#sk-fehler"}],quiz:["Mini-Quiz machen",5,function(i){return U(i)+"#sk-quiz"}],
  test:["Kapiteltest wie in der Prüfung",15,function(i){return"/#chaptertest/"+encodeURIComponent(i)}],profi:["Profi-Runde: schwerere Fragen",10,function(i){return U(i)+"#skp-h"}],
- wichtig:["Spickzettel lesen: das Wichtigste",5,function(i){return U(i)+"#sk-wichtig"}],merk:["Merkhilfe einprägen",2,function(i){return U(i)+"#sk-merk"}]};
-var PL={"1":[["Heute",["film","kern","u5","fehler","test"]],["Am Testtag, vor dem Frühstück",["wichtig","merk"]]],
- "3":[["Tag 1: verstehen",["film","kern","bsp"]],["Tag 2: üben",["u5","fehler","quiz"]],["Tag 3: prüfen",["test","wichtig","merk"]]],
- "7":[["Tag 1: verstehen",["film","kern"]],["Tag 2: Beispiele",["bsp","u5"]],["Tag 3: kurz testen",["quiz"]],["Tag 4: Fehler ausmerzen",["fehler","u5"]],["Tag 5: Generalprobe",["test"]],["Tag 6: vertiefen",["profi"]],["Tag 7: auffrischen",["wichtig","merk"]]],
- "14":[["Woche 1, Tag 1: verstehen",["film","kern"]],["Woche 1, Tag 3: Beispiele",["bsp","u5"]],["Woche 1, Tag 5: kurz testen",["quiz","fehler"]],["Woche 2, Tag 1: üben",["u5","profi"]],["Woche 2, Tag 3: Generalprobe",["test"]],["Woche 2, Tag 5: wiederholen",["quiz","u5"]],["Am Tag vor dem Test",["wichtig","merk"]]]};
+ wichtig:["Spickzettel lesen: das Wichtigste",5,function(i){return U(i)+"#sk-wichtig"}],merk:["Merkhilfe einprägen",2,function(i){return U(i)+"#sk-merk"}],mix:["Gemischt trainieren: 10 Aufgaben",8,function(i){return"/trainieren/?k="+encodeURIComponent(i)}]};
+var PL={"1":[["Heute",["film","kern","mix","fehler","test"]],["Am Testtag, vor dem Frühstück",["wichtig","merk"]]],
+ "3":[["Tag 1: verstehen",["film","kern","bsp"]],["Tag 2: üben",["u5","mix","fehler"]],["Tag 3: prüfen",["test","wichtig","merk"]]],
+ "7":[["Tag 1: verstehen",["film","kern"]],["Tag 2: Beispiele",["bsp","u5"]],["Tag 3: kurz testen",["quiz"]],["Tag 4: Fehler ausmerzen",["fehler","mix"]],["Tag 5: Generalprobe",["test"]],["Tag 6: vertiefen",["profi"]],["Tag 7: auffrischen",["wichtig","merk"]]],
+ "14":[["Woche 1, Tag 1: verstehen",["film","kern"]],["Woche 1, Tag 3: Beispiele",["bsp","u5"]],["Woche 1, Tag 5: kurz testen",["quiz","fehler"]],["Woche 2, Tag 1: üben",["u5","profi"]],["Woche 2, Tag 3: Generalprobe",["test"]],["Woche 2, Tag 5: wiederholen",["quiz","mix"]],["Am Tag vor dem Test",["wichtig","merk"]]]};
 var DAYOFF={"1":[0,1],"3":[0,1,2],"7":[0,1,2,3,4,5,6],"14":[0,2,4,7,9,11,13]};
 function dlabel(off){var d=new Date();d.setDate(d.getDate()+off);return["So","Mo","Di","Mi","Do","Fr","Sa"][d.getDay()]+" "+d.getDate()+"."+(d.getMonth()+1)+"."}
 function build(p){var out=[];PL[p.d].forEach(function(day,di){var st=[];p.c.forEach(function(id){if(chap(id))day[1].forEach(function(k){st.push([k,id])})});out.push({t:day[0],o:DAYOFF[p.d][di],s:st})});return out}
