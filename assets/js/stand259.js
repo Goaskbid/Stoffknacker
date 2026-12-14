@@ -14,6 +14,7 @@ var CSS='#ms9{margin:14px 0 30px;max-width:960px;font-family:"Public Sans",syste
 '.m9-svg{width:100%;height:auto;display:block}.m9-lg{display:flex;flex-wrap:wrap;gap:12px;font-size:13px;color:#4a4f68;margin:6px 0 0}.m9-lg i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px;vertical-align:-1px}'+
 '.m9-btns{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0 0}.m9-btn{display:inline-flex;align-items:center;min-height:46px;padding:0 16px;border:2px solid #141833;border-radius:13px 15px 12px 14px;background:#fff;font:800 15px "Public Sans";color:#141833!important;cursor:pointer;text-decoration:none!important;box-shadow:3px 3px 0 #141833}.m9-btn.p{background:#b8ff4a}'+
 '.m9-empty{text-align:center;padding:10px}.m9-empty img{width:120px;height:120px;object-fit:contain}.m9-ok{color:#1e6b3f;font-weight:800}.m9-warn{color:#a3302a;font-weight:800}'+
+'.m9-stk{display:flex}.m9-stk i{border-radius:0}.m9-stk i:first-child{border-radius:7px 0 0 7px}.m9-h3{margin:16px 0 8px;font:800 17px/1.2 "Bricolage Grotesque","Public Sans"}.m9-lpn{grid-template-columns:minmax(0,1fr) auto}.m9-lpx{margin:10px 0 16px;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}.m9-lpx .m9-btn{min-height:40px;font-size:14px;justify-content:center}.m9-lpa{display:block;font-weight:800}'+
 '@media(max-width:700px){.m9-tiles{grid-template-columns:1fr 1fr}.m9-2{grid-template-columns:1fr}.m9-row{grid-template-columns:minmax(0,1fr) 30% 44px}}';
 var st=document.createElement("style");st.textContent=CSS;document.head.appendChild(st);
 function subjName(s){var x=IDX.subjects.filter(function(a){return a.s===s})[0];return x?x.n:s}
@@ -47,7 +48,7 @@ function render(){var p=SKLearn.learn(),sk=p.sk||{},it=p.it||{},t=today();
  // gaps
  var gaps=subs.map(function(x){var S=IDX.subjects.filter(function(a){return a.s===x.s})[0];if(!S)return null;var miss=S.ch.filter(function(c){return!sk["c:"+x.s+"/"+c[0]]});return{s:x.s,n:S.n,miss:miss,tot:S.ch.length}}).filter(function(x){return x&&x.miss.length});
  if(gaps.length)h+='<section class="m9-card"><h2>Lücken</h2><p>Kapitel in deinen Fächern, zu denen du noch keine einzige Aufgabe gelöst hast.</p><div class="m9-rows">'+gaps.map(function(g){return'<div class="m9-row"><span>'+esc(g.n)+'<small>'+g.miss.slice(0,3).map(function(c){return esc(c[1])}).join(" · ")+(g.miss.length>3?' und '+(g.miss.length-3)+' weitere':'')+'</small><a class="m9-go" href="/trainieren/?r='+encodeURIComponent("S:"+g.s+":"+g.miss[0][0])+'">Erste Lücke üben →</a></span>'+bar(pc(1-g.miss.length/g.tot),LIME)+'<span class="m9-v">'+(g.tot-g.miss.length)+'/'+g.tot+'</span></div>'}).join("")+'</div></section>';
- h+=storageCard(p);R.innerHTML=h;wireStore()}
+ h+='<div id="m9-lp"></div>';h+=storageCard(p);R.innerHTML=h;wireStore();lpLoad()}
 function radar(labels,vals){var W=320,Hh=300,cx=160,cy=150,r=105,n=labels.length;function pt(i,f){var a=-Math.PI/2+i*2*Math.PI/n;return[cx+Math.cos(a)*r*f,cy+Math.sin(a)*r*f]}
  var g='<svg class="m9-svg" viewBox="0 0 '+W+' '+Hh+'" role="img" aria-label="Fertigkeiten: '+labels.map(function(l,i){return l+" "+(vals[i].n?vals[i].m+" %":"keine Daten")}).join(", ")+'">';
  [.25,.5,.75,1].forEach(function(f){g+='<polygon points="'+labels.map(function(_,i){return pt(i,f).join(",")}).join(" ")+'" fill="none" stroke="#dfe2ee" stroke-width="1"/>'});
@@ -73,4 +74,25 @@ function wireStore(){var m=R.querySelector(".m9-msg");R.onclick=function(e){var 
 var kh=document.querySelector("main .skt-hero");if(kh)kh.remove();
 R.innerHTML='<p>Einen Moment …</p>';
 Promise.all([fetch("/assets/data/drill/index.json").then(function(r){return r.json()}),window.SKLearn?SKLearn.ready:Promise.resolve()]).then(function(a){IDX=a[0];SKLearn.persist().then(function(){render()});render()}).catch(function(){R.innerHTML='<p>Dein Stand konnte nicht geladen werden. Bitte lade die Seite neu.</p>'});
+
+/* r261: official curriculum goals (Lehrplanziele) mapped onto the learner's chapter results */
+var LP=null,LPX=null;
+function lpLoad(){if(LP)return lpRender();fetch("/assets/data/lehrplan.json").then(function(r){return r.json()}).then(function(d){LP=d;lpRender()}).catch(function(){})}
+function lpShort(t){t=String(t);var i=t.indexOf(":"),a=i>8&&i<90?t.slice(0,i):"",b=(a?t.slice(i+1):t).trim();if(b.length>110)b=b.slice(0,b.lastIndexOf(" ",105))+" …";return a?'<b class="m9-lpa">'+esc(a)+'</b>'+esc(b):esc(b)}
+function lpState(sk,g){var mn=1,any=0,all=1;g[3].forEach(function(c){var s=sk["c:"+c];if(s&&s[1]>0)any=1;if(!s||s[1]<3)all=0;else mn=Math.min(mn,sig(s[0]))});return all&&mn>=.7?2:any?1:0}
+function lpRender(){var box=document.getElementById("m9-lp");if(!box||!LP)return;var sk=(SKLearn.learn().sk)||{},keys=Object.keys(LP);
+ if(!LPX){var best=null;keys.forEach(function(k){var n=LP[k].g.filter(function(g){return lpState(sk,g)>0}).length;if(!best||n>best.n)best={k:k,n:n}});LPX=best&&best.n?best.k:(keys.indexOf("pass")>=0?"pass":keys[0])}
+ var E=LP[LPX],fa={},tot=[0,0,0],open=[];
+ E.g.forEach(function(g){var st=lpState(sk,g);tot[st]++;var f=g[1].replace(/\s*\(.*\)$/,"");(fa[f]=fa[f]||[0,0,0])[st]++;if(st<2)open.push({g:g,st:st})});
+ var rows=Object.keys(fa).map(function(f){var a=fa[f],n=a[0]+a[1]+a[2];return{f:f,a:a,n:n,r:(a[2]*2+a[1])/(2*n)}}).sort(function(x,y){return y.r-x.r||y.n-x.n});
+ var C2="#5b3df5",C1="#b4a6ff";
+ function stack(a,n){return'<div class="m9-bar m9-stk" aria-hidden="true">'+(a[2]?'<i style="width:'+(100*a[2]/n)+'%;background:'+C2+'"></i>':"")+(a[1]?'<i style="width:'+(100*a[1]/n)+'%;background:'+C1+'"></i>':"")+'</div>'}
+ open.sort(function(x,y){return y.st-x.st});var nxt=open.filter(function(o){return o.st===1}).slice(0,2).concat(open.filter(function(o){return o.st===0}).slice(0,3)).slice(0,4);
+ var h='<section class="m9-card"><h2>Lehrplan: so weit bist du</h2><p>Jedes Ziel aus dem offiziellen Lehrplan ist mit den passenden Kapiteln verknüpft. Sicher heisst: in allen zugehörigen Kapiteln mindestens drei Antworten und rund 70 % richtig.</p>'+
+ '<div class="m9-btns m9-lpx" role="group" aria-label="Prüfung wählen">'+keys.map(function(k){return'<button type="button" class="m9-btn'+(k===LPX?" p":"")+'" data-lp="'+k+'" aria-pressed="'+(k===LPX)+'">'+esc(LP[k].n)+'</button>'}).join("")+'</div>'+
+ '<div class="m9-tiles m9-lpt"><div class="m9-t"><b>'+tot[2]+'</b><span>Ziele sicher</span></div><div class="m9-t"><b>'+tot[1]+'</b><span>Ziele angefangen</span></div><div class="m9-t"><b>'+tot[0]+'</b><span>Ziele offen</span></div><div class="m9-t"><b>'+E.g.length+'</b><span>Ziele im Lehrplan</span></div></div>'+
+ '<div class="m9-rows">'+rows.map(function(x){return'<div class="m9-row"><span>'+esc(x.f)+'<small>'+x.a[2]+' sicher · '+x.a[1]+' angefangen · '+x.a[0]+' offen</small></span>'+stack(x.a,x.n)+'<span class="m9-v">'+x.n+'</span></div>'}).join("")+'</div>'+
+ '<div class="m9-lg"><span><i style="background:'+C2+'"></i>sicher</span><span><i style="background:'+C1+'"></i>angefangen</span><span><i style="background:#e7e9f3"></i>offen</span></div>'+
+ (nxt.length?'<h3 class="m9-h3">Als Nächstes</h3><div class="m9-rows">'+nxt.map(function(o){var c=o.g[3][0].split("/")[1];return'<div class="m9-row m9-lpn"><span title="'+esc(o.g[2])+'">'+lpShort(o.g[2])+'<small>'+esc(o.g[1])+' · '+(o.st?"angefangen":"noch nicht geübt")+'</small></span><a class="m9-btn" href="/trainieren/?k='+encodeURIComponent(c)+'">Üben</a></div>'}).join("")+'</div>':'<p class="m9-ok">Alle Ziele dieses Lehrplans sitzen. Stark!</p>')+'</section>';
+ box.innerHTML=h;[].forEach.call(box.querySelectorAll("[data-lp]"),function(b){b.onclick=function(){LPX=b.getAttribute("data-lp");lpRender()}})}
 })();

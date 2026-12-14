@@ -14,7 +14,7 @@ var idb=null;function openDB(){if(idb)return idb;idb=new Promise(function(res){t
 function idbSet(k,v){return openDB().then(function(db){if(!db)return;return new Promise(function(res){try{var t=db.transaction(OS,"readwrite");t.objectStore(OS).put(v,k);t.oncomplete=res;t.onerror=res}catch(e){res()}})})}
 function idbGet(k){return openDB().then(function(db){if(!db)return null;return new Promise(function(res){try{var r=db.transaction(OS).objectStore(OS).get(k);r.onsuccess=function(){res(r.result==null?null:r.result)};r.onerror=function(){res(null)}}catch(e){res(null)}})})}
 // essentials -> cookie (small, rolling 3-year expiry)
-function backupEss(){var o={};ESS.forEach(function(k){var v=ls(k);if(v!=null&&v.length<1500)o[k]=v});var s=b64e(JSON.stringify(o));if(s.length<3500)setC("sk_e",s)}
+function backupEss(){var o={},c=getC("sk_e"),prev=null;try{prev=c?JSON.parse(b64d(c)||"null"):null}catch(e){}ESS.forEach(function(k){var v=ls(k);if(v==null&&prev&&prev[k]!=null)v=prev[k];if(v!=null&&v.length<1500)o[k]=v});var s=b64e(JSON.stringify(o));if(s.length<3500)setC("sk_e",s)}
 function restoreEss(){var c=getC("sk_e");if(!c)return;var o=null;try{o=JSON.parse(b64d(c)||"null")}catch(e){}if(!o)return;Object.keys(o).forEach(function(k){if(ESS.indexOf(k)>=0&&ls(k)==null)ls(k,o[k])})}
 // learning data: compact profile summary in a second cookie, full data in localStorage + IndexedDB
 function summary(d){var s={};if(d&&d.sk)Object.keys(d.sk).forEach(function(k){if(/^(s|L):/.test(k)){var x=d.sk[k];s[k]=[Math.round(x[0]*100)/100,x[1],x[2]]}});return s}

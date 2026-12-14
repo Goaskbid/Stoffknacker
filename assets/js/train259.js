@@ -77,7 +77,9 @@ function planSubject(subj,chap){var items=BANK[subj].items.filter(function(it){r
  due.slice(0,4).forEach(function(it){out.push(it);used[it.i]=1});
  var rest=items.filter(function(it){return!used[it.i]}).map(function(it){return[score(it),it]}).sort(function(a,b){return b[0]-a[0]}).map(function(x){return x[1]});
  var byF={};rest.forEach(function(it){(byF[it.t]=byF[it.t]||[]).push(it)});var fc={};out.forEach(function(it){fc[it.t]=(fc[it.t]||0)+1});Object.keys(byF).sort(function(){return Math.random()-.5}).forEach(function(f){if(out.length<10&&!fc[f]){out.push(byF[f].shift());fc[f]=1}});for(var i=0;i<rest.length&&out.length<10;i++){var it=rest[i];if(out.indexOf(it)>=0)continue;if((fc[it.t]||0)>=3)continue;out.push(it);fc[it.t]=(fc[it.t]||0)+1}for(var j=0;j<rest.length&&out.length<10;j++){if(out.indexOf(rest[j])<0)out.push(rest[j])}
- return shuf(out).map(function(it){return subjQ(it,subj)})}
+ return shuf(out).map(function(it){return subjQ(lbx(it),subj)})}
+/* r261: where the right option is clearly the longest, the question is asked as "Stimmt diese Antwort?" with one option, so length gives nothing away */
+function lbx(it){if(it.t!=="mc"||!it.lb||!Array.isArray(it.o))return it;var c=Math.random()<.5,w=it.o.map(function(_,i){return i}).filter(function(i){return i!==it.a}),k=c?it.a:w[Math.floor(Math.random()*w.length)],x={};for(var p in it)x[p]=it[p];x.t="tf";x.k="Stimmt diese Antwort?";x.p=it.p+" Antwort: «"+it.o[k]+"»";x.o=["Richtig","Falsch"];x.a=c?0:1;x.e=(c?"Richtig. ":"Falsch. Richtig ist «"+it.o[it.a]+"». ")+(it.e||"");return x}
 function planLang(code){var th=sk("L:"+code)[0],forms=[["vpick","wort"],["vrev","wort"],["vmatch","wort"],["tiles","satz"],["tilesde","satz"],["gap","gram"],["reply","dialog"]];
  var bcp=LANG[code].bcp;if(OPT.listen&&LANG[code].have&&LANG[code].have.size)forms=forms.concat([["lpick","hoer"],["ltype","hoer"],["ltf","hoer"]].concat(LANG[code].words?[["vlisten","hoer"],["vspell","hoer"]]:[]));
  if(OPT.speak&&SR)forms.push(["speak","sprech"],["speak","sprech"]);

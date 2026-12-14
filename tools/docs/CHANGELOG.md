@@ -1,5 +1,16 @@
 # Changelog
 
+## r262 (2026-12-14)
+- Quiz and practice films: natural recorded voices for all 1,272 films, including the answer options (read aloud as before). The recordings are delivered with the Cloudflare deploy; on GitHub Pages the films keep the device voice.
+- Films and lesson-page mini-quizzes: where the right option was clearly the longest, the question is asked as «Stimmt das?» with one option shown (706 film questions, 646 mini-quiz questions on pages, 2,502 in the quiz data).
+- Prepared Cloudflare deploy workflow (tools/cloudflare/sk-cloudflare.yml) that adds the voice pack from the GitHub Release «stimme-v1».
+
+## r261 (2026-12-14)
+- Mein Stand: new section «Lehrplan: so weit bist du». The 1,111 official curriculum goals (Passerelle, Berufsmaturität, FMS, SMP, Gymnasium) are linked to the trainer chapters and show which goals are sure, started or still open, per subject, with the next goals to practise.
+- Trainer: questions that appeared twice with the same wording are asked only once.
+- Trainer: where the right option is clearly the longest, the question is asked as «Stimmt diese Antwort?» with one option, so the length of an answer gives nothing away.
+- Quiz and practice films: the player can now play recorded voices (natural voices, exact timing, falls back to the previous behaviour when no recording is available).
+
 ## r260 (2026-12-14)
 - Cloudflare preparation: the security headers now allow the microphone for stoffknacker.com itself, so the opt-in speaking exercises keep working once Cloudflare applies the headers. Camera, location, payment and USB stay blocked.
 - Developer notes (AGENTS.md, README.md, CHANGELOG.md) are no longer published on the website; they sit in the unpublished tools folder.
