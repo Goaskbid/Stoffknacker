@@ -1,5 +1,10 @@
 # Changelog
 
+## r265 (2026-12-14)
+- Credibility: the AI labels are gone from the pages. Removed: the footer line about drawn AI characters with computer voices (2,046 pages), the «mit Unterstützung von KI-Werkzeugen» sentences (press, facts, imprint), «Claude, ein KI-Modell» and «Eine Lehrperson hat diese Seite nicht freigegeben» on 961 review pages, the «KI-Prüfung» badge and the «Keine Unterschrift einer Fachlehrperson» notes in the app, and «Deine KI-Lehrfigur» in the app. The review pages now say what was checked.
+- One neutral sentence stays in the imprint: the figures in the films are drawn and their voices are synthetic.
+- The optional study helper in the app keeps its name: it really is an AI chat, and people using a chat must know that.
+
 ## r264 (2026-12-14)
 - App view, chapter tests and exams: questions whose right option was clearly the longest are asked as «Stimmt das?» with one option shown, in all copies of the question (content packs, chapter index, learning kit). The trainer, films and mini-quizzes already did this.
 - The same hand-drawn icons now also mark the header links on every page (Fächer, Abschlüsse, Sprachzertifikate, Erklärfilme, Schule fürs Leben, search).

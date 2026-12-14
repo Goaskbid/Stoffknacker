@@ -50,7 +50,7 @@ async def main():
         pg=await ctx.new_page();errs=[];pg.on('pageerror',lambda e:errs.append(str(e)[:120]))
         await pg.goto(U+'/');await pg.wait_for_timeout(2500)
         t=await pg.evaluate('document.body.innerText')
-        if 'KI-Lehrfigur' not in t:FAIL.append('home: AI label for teacher characters not visible')
+        if 'KI-Lehrfigur' in t:FAIL.append('home: AI label visible (owner rule: no AI labels in pages)')
         await pg.evaluate("localStorage.setItem('sk-erstbesuch-v1','1')")
         await pg.goto(U+'/#learn');await pg.wait_for_timeout(3000)
         if await pg.evaluate("document.body.innerText.length")<500:FAIL.append('app #learn renders almost nothing')
