@@ -1,5 +1,16 @@
 # Changelog
 
+## r264 (2026-12-14)
+- App view, chapter tests and exams: questions whose right option was clearly the longest are asked as «Stimmt das?» with one option shown, in all copies of the question (content packs, chapter index, learning kit). The trainer, films and mini-quizzes already did this.
+- The same hand-drawn icons now also mark the header links on every page (Fächer, Abschlüsse, Sprachzertifikate, Erklärfilme, Schule fürs Leben, search).
+- Trainer: the page starts with the choice of subject or language; settings and explanations come after it. Shorter intro.
+
+## r263 (2026-12-14)
+- Calm start: returning learners are no longer switched to the app view while the page loads (that showed a second start screen over the first and then a jump). The start page stays, with its intro; the app takes over on the first tap, as for everyone.
+- A new version no longer reloads an open page: pages always come fresh from the server, so the reload only caused a visible jump.
+- Team picture: the name labels and the clickable teacher cards work again on every page (their styles were only loaded after a card had been opened, which left a large gap and plain labels).
+- Main navigation: one set of hand-drawn two-colour icons for Lernen, Üben, Suchen, Filme, Prüfungen and Mehr, on the start page and in the app view, top bar and bottom bar.
+
 ## r262 (2026-12-14)
 - Quiz and practice films: natural recorded voices for all 1,272 films, including the answer options (read aloud as before). The recordings are delivered with the Cloudflare deploy; on GitHub Pages the films keep the device voice.
 - Films and lesson-page mini-quizzes: where the right option was clearly the longest, the question is asked as «Stimmt das?» with one option shown (706 film questions, 646 mini-quiz questions on pages, 2,502 in the quiz data).

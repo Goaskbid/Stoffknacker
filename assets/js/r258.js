@@ -64,7 +64,7 @@ function open(id){var t=T[id];if(!t)return;css();close();
 window.SKTeacher={open:open,close:close};
 if(window.__tpq&&!document.getElementById("mn-intro")){var q=window.__tpq;window.__tpq=null;setTimeout(function(){open(q)},50)}
 // hotspots on every team banner (home hero and the "Dein Lernteam" row)
-function hotspots(){[].forEach.call(document.querySelectorAll('img[src*="team-256"]'),function(img){var a=img.closest("a,div,figure");if(!a||a.closest("#mn-intro")||a.querySelector(".tp8-hs"))return;
+function hotspots(){css();[].forEach.call(document.querySelectorAll('img[src*="team-256"]'),function(img){var a=img.closest("a,div,figure");if(!a||a.closest("#mn-intro")||a.querySelector(".tp8-hs"))return;
  var host=img.closest("picture")||img;host=host.parentNode;if(getComputedStyle(host).position==="static")host.style.position="relative";
  var hs=document.createElement("div");hs.className="tp8-hs";host.appendChild(hs);
  if(host.matches("a")){host.removeAttribute("tabindex");host.removeAttribute("aria-hidden")}
