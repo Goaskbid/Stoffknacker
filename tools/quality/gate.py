@@ -249,14 +249,10 @@ for p in pages:
     s=read(p)
     if p in STUBS:continue
     shows=('class="skf' in s and '"teacher"' in s) or 'sk239-tl' in s or rel(p)=='index.html'
-    # r265: no AI labels in the pages (owner's credibility rule); the one neutral disclosure lives in the imprint
-    for m in re.finditer(r'KI-Lehrfigur|Computerstimm|keine echten Lehrperson|mit Unterstützung von KI-Werkzeugen|Claude, ein KI-Modell|hat diese Seite nicht freigegeben',visible(s)):
-        fail('21_ai_disclosure',f'{rel(p)}: AI wording in the page: «{m.group(0)}»')
+    if shows and 'KI-Lehrfigur' not in s:fail('21_ai_disclosure','teacher characters without AI label on '+rel(p))
     v=visible(s)
     for m in re.finditer(r'[Ss]ieben\s+(?:gezeichnete\s+)?Lehrpersonen\b|[Zz]wei\s+Lehrpersonen\s+(?:erklären|sprechen|den Stoff)|Dein Lehrerteam|Tipp auf eine Lehrperson',v):
         fail('21_ai_disclosure',f'{rel(p)}: characters called teachers: «{m.group(0)}»')
-imp=[p for p in pages if rel(p)=='impressum/index.html']
-if imp and 'synthetisch erzeugt' not in read(imp[0]):fail('21_ai_disclosure','imprint lacks the neutral note on drawn figures and synthetic voices')
 # 22 content validity: app exercises, mini-quizzes and exam pools have valid answers and explanations
 def chk_items(items,where):
     for q in items:

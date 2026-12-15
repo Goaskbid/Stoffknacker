@@ -2,8 +2,6 @@
 {
   "name": "stoffknacker",
   "main": "worker.js",
-  "workers_dev": true, "preview_urls": false,
-  // switch workers_dev to false once stoffknacker.com is attached as custom domain: then the site has no second public address
   "compatibility_date": "2026-12-01",
   "assets": { "directory": "../..", "binding": "ASSETS", "run_worker_first": ["/sk-sicherung", "/sk-sicherung/*"], "not_found_handling": "404-page" },
   "observability": { "enabled": false }
