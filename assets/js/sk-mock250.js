@@ -1,4 +1,4 @@
-/*! © 2026 Stoffknacker. Probeprüfungen für Sprachdiplome. Eigene Texte und Aufgaben. */
+/*! © 2026 Stoffknacker. Sprachstands-Tests. Eigene Texte und Aufgaben. */
 (function(){"use strict";
 var root=document.getElementById("sk-mock");if(!root)return;
 var D;try{D=JSON.parse(document.getElementById("sk-mock-data").textContent)}catch(e){return}
@@ -44,10 +44,13 @@ function voice(g){if(!SS)return null;var vs=[];try{vs=SS.getVoices()||[]}catch(e
  c.sort(function(a,b){var s=function(v){return /premium|enhanced|neural|natural|online|google/i.test(v.name)?10:0};return s(b)-s(a)});
  if(g){var F=/anna|amelie|audrey|aurelie|marie|julie|helena|monica|paulina|alice|federica|elsa|samantha|karen|kate|serena|moira|tessa|fiona|victoria|susan|libby|sonia|female/i,M=/daniel|thomas|nicolas|jorge|diego|luca|giorgio|alex|fred|oliver|arthur|george|ryan|male/i;var h=c.filter(function(v){return(g==="m"?M:F).test(v.name)});if(h.length)return h[0]}
  return c[0]||null}
-var gen=0;
-function speak(lines,done){if(!SS){done&&done(false);return}var my=++gen,i=0;try{SS.cancel()}catch(e){}
- (function next(){if(my!==gen)return;if(i>=lines.length){done&&done(true);return}var x=lines[i++],u=new SpeechSynthesisUtterance(x.t),v=voice(x.g);if(v){u.voice=v;u.lang=v.lang}else u.lang=LANG;u.rate=.95;var fin=false,wd=setTimeout(f,6000+x.t.length*140);function f(){if(fin)return;fin=true;clearTimeout(wd);setTimeout(next,450)}u.onend=f;u.onerror=f;try{SS.speak(u)}catch(e){f()}})()}
-function stopSpeak(){gen++;try{SS&&SS.cancel()}catch(e){}}
+var gen=0,SLOW=false;
+function skDevNote(){if(skDevNote.d)return;skDevNote.d=1;try{var n=document.createElement("p");n.className="ska-note";n.setAttribute("role","status");n.setAttribute("style","position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:2147483000;max-width:min(92vw,420px);margin:0;padding:10px 14px;border-radius:12px;background:#141833;color:#fff;font:600 14px/1.35 system-ui,sans-serif;text-align:center");n.textContent="Für diesen Text gibt es keine Aufnahme. Dein Gerät liest ihn vor.";document.body.appendChild(n);setTimeout(function(){n.remove()},4500)}catch(e){}}
+function speak(lines,done){var my=++gen,i=0;try{SS&&SS.cancel()}catch(e){}
+ (function next(){if(my!==gen)return;if(i>=lines.length){done&&done(true);return}var x=lines[i++];
+  if(window.SKAudio&&!x.dev){SKAudio.say(LANG,x.t,{slow:SLOW}).then(function(ok){if(my!==gen)return;if(ok){setTimeout(next,450);return}skDevNote();i--;lines[i]={t:x.t,g:x.g,dev:1};next()});return}
+  if(!SS){setTimeout(next,450);return}var u=new SpeechSynthesisUtterance(x.t),v=voice(x.g);if(v){u.voice=v;u.lang=v.lang}else u.lang=LANG;u.rate=SLOW?.7:.95;var fin=false,wd=setTimeout(f,6000+x.t.length*140);function f(){if(fin)return;fin=true;clearTimeout(wd);setTimeout(next,450)}u.onend=f;u.onerror=f;try{SS.speak(u)}catch(e){f()}})()}
+function stopSpeak(){gen++;try{SS&&SS.cancel()}catch(e){}try{window.SKAudio&&SKAudio.stop()}catch(e){}}
 if(SS){try{SS.getVoices();SS.addEventListener&&SS.addEventListener("voiceschanged",function(){})}catch(e){}}
 /* ---------- timer ---------- */
 var tick=null,timerEl=null,curSi=-1,paused=false;
@@ -61,13 +64,13 @@ function headOff(){var hd=document.querySelector("header");if(!hd)return 0;var p
 /* ---------- lobby ---------- */
 function lobby(){stopClock();clear();var lv=level();
  var hero=el("section","mk-hero");
- hero.innerHTML='<p class="mk-kick">Komplette Probeprüfung'+(lv?' <span class="mk-lv">'+lv+'</span>':'')+'</p><h2 class="mk-ht">'+esc(D.name)+'</h2>'
-  +'<ul class="mk-stats"><li>'+ICON.clock+'<b>'+Math.floor(totalMin()/60)+' h '+("0"+totalMin()%60).slice(-2)+'</b><span>Prüfungszeit</span></li><li>'+ICON.read+'<b>'+SECS.length+'</b><span>Prüfungsteile</span></li><li>'+ICON.check+'<b>'+totalItems()+'</b><span>Aufgaben mit Auswertung</span></li></ul>'
-  +'<p class="mk-hl">Alles wie in der echten Prüfung: gleiche Teile, gleiche Aufgabentypen, gleiche Zeiten. Du kannst jeden Teil einzeln machen, pausieren und später weitermachen. Dein Stand bleibt auf diesem Gerät gespeichert.</p>';
+ hero.innerHTML='<p class="mk-kick">Sprachstands-Test von Stoffknacker'+(lv?' <span class="mk-lv">'+lv+'</span>':'')+'</p><h2 class="mk-ht">'+esc(D.name)+'</h2>'
+  +'<ul class="mk-stats"><li>'+ICON.clock+'<b>'+Math.floor(totalMin()/60)+' h '+("0"+totalMin()%60).slice(-2)+'</b><span>Übungszeit</span></li><li>'+ICON.read+'<b>'+SECS.length+'</b><span>Teile</span></li><li>'+ICON.check+'<b>'+totalItems()+'</b><span>Aufgaben mit Auswertung</span></li></ul>'
+  +'<p class="mk-hl">Eigene Texte und Aufgaben auf einer Stufe des Referenzrahmens, keine offizielle Prüfung. Du kannst jeden Teil einzeln machen, pausieren und später weitermachen. Dein Stand bleibt auf diesem Gerät gespeichert.</p>';
  root.appendChild(hero);
  // mode
  var md=el("div","mk-mode");md.setAttribute("role","radiogroup");md.setAttribute("aria-label","Modus");
- [["exam","Prüfungsmodus","Uhr läuft, Lösungen erst nach der Abgabe"],["practice","Übungsmodus","Lösung sofort nach jeder Aufgabe"]].forEach(function(m){var b=btn("mk-md"+(S.mode===m[0]?" on":""),'<b>'+m[1]+'</b><span>'+m[2]+'</span>',function(){S.mode=m[0];sv();lobby()});b.setAttribute("role","radio");b.setAttribute("aria-checked",S.mode===m[0]);md.appendChild(b)});
+ [["exam","Mit Uhr","Uhr läuft, Lösungen erst nach der Abgabe"],["practice","Übungsmodus","Lösung sofort nach jeder Aufgabe"]].forEach(function(m){var b=btn("mk-md"+(S.mode===m[0]?" on":""),'<b>'+m[1]+'</b><span>'+m[2]+'</span>',function(){S.mode=m[0];sv();lobby()});b.setAttribute("role","radio");b.setAttribute("aria-checked",S.mode===m[0]);md.appendChild(b)});
  root.appendChild(md);
  // sections
  var list=el("ol","mk-secs");
@@ -82,10 +85,10 @@ function lobby(){stopClock();clear();var lv=level();
  if(doneS.length){var ov=el("section","mk-card mk-ovr");var g=0,m=0;doneS.forEach(function(si){var r=score(si);g+=r.got;m+=r.max});var pct=m?Math.round(g/m*100):0;
   ov.innerHTML='<h3>Gesamtauswertung bisher</h3><p><b>'+pct+' %</b> in '+doneS.length+' von '+SECS.filter(function(s,si){return scored(si)}).length+' automatisch bewerteten Teilen. '+esc(band(pct))+'</p>';ov.appendChild(btn("mk-go","Ganze Auswertung ansehen",final));root.appendChild(ov)}
  // how it works
- var how=el("section","mk-how");how.innerHTML='<h3>So läuft es ab</h3><ol><li><b>Teil wählen.</b> In der Prüfung ist die Reihenfolge fest; hier kannst du auch mit deinem schwächsten Teil beginnen.</li><li><b>Aufgaben lösen.</b> Seite für Seite, mit Uhr. Hörtexte liest dein Gerät in der Prüfungssprache vor, zweimal wie in der Prüfung.</li><li><b>Auswerten.</b> Punkte, grobe Einstufung, alle Lösungen mit Erklärung und der Tipp, wo du am meisten Punkte holst.</li></ol>';
+ var how=el("section","mk-how");how.innerHTML='<h3>So läuft es ab</h3><ol><li><b>Teil wählen.</b> Du kannst mit deinem schwächsten Teil beginnen.</li><li><b>Aufgaben lösen.</b> Seite für Seite, mit Uhr. Hörtexte sind aufgenommen; du hörst sie zweimal, auf Wunsch auch langsam.</li><li><b>Auswerten.</b> Punkte, grobe Einstufung, alle Lösungen mit Erklärung und der Tipp, wo du am meisten Punkte holst.</li></ol>';
  root.appendChild(how);
  if(Object.keys(S.sec).length){root.appendChild(btn("mk-link","Alles zurücksetzen und neu beginnen",function(){if(confirmBox(this,"Wirklich alle Antworten löschen?",function(){S={v:2,mode:S.mode,sec:{}};sv();lobby()}))return}))}
- var ab=el("details","mk-about");ab.innerHTML='<summary>Über diese Probeprüfung</summary><p>'+esc(D.intro||"")+'</p>';root.appendChild(ab)}
+ var ab=el("details","mk-about");ab.innerHTML='<summary>Über dieses Übungsset</summary><p>'+esc(D.intro||"")+'</p>';root.appendChild(ab)}
 function confirmBox(anchor,msg,yes){var c=el("div","mk-confirm");c.innerHTML="<p>"+esc(msg)+"</p>";c.appendChild(btn("mk-go","Ja",yes));c.appendChild(btn("mk-link","Abbrechen",function(){c.remove()}));anchor.insertAdjacentElement("afterend",c);return true}
 /* ---------- run ---------- */
 function run(si,pi,review){clear();var sec=SECS[si],st=ss(si),P=sec.parts;pi=Math.max(0,Math.min(pi,P.length-1));
@@ -121,17 +124,17 @@ function run(si,pi,review){clear();var sec=SECS[si],st=ss(si),P=sec.parts;pi=Mat
  function finish(){st.done=true;st.part=0;sv();stopClock();result(si);toTop()}
 }
 /* ---------- listening player ---------- */
-function player(lines,si,key,review){var st=ss(si),max=2,box=el("div","mk-pl"),has=!!voice();
+function player(lines,si,key,review){var st=ss(si),max=2,box=el("div","mk-pl"),has=!!window.SKAudio||!!voice();
  var pb=btn("mk-play",ICON.play),info=el("div","mk-pi"),wave=el("div","mk-wave","<i></i><i></i><i></i><i></i><i></i>"),tr=el("details","mk-tr");
  tr.innerHTML="<summary>Transkript</summary>"+lines.map(function(l){return'<p lang="'+LANG+'">'+(l.who?"<b>"+esc(l.who)+":</b> ":"")+esc(l.t)+"</p>"}).join("");
  function used(){return st.plays[key]||0}
  function draw(playing){var u=used();box.classList.toggle("on",!!playing);pb.innerHTML=playing?ICON.stop:ICON.play;pb.setAttribute("aria-label",playing?"Stopp":"Hörtext abspielen");
   if(!has){info.innerHTML="<b>Hörtext</b><span>Auf diesem Gerät ist keine "+({en:"englische",fr:"französische",es:"spanische",it:"italienische"}[LANG]||"passende")+" Stimme installiert. Lies das Transkript, als würdest du zuhören.</span>";pb.disabled=true;tr.open=true;tr.hidden=false;return}
-  info.innerHTML=playing?"<b>Hörtext läuft</b><span>Durchgang "+u+" von "+max+"</span>":(u>=max&&!review&&S.mode==="exam"?"<b>Beide Durchgänge gehört</b><span>Wie in der Prüfung: zweimal hören.</span>":"<b>Hörtext abspielen</b><span>"+(review||S.mode==="practice"?"Beliebig oft, Transkript unten.":"Noch "+(max-u)+" von "+max+" Durchgängen")+"</span>");
+  info.innerHTML=playing?"<b>Hörtext läuft</b><span>Durchgang "+u+" von "+max+"</span>":(u>=max&&!review&&S.mode==="exam"?"<b>Beide Durchgänge gehört</b><span>Zweimal gehört.</span>":"<b>Hörtext abspielen</b><span>"+(review||S.mode==="practice"?"Beliebig oft, Transkript unten.":"Noch "+(max-u)+" von "+max+" Durchgängen")+"</span>");
   pb.disabled=!playing&&!review&&S.mode==="exam"&&u>=max;tr.hidden=!(review||S.mode==="practice"||u>=max)}
  var playing=false;
  pb.onclick=function(){if(playing){stopSpeak();playing=false;draw(false);return}if(!review&&S.mode==="exam"&&used()>=max)return;if(!review){st.plays[key]=used()+1;sv()}playing=true;draw(true);speak(lines,function(){playing=false;draw(false)})};
- box.appendChild(pb);box.appendChild(info);box.appendChild(wave);draw(false);var w=el("div","mk-plw");w.appendChild(box);w.appendChild(tr);return w}
+ box.appendChild(pb);var sb=el("button","mk-btn mk-slow");sb.type="button";sb.setAttribute("aria-pressed",SLOW?"true":"false");sb.textContent="🐢 Langsam";sb.onclick=function(){SLOW=!SLOW;sb.setAttribute("aria-pressed",SLOW?"true":"false");sb.classList.toggle("on",SLOW)};box.appendChild(sb);box.appendChild(info);box.appendChild(wave);draw(false);var w=el("div","mk-plw");w.appendChild(box);w.appendChild(tr);return w}
 /* ---------- items ---------- */
 function item(si,pi,p,it,ii,review){var st=ss(si),k=p.kind,key=pi+"."+ii,num=it.n||ii+1,q=el("div","mk-q");q.dataset.k=key;
  var live=review||S.mode==="practice",gq=/^\((\d+)\)$/.exec(it.q||""),qt=it.q;if(gq){num=gq[1];qt=""}
@@ -170,9 +173,9 @@ function writeBox(si,pi,w){var st=ss(si),key="w"+pi,b=el("div","mk-write"),ta=el
  b.appendChild(ta);b.appendChild(meter);b.appendChild(cnt);
  var rev=el("div","mk-rev"),show=btn("mk-go ghost","Fertig: Kriterien und Mustertext zeigen",function(){st.w[key+"r"]=1;sv();drawR()});
  function drawR(){rev.innerHTML="";if(!st.w[key+"r"]){rev.appendChild(show);return}
-  var c=el("div","mk-card"),h=el("h4","","Selbstcheck nach den offiziellen Kriterien");c.appendChild(h);
+  var c=el("div","mk-card"),h=el("h4","","Selbstcheck mit den Kriterien von Stoffknacker");c.appendChild(h);
   w.criteria.forEach(function(cr,ci){var id="c"+si+"-"+pi+"-"+ci,l=el("label","mk-cb"),x=el("input");x.type="checkbox";x.id=id;x.checked=!!st.chk[key+ci];x.onchange=function(){st.chk[key+ci]=x.checked;sv()};l.appendChild(x);l.appendChild(el("span","",esc(cr)));c.appendChild(l)});
-  c.appendChild(el("p","mk-note","Hake ab, was dein Text erfüllt. Eine automatische Note gibt es beim Schreiben nicht; in der Prüfung bewerten zwei Fachleute."));
+  c.appendChild(el("p","mk-note","Hake ab, was dein Text erfüllt. Eine automatische Note gibt es beim Schreiben nicht."));
   var m=el("details","mk-model");m.open=true;m.innerHTML='<summary>Mustertext</summary><div lang="'+LANG+'">'+para(w.model)+'</div>';c.appendChild(m);rev.appendChild(c)}
  drawR();b.appendChild(rev);return b}
 /* ---------- speaking ---------- */
@@ -199,11 +202,11 @@ function nextSec(si){for(var k=si+1;k<SECS.length;k++)if(!(S.sec[k]&&S.sec[k].do
 function result(si){stopClock();clear();var sec=SECS[si],st=ss(si),sc=scored(si),c=el("section","mk-rs");
  c.appendChild(btn("mk-back","‹ Übersicht",function(){lobby();toTop()}));
  if(sc){var r=score(si);
-  var top=el("div","mk-rtop");top.innerHTML='<div class="mk-rw">'+ringSvg(r.pct)+'<b>'+r.pct+' %</b></div><div><p class="mk-kick">'+esc(sec.title)+'</p><h2 class="mk-ht">'+r.got+' von '+r.max+' Punkten</h2><p>'+esc(band(r.pct,sec))+'</p>'+(st.left<0?'<p class="mk-note">Zeit um '+mmss(-st.left)+' überschritten. In der echten Prüfung zählt nur, was in der Zeit fertig ist.</p>':'')+'</div>';c.appendChild(top);
+  var top=el("div","mk-rtop");top.innerHTML='<div class="mk-rw">'+ringSvg(r.pct)+'<b>'+r.pct+' %</b></div><div><p class="mk-kick">'+esc(sec.title)+'</p><h2 class="mk-ht">'+r.got+' von '+r.max+' Punkten</h2><p>'+esc(band(r.pct,sec))+'</p>'+(st.left<0?'<p class="mk-note">Zeit um '+mmss(-st.left)+' überschritten. Übe so lange, bis du in der Zeit fertig wirst.</p>':'')+'</div>';c.appendChild(top);
   var bars=el("div","mk-bars");r.parts.forEach(function(x){var pc=x.max?Math.round(x.got/x.max*100):0,row=btn("mk-brow",'<span class="t">'+esc(x.t)+'</span><span class="b"><i class="'+(pc>=70?'g':pc>=50?'m':'r')+'" style="width:'+pc+'%"></i></span><span class="v">'+x.got+'/'+x.max+'</span>',function(){run(si,x.pi,true);toTop()});row.title="Lösungen zu diesem Teil ansehen";bars.appendChild(row)});c.appendChild(bars);
   var weak=r.parts.slice().sort(function(a,b){return(a.got/a.max)-(b.got/b.max)})[0];
   if(weak&&weak.got<weak.max)c.appendChild(el("p","mk-tip",'<b>Hier holst du am meisten Punkte:</b> '+esc(weak.t)+' ('+weak.got+' von '+weak.max+'). Schau dir die Lösungen mit Erklärung an und mach den Teil später nochmals.'))}
- else{c.appendChild(el("div","mk-rtop",'<div class="mk-rw done">'+ICON.check+'</div><div><p class="mk-kick">'+esc(sec.title)+'</p><h2 class="mk-ht">Teil abgeschlossen</h2><p>Vergleiche deine Texte und Antworten mit den Kriterien und Beispielen. In der Prüfung bewerten zwei Fachleute diesen Teil.</p></div>'))}
+ else{c.appendChild(el("div","mk-rtop",'<div class="mk-rw done">'+ICON.check+'</div><div><p class="mk-kick">'+esc(sec.title)+'</p><h2 class="mk-ht">Teil abgeschlossen</h2><p>Vergleiche deine Texte und Antworten mit den Kriterien und Beispielen. Diesen Teil bewertest du selbst.</p></div>'))}
  var act=el("div","mk-acts");
  if(sc)act.appendChild(btn("mk-go ghost","Alle Lösungen ansehen",function(){run(si,0,true);toTop()}));
  else act.appendChild(btn("mk-go ghost","Nochmals ansehen",function(){run(si,0,true);toTop()}));
@@ -214,7 +217,7 @@ function result(si){stopClock();clear();var sec=SECS[si],st=ss(si),sc=scored(si)
 function final(){stopClock();clear();var c=el("section","mk-rs"),g=0,m=0,rows=[];c.appendChild(btn("mk-back","‹ Übersicht",function(){lobby();toTop()}));
  SECS.forEach(function(sec,si){var st=S.sec[si];if(scored(si)){if(st&&st.done){var r=score(si);g+=r.got;m+=r.max;rows.push([sec.title,r.pct+" %",r.got+"/"+r.max,si,r.pct])}else rows.push([sec.title,"offen","",si,-1])}else rows.push([sec.title,st&&st.done?"abgeschlossen":"offen","Kriterien",si,-2])});
  var pct=m?Math.round(g/m*100):0;
- c.appendChild(el("div","mk-rtop",'<div class="mk-rw">'+ringSvg(pct)+'<b>'+pct+' %</b></div><div><p class="mk-kick">Gesamtauswertung · '+esc(D.name)+'</p><h2 class="mk-ht">'+(m?g+" von "+m+" Punkten":"Noch kein Teil ausgewertet")+'</h2><p>'+esc(m?band(pct):"")+'</p><p class="mk-note">Grobe Orientierung aus den automatisch bewerteten Teilen. Schreiben und Sprechen bewertest du mit den Kriterien selbst.</p></div>'));
+ c.appendChild(el("div","mk-rtop",'<div class="mk-rw">'+ringSvg(pct)+'<b>'+pct+' %</b></div><div><p class="mk-kick">Gesamtauswertung · '+esc(D.name)+'</p><h2 class="mk-ht">'+(m?g+" von "+m+" Punkten":"Noch kein Teil ausgewertet")+'</h2><p>'+esc(m?band(pct):"")+'</p><p class="mk-note">Übungsstand aus den automatisch bewerteten Teilen, keine Prüfungsnote. Schreiben und Sprechen bewertest du mit den Kriterien selbst.</p></div>'));
  var tb=el("div","mk-bars");rows.forEach(function(r){var b=btn("mk-brow",'<span class="t">'+esc(r[0])+'</span><span class="b"><i class="'+(r[4]>=70||r[4]===-2?'g':r[4]>=50?'m':'r')+'" style="width:'+(r[4]>=0?r[4]:r[4]===-2&&r[1]!=="offen"?100:0)+'%"></i></span><span class="v">'+esc(r[1])+'</span>',function(){var st=S.sec[r[3]];if(st&&st.done)result(r[3]);else run(r[3],st&&st.part||0);toTop()});tb.appendChild(b)});c.appendChild(tb);
  var act=el("div","mk-acts");var nx=nextSec(-1);if(nx>=0)act.appendChild(btn("mk-go","Weiter mit "+SECS[nx].title+" ›",function(){run(nx,ss(nx).part||0);toTop()}));act.appendChild(btn("mk-link","Alles neu beginnen",function(){S={v:2,mode:S.mode,sec:{}};sv();lobby();toTop()}));c.appendChild(act);
  root.appendChild(c);nextSteps(root)}

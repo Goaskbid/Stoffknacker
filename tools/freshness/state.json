@@ -1,9 +1,4 @@
 {
- "https://bandladder.com/guides/toefl-fee-2026": {
-  "checked": "2026-12-12",
-  "status": 200,
-  "fails": 0
- },
  "https://cambridgeenglish-basel.ch/termine": {
   "checked": "2026-12-12",
   "status": 200,
@@ -130,11 +125,6 @@
   "fails": 0
  },
  "https://www.delfdalf.ch/prufungszentrum-zurich-limmat": {
-  "checked": "2026-12-12",
-  "status": 200,
-  "fails": 0
- },
- "https://www.ets.org/toefl/test-takers/ibt/scores/understanding": {
   "checked": "2026-12-12",
   "status": 200,
   "fails": 0

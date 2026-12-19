@@ -1,8 +1,35 @@
-// Stoffknacker on Cloudflare Workers (static assets + one small Worker route). Used by the Cloudflare deploy step.
+// Stoffknacker on Cloudflare Workers: static assets + one small Worker. The route serves stoffknacker.com from this Worker
+// (www is served too, with canonical links to the main address, so nothing depends on GitHub Pages any more). Removed pages answer 410, moved pages 301 (_redirects in the site root).
 {
   "name": "stoffknacker",
   "main": "worker.js",
+  "workers_dev": true,
+  "preview_urls": false,
   "compatibility_date": "2026-12-01",
-  "assets": { "directory": "../..", "binding": "ASSETS", "run_worker_first": ["/sk-sicherung", "/sk-sicherung/*"], "not_found_handling": "404-page" },
-  "observability": { "enabled": false }
+  "routes": [
+    {
+      "pattern": "stoffknacker.com/*",
+      "zone_id": "7f79cb82981c0eb9c3271651dfb16bbf"
+    },
+    {
+      "pattern": "www.stoffknacker.com/*",
+      "zone_id": "7f79cb82981c0eb9c3271651dfb16bbf"
+    }
+  ],
+  "assets": {
+    "directory": "../..",
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    "run_worker_first": [
+      "/sk-sicherung",
+      "/sk-sicherung/*",
+      "/sprachen/pruefungen/toefl-ibt",
+      "/sprachen/pruefungen/toefl-ibt/*",
+      "/lernqualitaet/audit/sprachen-pruefungen-toefl-ibt",
+      "/lernqualitaet/audit/sprachen-pruefungen-toefl-ibt/*"
+    ]
+  },
+  "observability": {
+    "enabled": false
+  }
 }

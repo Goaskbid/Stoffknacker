@@ -164,21 +164,6 @@
    "expect": []
   },
   {
-   "url": "https://bandladder.com/guides/toefl-fee-2026",
-   "kind": "fact",
-   "every_days": 30,
-   "pages": [
-    "/sprachen/pruefungen/toefl-ibt/"
-   ],
-   "page_count": 1,
-   "what": [
-    "Kosten toefl-ibt"
-   ],
-   "expect": [
-    "rund US$ 475"
-   ]
-  },
-  {
    "url": "https://bestanden.ch/",
    "kind": "source",
    "every_days": 365,
@@ -1057,33 +1042,6 @@
    ],
    "page_count": 8,
    "what": [],
-   "expect": []
-  },
-  {
-   "url": "https://ethz.ch/de/studium/master/bewerbung/sprachanforderungen.html",
-   "kind": "fact",
-   "every_days": 30,
-   "pages": [
-    "/sprachen/pruefungen/",
-    "/sprachen/pruefungen/cambridge-c1-advanced/",
-    "/sprachen/pruefungen/cambridge-c2-proficiency/",
-    "/sprachen/pruefungen/duolingo-english-test/",
-    "/sprachen/pruefungen/ielts-academic/",
-    "/sprachen/pruefungen/linguaskill/",
-    "/sprachen/pruefungen/pte-academic/",
-    "/sprachen/pruefungen/toefl-ibt/"
-   ],
-   "page_count": 8,
-   "what": [
-    "Anerkennung cambridge-c1-advanced",
-    "Anerkennung cambridge-c2-proficiency",
-    "Anerkennung duolingo-english-test",
-    "Anerkennung ielts-academic",
-    "Anerkennung linguaskill",
-    "Anerkennung pte-academic",
-    "Anerkennung toefl-ibt",
-    "Regeln ETH Zürich, Master (Englisch)"
-   ],
    "expect": []
   },
   {
@@ -5586,18 +5544,6 @@
    "expect": []
   },
   {
-   "url": "https://toeflaccess.ets.org/help/en/articles/11758616-toefl-ibt-score-scale-update-what-you-need-to-know",
-   "kind": "source",
-   "every_days": 365,
-   "pages": [
-    "/lernqualitaet/audit/sprachen-pruefungen-toefl-ibt/",
-    "/sprachen/pruefungen/toefl-ibt/"
-   ],
-   "page_count": 2,
-   "what": [],
-   "expect": []
-  },
-  {
    "url": "https://tsme.ch/downloads.php",
    "kind": "source",
    "every_days": 365,
@@ -7602,54 +7548,6 @@
     "/schule-fuers-leben/vertiefung/ga-09-05/"
    ],
    "page_count": 12,
-   "what": [],
-   "expect": []
-  },
-  {
-   "url": "https://www.ets.org/toefl/ibt/about/content/",
-   "kind": "source",
-   "every_days": 365,
-   "pages": [
-    "/sprachen/pruefungen/toefl-ibt/probepruefung/"
-   ],
-   "page_count": 1,
-   "what": [],
-   "expect": []
-  },
-  {
-   "url": "https://www.ets.org/toefl/score-users/about/content",
-   "kind": "source",
-   "every_days": 365,
-   "pages": [
-    "/sprachen/pruefungen/toefl-ibt/probepruefung/"
-   ],
-   "page_count": 1,
-   "what": [],
-   "expect": []
-  },
-  {
-   "url": "https://www.ets.org/toefl/test-takers/ibt/scores/understanding",
-   "kind": "fact",
-   "every_days": 30,
-   "pages": [
-    "/sprachen/pruefungen/",
-    "/sprachen/pruefungen/toefl-ibt/"
-   ],
-   "page_count": 2,
-   "what": [
-    "Format toefl-ibt"
-   ],
-   "expect": []
-  },
-  {
-   "url": "https://www.ets.org/toefl/test-takers/ibt/upcoming-updates-jan-2026.html",
-   "kind": "source",
-   "every_days": 365,
-   "pages": [
-    "/lernqualitaet/audit/sprachen-pruefungen-toefl-ibt/",
-    "/sprachen/pruefungen/toefl-ibt/"
-   ],
-   "page_count": 2,
    "what": [],
    "expect": []
   },
@@ -10550,39 +10448,6 @@
    ],
    "page_count": 2,
    "what": [],
-   "expect": []
-  },
-  {
-   "url": "https://www.uzh.ch/de/studies/application/languagerequirements.html",
-   "kind": "fact",
-   "every_days": 30,
-   "pages": [
-    "/sprachen/pruefungen/",
-    "/sprachen/pruefungen/cambridge-c1-advanced/",
-    "/sprachen/pruefungen/cambridge-c2-proficiency/",
-    "/sprachen/pruefungen/cils-b2/",
-    "/sprachen/pruefungen/dalf-c1/",
-    "/sprachen/pruefungen/dele-c1/",
-    "/sprachen/pruefungen/duolingo-english-test/",
-    "/sprachen/pruefungen/ielts-academic/",
-    "/sprachen/pruefungen/plida/",
-    "/sprachen/pruefungen/pte-academic/",
-    "/sprachen/pruefungen/toefl-ibt/"
-   ],
-   "page_count": 11,
-   "what": [
-    "Anerkennung cambridge-c1-advanced",
-    "Anerkennung cambridge-c2-proficiency",
-    "Anerkennung cils-b2",
-    "Anerkennung dalf-c1",
-    "Anerkennung dele-c1",
-    "Anerkennung duolingo-english-test",
-    "Anerkennung ielts-academic",
-    "Anerkennung plida",
-    "Anerkennung pte-academic",
-    "Anerkennung toefl-ibt",
-    "Regeln Universität Zürich"
-   ],
    "expect": []
   },
   {

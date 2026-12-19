@@ -5,6 +5,9 @@
    Every other request is served from the static site (ASSETS binding). */
 const PATH = "/sk-sicherung/", N = 8, CHUNK = 3800, MAX = N * CHUNK, AGE = 31536000;
 const OK = /^[A-Za-z0-9_-]*$/;
+/* pages removed for good (r266): 410 tells search engines to drop them */
+const GONE = /^\/(sprachen\/pruefungen\/toefl-ibt|lernqualitaet\/audit\/sprachen-pruefungen-toefl-ibt)(\/|$)/;
+function gone() { return new Response('<!doctype html><html lang="de"><meta charset="utf-8"><meta name="robots" content="noindex"><title>Seite entfernt | Stoffknacker</title><p>Diese Seite gibt es nicht mehr. <a href="/sprachen/pruefungen/">Zu den Sprachzertifikaten</a></p></html>', { status: 410, headers: { "Content-Type": "text/html; charset=utf-8", "X-Robots-Tag": "noindex", "Cache-Control": "public, max-age=86400" } }); }
 function parts(cookie) {
   const m = {}; (cookie || "").split(/;\s*/).forEach(p => { const i = p.indexOf("="); if (i > 0) m[p.slice(0, i)] = p.slice(i + 1); });
   let s = ""; for (let i = 0; i < N; i++) { const v = m["skb" + i]; if (v == null) break; s += v; } return s;
@@ -33,6 +36,7 @@ export async function sicherung(request) {
 export default {
   async fetch(request, env) {
     const u = new URL(request.url);
+    if (GONE.test(u.pathname)) return gone();
     if (u.pathname === PATH || u.pathname === PATH.slice(0, -1)) return sicherung(request);
     return env.ASSETS.fetch(request);
   }

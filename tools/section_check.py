@@ -26,7 +26,7 @@ def pages():
     for p in sorted(glob.glob(SITE+'/schule-fuers-leben/*/*/index.html')):out.append(('sfl',p))
     for lang in ('en','fr','it','es'):
         for p in sorted(glob.glob(SITE+f'/sprachen/{lang}/*/index.html')):
-            if '/wortschatz/' not in p:out.append(('sprachen',p))
+            if '/wortschatz/' not in p and '/sprachstand-' not in p:out.append(('sprachen',p))
     return out
 def secs_of(path,area):
     soup=BeautifulSoup(open(path,encoding='utf-8').read(),'html.parser')

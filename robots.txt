@@ -1,7 +1,5 @@
 User-agent: *
 Allow: /
-Disallow: /AGENTS.md
-Disallow: /CHANGELOG.md
 
 # Search and answer engines may read the site; this is not permission to train models.
 User-agent: OAI-SearchBot

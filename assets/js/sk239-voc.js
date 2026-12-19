@@ -15,7 +15,8 @@ if("speechSynthesis"in window){loadV();try{speechSynthesis.onvoiceschanged=loadV
 function pickVoice(lang){var L=VOICE[lang]||lang,pref=/natural|neural|online|premium|enhanced|google/i;
  var c=voices.filter(function(v){return v.lang&&v.lang.replace("_","-").toLowerCase().indexOf(L.slice(0,2).toLowerCase())===0});
  c.sort(function(a,b){return(pref.test(b.name)?2:0)+(b.lang.replace("_","-")===L?1:0)-((pref.test(a.name)?2:0)+(a.lang.replace("_","-")===L?1:0))});return c[0]||null}
-function say(text,lang,rate,done){if(!("speechSynthesis"in window)){done&&done(false);return false}
+function skDevNote(){if(skDevNote.d)return;skDevNote.d=1;try{var n=document.createElement("p");n.className="ska-note";n.setAttribute("role","status");n.setAttribute("style","position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:2147483000;max-width:min(92vw,420px);margin:0;padding:10px 14px;border-radius:12px;background:#141833;color:#fff;font:600 14px/1.35 system-ui,sans-serif;text-align:center");n.textContent="Für diesen Text gibt es keine Aufnahme. Dein Gerät liest ihn vor.";document.body.appendChild(n);setTimeout(function(){n.remove()},4500)}catch(e){}}function say(text,lang,rate,done){var slow=!!(rate&&rate<.85);if(window.SKAudio){SKAudio.say(lang,text,{slow:slow}).then(function(ok){if(ok){done&&done(true);return}skDevNote();devSay(text,lang,slow?.7:rate,done)});return true}return devSay(text,lang,rate,done)}
+function devSay(text,lang,rate,done){if(!("speechSynthesis"in window)){done&&done(false);return false}
  try{speechSynthesis.cancel();var u=new SpeechSynthesisUtterance(String(text).replace(/\(.*?\)/g,""));var v=pickVoice(lang);if(v)u.voice=v;u.lang=v?v.lang:(VOICE[lang]||lang);u.rate=rate||.9;
  u.onend=function(){done&&done(true)};u.onerror=function(){done&&done(false)};speechSynthesis.speak(u);return true}catch(e){done&&done(false);return false}}
 window.SK239say=say;
@@ -41,10 +42,10 @@ function Trainer(root){
  function opts(it){var pool=items.filter(function(i){return i[2]===it[2]&&i[0]!==it[0]&&i[1]!==it[1]});return shuf([it].concat(shuf(pool).slice(0,3)))}
  function prog(){return '<div class="v-pg"><span style="width:'+Math.round(100*qi/Q.length)+'%"></span></div><p class="v-n">'+(qi+1)+' / '+Q.length+'</p>'}
  function front(it){return dir==="f"?it[0]:it[1]} function back(it){return dir==="f"?it[1]:it[0]}
- function ex(it){return it[3]?'<p class="v-ex"><button type="button" class="v-say" data-w="'+esc(it[3])+'" aria-label="Beispielsatz anhören">🔊</button> <i>'+esc(it[3])+'</i>'+(it[4]?'<br><small>'+esc(it[4])+'</small>':"")+'</p>':""}
- function show(){cur=Q[qi];var it=cur,h=prog();
-  if(mode==="karte"){h+='<div class="v-card" tabindex="0"><p class="v-w">'+esc(front(it))+'</p>'+(dir==="f"?'<button type="button" class="v-say big" data-w="'+esc(it[0])+'">🔊 Anhören</button>':"")+'<button type="button" class="v-flip">Umdrehen</button></div>'}
-  else if(mode==="wahl"||mode==="hoeren"){var o=opts(it);h+='<div class="v-card">'+(mode==="hoeren"?'<button type="button" class="v-say big" data-w="'+esc(it[0])+'">🔊 Nochmals hören</button><p class="v-hint">Was bedeutet das Wort?</p>':'<p class="v-w">'+esc(front(it))+'</p>')+
+ function ex(it){return it[3]?'<p class="v-ex"><button type="button" class="v-say" data-w="'+esc(it[3])+'" aria-label="Beispielsatz anhören">🔊</button><button type="button" class="v-say v-slow" data-slow="1" data-w="'+esc(it[3])+'" aria-label="Beispielsatz langsam anhören">🐢</button><button type="button" class="v-say v-slow" data-slow="1" data-w="'+esc(it[3])+'" aria-label="Beispielsatz langsam anhören">🐢</button> <i>'+esc(it[3])+'</i>'+(it[4]?'<br><small>'+esc(it[4])+'</small>':"")+'</p>':""}
+ function show(){cur=Q[qi];var it=cur,h=prog();try{window.SKAudio&&SKAudio.prefetch(lang,Q.slice(qi,qi+4).map(function(x){return x[0]}))}catch(e){}try{window.SKAudio&&SKAudio.prefetch(lang,Q.slice(qi,qi+4).map(function(x){return x[0]}))}catch(e){}
+  if(mode==="karte"){h+='<div class="v-card" tabindex="0"><p class="v-w">'+esc(front(it))+'</p>'+(dir==="f"?'<span class="v-pl"><span class="v-pl"><button type="button" class="v-say big" data-w="'+esc(it[0])+'">🔊 Anhören</button><button type="button" class="v-say big v-slow" data-slow="1" data-w="'+esc(it[0])+'">🐢 Langsam</button></span><button type="button" class="v-say big v-slow" data-slow="1" data-w="'+esc(it[0])+'">🐢 Langsam</button></span>':"")+'<button type="button" class="v-flip">Umdrehen</button></div>'}
+  else if(mode==="wahl"||mode==="hoeren"){var o=opts(it);h+='<div class="v-card">'+(mode==="hoeren"?'<span class="v-pl"><span class="v-pl"><button type="button" class="v-say big" data-w="'+esc(it[0])+'">🔊 Nochmals hören</button><button type="button" class="v-say big v-slow" data-slow="1" data-w="'+esc(it[0])+'">🐢 Langsam wiederholen</button></span><button type="button" class="v-say big v-slow" data-slow="1" data-w="'+esc(it[0])+'">🐢 Langsam wiederholen</button></span><p class="v-hint">Was bedeutet das Wort?</p>':'<p class="v-w">'+esc(front(it))+'</p>')+
    '<div class="v-o">'+o.map(function(x){return '<button type="button" data-ok="'+(x===it?1:0)+'">'+esc(mode==="hoeren"||dir==="f"?x[1]:x[0])+'</button>'}).join("")+'</div></div>';
    if(mode==="hoeren")setTimeout(function(){say(it[0],lang)},250)}
   else{h+='<div class="v-card"><p class="v-w">'+esc(it[1])+'</p><label class="v-in"><span>Auf '+NAME[lang]+':</span><input type="text" autocomplete="off" autocapitalize="off" spellcheck="false" lang="'+lang+'"></label><button type="button" class="v-check">Prüfen</button></div>'}
@@ -53,7 +54,7 @@ function Trainer(root){
   var card=root.querySelector(".v-card");card.insertAdjacentHTML("beforeend",'<div class="v-fb '+(ok?"ok":"no")+'"><b>'+(ok?"Richtig!":"Nicht ganz.")+'</b> '+esc(cur[0])+' = '+esc(cur[1])+(msg?'<br><small>'+esc(msg)+'</small>':"")+ex(cur)+'<button type="button" class="v-next">Weiter →</button></div>');root.querySelector(".v-next").focus()}
  function next(){qi++;if(qi<Q.length)show();else{root.innerHTML='<div class="v-end"><p class="v-big">'+right+' von '+Q.length+' richtig</p><p>'+(right===Q.length?"Perfekt. Die Wörter kommen in ein paar Tagen zur Kontrolle wieder.":right>=Q.length*.7?"Gut gemacht. Falsche Wörter kommen gleich nochmals dran.":"Dranbleiben: Falsche Wörter wiederholst du heute nochmals.")+'</p><button type="button" class="v-back">Zurück zur Übersicht</button></div>'}}
  root.addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;
-  if(b.classList.contains("v-say")){say(b.dataset.w,lang);return}
+  if(b.classList.contains("v-say")){say(b.dataset.w,lang,b.dataset.slow?.7:0);return}
   if(b.dataset.l){level=b.dataset.l;menu();return} if(b.dataset.m){mode=b.dataset.m;menu();return}
   if(b.classList.contains("v-dir")){dir=dir==="f"?"b":"f";menu();return}
   if(b.classList.contains("v-start")){session(newOnes());return} if(b.classList.contains("v-due")){session(shuf(due()));return}
@@ -82,7 +83,7 @@ function SizeTest(root){var lang=root.dataset.lang,src=root.dataset.src,items=[]
   function done(){root.onclick=null;var by={},est=0,tot=0;LEV.forEach(function(l){var n=items.filter(function(z){return z[2]===l}).length,r=res[l];var p=r.n?Math.max(0,(r.r-(r.n-r.r)/3)/r.n):0;by[l]=Math.round(p*100);est+=p*n;tot+=n});
    var lev="unter A1";LEV.forEach(function(l,ix){var ok=LEV.slice(0,ix+1).every(function(z){return by[z]>=70});if(ok&&items.some(function(z){return z[2]===l}))lev=l});
    var S=ld(SKEY);S[lang]=S[lang]||{};S[lang].vocab={est:Math.round(est),by:by,lev:lev,date:new Date().toISOString().slice(0,10)};sv(SKEY,S);
-   root.innerHTML='<div class="v-end"><p class="v-big">Geschätzter Wortschatz: rund '+Math.round(est/50)*50+' Wörter</p><p>Dein Wortschatz reicht sicher bis <b>'+lev+'</b>.</p><ul class="v-bars">'+LEV.filter(function(l){return items.some(function(z){return z[2]===l})}).map(function(l){return '<li><b>'+l+'</b><span><i style="width:'+by[l]+'%"></i></span>'+by[l]+' %</li>'}).join("")+'</ul><p class="v-hint">Für eine sichere Stufe brauchst du rund 70 % der Wörter dieser Stufe und aller tieferen. Das Ergebnis fliesst in die Prüfungsbereitschaft ein.</p><button type="button" class="v-start">Nochmals testen</button></div>';
+   root.innerHTML='<div class="v-end"><p class="v-big">Geschätzter Wortschatz: rund '+Math.round(est/50)*50+' Wörter</p><p>Dein Wortschatz reicht sicher bis <b>'+lev+'</b>.</p><ul class="v-bars">'+LEV.filter(function(l){return items.some(function(z){return z[2]===l})}).map(function(l){return '<li><b>'+l+'</b><span><i style="width:'+by[l]+'%"></i></span>'+by[l]+' %</li>'}).join("")+'</ul><p class="v-hint">Für eine sichere Stufe brauchst du rund 70 % der Wörter dieser Stufe und aller tieferen. Das Ergebnis fliesst in den Niveau-Check ein.</p><button type="button" class="v-start">Nochmals testen</button></div>';
    document.dispatchEvent(new CustomEvent("sk239-stand"))}
   q()}
 }
@@ -107,10 +108,10 @@ function Ready(root){var lang=root.dataset.lang,target=root.dataset.target,exam=
  function rk(l){var i=R.indexOf(l);return i<0?-1:i}
  function draw(){var S=(ld(SKEY)[lang])||{},v=S.vocab,c=S.check,ck=(ld(SKEY).checks||{})[exam]||{};var t=rk(target);
   var vOk=v&&rk(v.lev)>=t,cOk=c&&rk(c.lev)>=t,done=tasks.filter(function(k){return ck[k]}).length,pOk=done>=tasks.length;
-  var verdict=(vOk&&cOk&&pOk)?["ja","Ja, du bist bereit für "+root.dataset.name+".","Wortschatz, Grammatik und alle Prüfungsteile sitzen. Mach zur Sicherheit eine offizielle Probeprüfung unter Zeitdruck."]:
-   ((v&&c)&&(rk(v.lev)>=t-1&&rk(c.lev)>=t-1))?["fast","Fast bereit für "+root.dataset.name+".","Es fehlt noch wenig. Arbeite die roten Punkte unten ab."]:
-   (!v||!c)?["offen","Noch keine Einschätzung.","Mach zuerst den Wortschatztest und den Einstufungstest. Beides dauert zusammen rund 15 Minuten."]:["nein","Noch nicht bereit für "+root.dataset.name+".","Mit den Schritten unten holst du auf. Plane mehrere Wochen ein und teste dich danach neu."];
-  root.innerHTML='<div class="v-ready '+verdict[0]+'"><p class="v-big">'+verdict[1]+'</p><p>'+verdict[2]+'</p><ul>'+
+  var verdict=(vOk&&cOk&&pOk)?["ja","Deine Übungen zeigen Stufe "+target+".","Wortschatz, Grammatik und alle Prüfungsteile sitzen. Übe zur Sicherheit ein ganzes Übungsset mit Uhr."]:
+   ((v&&c)&&(rk(v.lev)>=t-1&&rk(c.lev)>=t-1))?["fast","Fast auf Stufe "+target+".","Es fehlt noch wenig. Arbeite die roten Punkte unten ab."]:
+   (!v||!c)?["offen","Noch keine Einschätzung.","Mach zuerst den Wortschatztest und den Einstufungstest. Beides dauert zusammen rund 15 Minuten."]:["nein","Noch nicht auf Stufe "+target+".","Mit den Schritten unten holst du auf. Plane mehrere Wochen ein und teste dich danach neu."];
+  root.innerHTML='<p class="v-hint">Selbsteinschätzung aus deinen Übungen bei Stoffknacker, keine Vorhersage eines Prüfungsresultats.</p><div class="v-ready '+verdict[0]+'"><p class="v-big">'+verdict[1]+'</p><p>'+verdict[2]+'</p><ul>'+
    '<li class="'+(vOk?"ok":"no")+'">Wortschatz: '+(v?"reicht bis "+v.lev+" (rund "+Math.round(v.est/50)*50+" Wörter)":"noch nicht getestet")+' · Ziel '+target+'</li>'+
    '<li class="'+(cOk?"ok":"no")+'">Grammatik und Lesen: '+(c?"Niveau "+c.lev:"noch nicht getestet")+' · Ziel '+target+'</li>'+
    '<li class="'+(pOk?"ok":"no")+'">Prüfungsteile geübt: '+done+' von '+tasks.length+'</li></ul>'+steps(v,c,vOk,cOk,pOk,t)+'</div>'}

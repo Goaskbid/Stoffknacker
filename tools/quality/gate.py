@@ -249,10 +249,14 @@ for p in pages:
     s=read(p)
     if p in STUBS:continue
     shows=('class="skf' in s and '"teacher"' in s) or 'sk239-tl' in s or rel(p)=='index.html'
-    if shows and 'KI-Lehrfigur' not in s:fail('21_ai_disclosure','teacher characters without AI label on '+rel(p))
+    # r265: no AI labels in the pages (owner's credibility rule); the one neutral disclosure lives in the imprint
+    for m in re.finditer(r'KI-Lehrfigur|Computerstimm|keine echten Lehrperson|mit Unterstützung von KI-Werkzeugen|Claude, ein KI-Modell|hat diese Seite nicht freigegeben',visible(s)):
+        fail('21_ai_disclosure',f'{rel(p)}: AI wording in the page: «{m.group(0)}»')
     v=visible(s)
     for m in re.finditer(r'[Ss]ieben\s+(?:gezeichnete\s+)?Lehrpersonen\b|[Zz]wei\s+Lehrpersonen\s+(?:erklären|sprechen|den Stoff)|Dein Lehrerteam|Tipp auf eine Lehrperson',v):
         fail('21_ai_disclosure',f'{rel(p)}: characters called teachers: «{m.group(0)}»')
+imp=[p for p in pages if rel(p)=='impressum/index.html']
+if imp and 'synthetisch erzeugt' not in read(imp[0]):fail('21_ai_disclosure','imprint lacks the neutral note on drawn figures and synthetic voices')
 # 22 content validity: app exercises, mini-quizzes and exam pools have valid answers and explanations
 def chk_items(items,where):
     for q in items:
@@ -287,9 +291,9 @@ try:
         chk_items(json.load(open(f)),'exam/'+os.path.basename(f))
     for f in glob.glob(ROOT+'/assets/js/mq238/*.json'):
         for k,v in json.load(open(f)).items():chk_items(v,'quiz/'+k)
-    for f in glob.glob(ROOT+'/sprachen/pruefungen/*/probepruefung/index.html'):
+    for f in glob.glob(ROOT+'/sprachen/*/sprachstand-*/index.html'):
         t=open(f,encoding='utf-8').read();m=re.search(r'<script type="application/json" id="sk-mock-data">(.*?)</script>',t,re.S)
-        if not m:fail('22_content_validity',f'{rel(f)}: mock exam without data');continue
+        if not m:fail('22_content_validity',f'{rel(f)}: practice set without data');continue
         d=json.loads(m.group(1).replace('<\\/','</'))
         for s_ in d['sections']:
             for p_ in s_['parts']:
@@ -300,6 +304,30 @@ try:
                     if k in('gap','word','transform','letters') and not it.get('acc'):fail('22_content_validity',f'{rel(f)}: gap without answer')
                     if k=='order' and sorted(' '.join(it['w']).lower().split())!=sorted(it['ans'].lower().split()):fail('22_content_validity',f'{rel(f)}: sentence task with wrong word set')
 except Exception as e:fail('22_content_validity',repr(e))
+
+
+# 26 commercial IP: no TOEFL/ETS anywhere, practice sets independent and unbranded, notices on certificate pages
+try:
+    for f in glob.glob(ROOT+'/**/*',recursive=True):
+        if '/tools/' in f or not os.path.isfile(f) or not f.endswith(('.html','.js','.json','.xml','.txt')):continue
+        if 'toefl' in open(f,encoding='utf-8',errors='ignore').read().lower():fail('26_ip',f'{rel(f)}: mentions TOEFL')
+    n=0
+    for f in glob.glob(ROOT+'/sprachen/*/sprachstand-*/index.html'):
+        n+=1;t=open(f,encoding='utf-8').read()
+        for bad in ('Probeprüfung','echten Prüfung','echten Bedingungen','offiziellen Zeiten','Band 7','Band 8','im echten Format'):
+            if bad in t:fail('26_ip',f'{rel(f)}: says «{bad}»')
+        if 'keine offiziellen Prüfungen' not in t:fail('26_ip',f'{rel(f)}: independence notice missing')
+    if n!=9:fail('26_ip',f'expected 9 practice sets, found {n}')
+    for f in glob.glob(ROOT+'/sprachen/pruefungen/*/index.html'):
+        t=open(f,encoding='utf-8').read()
+        if 'weder autorisiert noch als Prüfungszentrum anerkannt' not in t:fail('26_ip',f'{rel(f)}: independence notice missing')
+        if 'Bist du bereit' in t:fail('26_ip',f'{rel(f)}: readiness promise in title')
+    for f in glob.glob(ROOT+'/sprachen/pruefungen/*/probepruefung/index.html'):
+        if 'noindex' not in open(f,encoding='utf-8').read():fail('26_ip',f'{rel(f)}: old address is not a noindex redirect')
+    t=open(ROOT+'/nutzungsbedingungen/index.html',encoding='utf-8').read()
+    for k in ('id="marken"','id="uebungen"','id="meldung"','kommerziell betriebene Lern- und Informationsplattform'):
+        if k not in t:fail('26_ip',f'terms: {k} missing')
+except Exception as e:fail('26_ip',repr(e))
 
 # 23 no internal notes and no generated filler in what learners see
 BANNED_UI=['" Denke dabei an «"+','" Hier wird das am Inhalt von «"+','Fachabnahme offen','fachliche Abnahme offen','keine unabhängige Fachfreigabe','(Pilot)','KI-Audit 30.11.2026','<b>Inhaltsstatus</b>','<b>Geltung</b>','Was dieser Nachweis bedeutet','Lehrbuchkapitel wird geteilt','fehlt der Grund, nicht die Vokabel']
@@ -348,7 +376,7 @@ try:
     for u in ('/partner/','/partner/schulen/','/partner/nachhilfe/','/partner/sprachschulen/','/partner/berufsbildung/'):
         if not os.path.exists(ROOT+u+'index.html'):fail('25_widgets','missing partner page '+u)
 except Exception as e:fail('25_widgets',repr(e))
-NAMES=['01_build','02_url_patterns','03_status','04_internal_links','05_canonical','06_robots_lang','07_sitemap','08_metadata','09_h1_main','10_server_rendered','11_structured_data','12_public_counts','13_template_vars','14_placeholders','15_dev_exposure','16_duplicate_urls','17_assets','18_mobile','19_app','20_performance','21_ai_disclosure','22_content_validity','23_no_internal_notes','24_private_contact','25_widgets']
+NAMES=['01_build','02_url_patterns','03_status','04_internal_links','05_canonical','06_robots_lang','07_sitemap','08_metadata','09_h1_main','10_server_rendered','11_structured_data','12_public_counts','13_template_vars','14_placeholders','15_dev_exposure','16_duplicate_urls','17_assets','18_mobile','19_app','20_performance','21_ai_disclosure','22_content_validity','23_no_internal_notes','24_private_contact','25_widgets','26_ip']
 ok=True
 print(f'Stoffknacker gate: {len(pages)} pages ({len(INDEXABLE)} indexable, {len(NOIDX)} noindex, {len(STUBS)} redirects), {len(SMURLS)} sitemap URLs')
 for n in NAMES:

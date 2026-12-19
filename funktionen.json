@@ -163,15 +163,6 @@
    "link": "/abschluesse/"
   },
   {
-   "name": "Sprachprüfungen Cambridge, TOEFL, DELF, DELE und CILS",
-   "kategorie": "Prüfungen",
-   "status": "verfügbar",
-   "beschreibung": "Format, Bestehensregel und Übungen für neun internationale Sprachprüfungen, mit Bereitschafts-Check aus Wortschatztest und Einstufung, dazu komplette Probeprüfungen mit Uhr und Auswertung für zehn Sprachdiplome.",
-   "umfang": "9 Prüfungen",
-   "datum": "2026-12-07",
-   "link": "/sprachen/pruefungen/"
-  },
-  {
    "name": "Fällige Wiederholungen",
    "kategorie": "Wiederholen und planen",
    "status": "verfügbar",
@@ -304,8 +295,8 @@
    "name": "Sprachzertifikate im Vergleich",
    "kategorie": "Finden und mitnehmen",
    "status": "verfügbar",
-   "beschreibung": "18 Zertifikate für Englisch, Französisch, Italienisch und Spanisch mit Finder nach Sprache, Niveau und Ziel, Vergleichstabelle, Aufbau, Bewertung, Gültigkeit und Quellen.",
-   "umfang": "18 Zertifikate, 4 Sprachen",
+   "beschreibung": "17 Zertifikate für Englisch, Französisch, Italienisch und Spanisch mit Finder nach Sprache, Niveau und Ziel, Vergleichstabelle, Aufbau, Bewertung, Gültigkeit und Quellen.",
+   "umfang": "17 Zertifikate, 4 Sprachen",
    "datum": "2026-12-12",
    "link": "/sprachen/pruefungen/"
   },
@@ -351,7 +342,7 @@
   },
   {
    "datum": "2026-12-07",
-   "text": "Jeder Abschnitt geprüft, Kapitel den Abschlüssen zugeordnet, Vokabeltrainer mit Stufen, neun Sprachprüfungen, Karteikarten, Arbeitsblätter und Lernstand pro Kapitel."
+   "text": "Jeder Abschnitt geprüft, Kapitel den Abschlüssen zugeordnet, Vokabeltrainer mit Stufen, acht Sprachprüfungen, Karteikarten, Arbeitsblätter und Lernstand pro Kapitel."
   },
   {
    "datum": "2026-12-12",
